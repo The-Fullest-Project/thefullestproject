@@ -1033,5 +1033,35 @@
       "source": "https://helpinghandsppec.com/",
       "lastScraped": "2026-11-19"
     }
+  },
+  {
+    "id": "sub-20261122-c2c07b89",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-11-22T17:48:13.083Z"
+    },
+    "targetFile": "src/_data/resources/states/MI.json",
+    "payload": {
+      "name": "Forest Ferns Counseling",
+      "category": [
+        "mental-health"
+      ],
+      "location": "Michigan",
+      "area": "Statewide Michigan telehealth; select in-person appointments in Ypsilanti",
+      "description": "Forest Ferns Counseling is a Deaf-led group practice offering affirming mental health therapy for children, teens, adults, and families. Clinicians support Deaf and hard-of-hearing clients, ASL users, mixed Deaf-hearing families, and neurodivergent people, including autistic people and people with ADHD. The practice also supports LGBTQ+ clients and people navigating trauma, chronic illness, or life transitions. Telehealth is available across Michigan, with select in-person appointments in Ypsilanti. Visit the practice website to request a therapist and check insurance and clinician fit. Please list the service area only, without a street address, map pin, or directions.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.forestfernscounseling.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.forestfernscounseling.com/",
+      "lastScraped": "2026-11-22"
+    }
   }
 ]
