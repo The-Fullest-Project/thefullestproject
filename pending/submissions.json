@@ -1093,5 +1093,42 @@
       "source": "https://foundationforsavingsight.com/index.php?id=16&main_page=page",
       "lastScraped": "2026-12-01"
     }
+  },
+  {
+    "id": "sub-20261201-16d35148",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-01T07:40:04.877Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Happy Cloud Adaptive Clothing",
+      "category": [
+        "clothing"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Happy Cloud Adaptive Clothing (Lalueza LLC) is a New Jersey / U.S. online store making snap-open adaptive T-shirts and IV infusion covers for treatment days, hospital stays, shoulder recovery, assisted dressing, rehab, long-term care, and hospice. Tees snap open at the shoulders, sides, and chest and can be put on without going over the head. IV infusion covers are stretch sleeves with tubing openings, in Kids and Adult sizes. For external coverage only; they do not replace a sterile dressing. Tees only: Duke Children's Hospital. https://happycloudadaptive.com/",
+      "phone": "",
+      "email": "info@happycloudadaptive.com",
+      "website": "https://happycloudadaptive.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "adaptive clothing",
+        "IV infusion covers",
+        "snap-open shirts",
+        "chest port access",
+        "assisted dressing",
+        "shoulder surgery"
+      ],
+      "source": "https://happycloudadaptive.com/",
+      "lastScraped": "2026-12-01"
+    }
   }
 ]
