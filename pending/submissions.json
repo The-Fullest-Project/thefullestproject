@@ -1063,5 +1063,35 @@
       "source": "https://www.forestfernscounseling.com/",
       "lastScraped": "2026-11-22"
     }
+  },
+  {
+    "id": "sub-20261201-8a5f96a5",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-01T03:06:41.552Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Foundation for Saving Sight: Living with Low Vision",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "A free educational guide for people living with low vision and their caregivers. It explains options such as handheld and stand magnifiers, video magnifiers, and task lighting, and suggests discussing individual needs with a low-vision specialist. Disclosure: The guide is published by Foundation for Saving Sight, which also offers the MacuSave supplement. This submission is for the educational guide, not the supplement.",
+      "phone": "",
+      "email": "admin1@foundationforsavingsight.com",
+      "website": "https://foundationforsavingsight.com/index.php?id=16&main_page=page",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://foundationforsavingsight.com/index.php?id=16&main_page=page",
+      "lastScraped": "2026-12-01"
+    }
   }
 ]
