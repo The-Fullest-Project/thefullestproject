@@ -20,7 +20,7 @@ An adaptive toy is one a child can use in their own way. That might mean:
 * **Sensory-friendly:** volume control, soft textures, or calm lights instead of flashing ones.
 * **Cause and effect:** a clear result from one simple action, which builds confidence.
 
-The best gift is one that matches where a child is today, not the age on the box.
+The best gift is one that matches where a child is today, not the age on the box.  Below are examples of different types of gifts that could fall into different budgets, customized to the needs of the individual (not all items would make sense for all kids).  
 
 **Free and low-cost**
 
