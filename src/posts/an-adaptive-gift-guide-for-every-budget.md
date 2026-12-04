@@ -24,28 +24,29 @@ The best gift is one that matches where a child is today, not the age on the box
 
 **Free and low-cost**
 
-* **FairPlay's Family Play Access Program** gives adaptive toys directly to children with disabilities. FairPlay also runs workshops that teach parents and teachers to adapt toys themselves.
-* **Go Baby Go** builds adapted ride-on cars for children with mobility challenges. Ask about eligibility.
+* **[FairPlay's Family Play Access Program](https://www.fairplaylibraries.org/family-play-access-program)** gives adaptive toys directly to children with disabilities. FairPlay also runs [workshops](https://www.fairplaylibraries.org/workshops) that teach parents and teachers to adapt toys themselves.
+* **[Go Baby Go](https://sites.udel.edu/gobabygo/)** builds adapted ride-on cars for children with mobility challenges. Ask about eligibility.
+* **The gift of time and understanding.** Gather where the family is most comfortable, learn about their child's disability and ask how you can help. Or take something off a caregiver's list: a meal, an errand, or an afternoon off through our [Respite Care](https://thefullestproject.org/resources/respite/) listings.
 
 **Small gifts and stocking stuffers**
 
-* **Fidgets and chewable jewelery** from Special Supplies, Therapy Shoppe or ARK Therapeutic. Good for children who need something in their hands or mouth to stay calm.
-* **AFO socks** from SmartKnit, Woodle & Company or Lairos. A small thing that makes a brace far more comfortable, and in fun colours.
-* **Adaptive basics from Target's Cat & Jack Adaptive line**, such as easy-open tops and sensory-friendly pajamas.
+* **Fidgets and chewable jewelery** from [Special Supplies](https://specialsupplies.com/), [Therapy Shoppe](https://www.therapyshoppe.com/) or [ARK Therapeutic](https://www.arktherapeutic.com/). Good for children who need something in their hands or mouth to stay calm.
+* **AFO socks** from [SmartKnit](https://www.amazon.com/stores/SmartKnit/page/DACFDCEF-A49A-44DD-B928-BE5F188636EF), [Woodle & Company](https://woodleco.com/) or [Lairos](https://lairos.com/). A small thing that makes a brace far more comfortable, and in fun colours.
+* **Adaptive basics from [Target's Cat & Jack Adaptive line](https://www.target.com/s?searchTerm=cat+and+jack+adaptive)**, such as easy-open tops and sensory-friendly pajamas.
 
 **Mid-range gifts**
 
-* **Easy-on shoes** from Billy Footwear, Nike EasyOn or Zappos Adaptive. Zips and hands-free entry mean more independence getting dressed.
-* **Sensory-friendly clothing** from Kozie Clothes or Juniper Adaptive: tagless, flat seams, soft fabric. Juniper's designs come from occupational therapists.
-* **G-tube access clothing** from CCMOO, The Simple Seed or Six Southern Babes, for children who are tube-fed.
+* **Easy-on shoes** from [Billy Footwear](https://billyfootwear.com), [Nike EasyOn](https://www.nike.com/flyease) or [Zappos Adaptive](https://www.zappos.com/e/adaptive). Zips and hands-free entry mean more independence getting dressed.
+* **Sensory-friendly clothing** from [Kozie Clothes](https://www.kozieclothes.com): tagless, flat seams and soft fabric.
+* **G-tube access clothing** from [CCMOO](https://www.ccmooclothing.com), [The Simple Seed](https://www.simpleseedbaby.com/collections/adaptive-tube-access) or [Six Southern Babes](https://sixsouthernbabes.com/collections/instock-medically-adaptable-1), for children who are tube-fed.
 
 See every brand in [Adaptive Clothing](https://thefullestproject.org/resources/clothing/).
 
 **Bigger gifts**
 
-* **Switch-adapted versions of popular toys** from Kane and Kash Adapt, so a child can play with the same toys as their friends.
-* **Sensory equipment** such as swings and crash pads from Southpaw Enterprises or TFH. These are a family gift worth pooling money for.
-* **Weighted products** from Harkla or Sensory Goods. Ask your child's occupational therapist first about the right weight, and never use them with babies or toddlers.
+* **Switch-adapted versions of popular toys** from [Kane and Kash Adapt](https://kaneandkashadapt.co/), so a child can play with the same toys as their friends.
+* **Sensory equipment** such as swings and crash pads from [Southpaw Enterprises](https://www.southpaw.com/) or [TFH](https://specialneedstoys.com/usa/). These are a family gift worth pooling money for.
+* **Weighted products** from [Harkla](https://harkla.co/) or [Sensory Goods](https://sensorygoods.com/). Ask your child's occupational therapist first about the right weight, and never use them with babies or toddlers.
 
 See more in [Adaptive Toys](https://thefullestproject.org/resources/adaptive-toys/).
 
