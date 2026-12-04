@@ -59,6 +59,6 @@ See more in [Adaptive Toys](https://thefullestproject.org/resources/adaptive-toy
 
 **A note for relatives and friends**
 
-It's always fine to ask the parents. A short message like "I'd love to get something that works for them. Any ideas?" is welcome, not awkward. Most caregivers would rather you ask than get something with good intent but won't actually work well with their child.
+When in doubt, ask the parents. A quick "I'd love to get something they'll really enjoy. Any ideas?" never feels awkward. It shows you care enough to get it right. Most caregivers would much rather be asked than receive a thoughtful gift their child can't use, and many have a wish list ready to share.
 
 Know a great adaptive brand we're missing? [Tell us about it](https://thefullestproject.org/submit-resource/) and we'll add it to the directory.
