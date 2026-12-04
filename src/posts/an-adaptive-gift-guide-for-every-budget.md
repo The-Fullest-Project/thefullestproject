@@ -25,7 +25,7 @@ The best gift is one that matches where a child is today, not the age on the box
 **Free and low-cost**
 
 * **[FairPlay's Family Play Access Program](https://www.fairplaylibraries.org/family-play-access-program)** gives adaptive toys directly to children with disabilities. FairPlay also runs [workshops](https://www.fairplaylibraries.org/workshops) that teach parents and teachers to adapt toys themselves.
-* **[Go Baby Go](https://sites.udel.edu/gobabygo/)** builds adapted ride-on cars for children with mobility challenges. Ask about eligibility.
+* **Go Baby Go** builds adapted ride-on cars for children with mobility challenges. Many local groups run it, often universities, hospitals or therapy programs, so search "Go Baby Go" with your city or state to find one near you.
 * **The gift of time and understanding.** Gather where the family is most comfortable, learn about their child's disability and ask how you can help. Or take something off a caregiver's list: a meal, an errand, or an afternoon off through our [Respite Care](https://thefullestproject.org/resources/respite/) listings.
 
 **Small gifts and stocking stuffers**
