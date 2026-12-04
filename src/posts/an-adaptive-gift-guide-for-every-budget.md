@@ -1,5 +1,5 @@
 ---
-title: An Adaptive Gift Guide for every budget
+title: An Adaptive Gift Idea Generator for every budget
 date: 2026-12-04T14:18:00.000-05:00
 author: The Fullest Project Team
 category: How-To & Resources
