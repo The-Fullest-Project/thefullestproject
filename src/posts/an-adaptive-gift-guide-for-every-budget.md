@@ -81,13 +81,7 @@ See more in [Adaptive Toys](https://thefullestproject.org/resources/adaptive-to
 
 **Before you buy: a quick safety check**
 
-* **Check for recalls**
-
-   at 
-
-  [cpsc.gov/Recalls](https://www.cpsc.gov/Recalls)
-
-   before buying second-hand or online.
+* **Check for recalls** at [cpsc.gov/Recalls ](https://www.cpsc.gov/Recalls)before buying second-hand or online.
 * **Think about mouthing, not just age.**
 
    If a child still puts things in their mouth, avoid small parts whatever the label says.
