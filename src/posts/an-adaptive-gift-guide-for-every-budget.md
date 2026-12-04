@@ -50,6 +50,7 @@ See every brand in [Adaptive Clothing](https://thefullestproject.org/resources/c
 
 * **Switch-adapted versions of popular toys** from [Kane and Kash Adapt](https://kaneandkashadapt.co/), so a child can play with the same toys as their friends.
 * **Sensory equipment** such as swings and crash pads from [Southpaw Enterprises](https://www.southpaw.com/) or [TFH](https://specialneedstoys.com/usa/). These are a family gift worth pooling money for.
+* **Sensory seating** such as rockers, squeeze seats and cozy corner nooks from [Ted Kangaroo](https://ted-kangaroo.com). A calm, supportive spot of their own can help a child settle, and some items are listed as HSA/FSA eligible.
 * **Weighted products** from [Harkla](https://harkla.co/) or [Sensory Goods](https://sensorygoods.com/). Ask your child's occupational therapist first about the right weight, and never use them with babies or toddlers.
 
 See more in [Adaptive Toys](https://thefullestproject.org/resources/adaptive-toys/).
