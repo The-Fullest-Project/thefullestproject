@@ -11,6 +11,8 @@ Shopping for a child with a disability can feel harder than it should. The toy a
 
 December is Safe Toys and Gifts Month, so we pulled together gifts that work for different abilities, grouped by budget. Every brand below is already listed in the [TFP directory](https://thefullestproject.org/resources/). Prices change often, so check before you buy.
 
+<div class="callout">
+
 **What makes a toy "adaptive"?**
 
 An adaptive toy is one a child can use in their own way. That might mean:
@@ -19,6 +21,8 @@ An adaptive toy is one a child can use in their own way. That might mean:
 * **Easy to hold:** chunky handles, lighter weight, or a non-slip base.
 * **Sensory-friendly:** volume control, soft textures, or calm lights instead of flashing ones.
 * **Cause and effect:** a clear result from one simple action, which builds confidence.
+
+</div>
 
 The best gift is one that matches where a child is today, not the age on the box.  Below are examples of different types of gifts that could fall into different budgets, customized to the needs of the individual (not all items would make sense for all kids).  
 
@@ -50,12 +54,16 @@ See every brand in [Adaptive Clothing](https://thefullestproject.org/resources/c
 
 See more in [Adaptive Toys](https://thefullestproject.org/resources/adaptive-toys/).
 
+<div class="callout">
+
 **Before you buy: a quick safety check**
 
 * **Check for recalls** at [cpsc.gov/Recalls](https://www.cpsc.gov/Recalls) before buying second-hand or online.
 * **Think about mouthing, not just age.** If a child still puts things in their mouth, avoid small parts whatever the label says.
 * **Look for secured battery covers and magnets.** Button batteries and small magnets are dangerous if swallowed.
 * **Watch for long cords and strings** on toys for children who can't easily move away from them.
+
+</div>
 
 **A note for relatives and friends**
 
