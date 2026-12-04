@@ -59,6 +59,6 @@ See more in [Adaptive Toys](https://thefullestproject.org/resources/adaptive-toy
 
 **A note for relatives and friends**
 
-When in doubt, ask the parents. A quick "I'd love to get something they'll really enjoy. Any ideas?" never feels awkward. It shows you care enough to get it right. Most caregivers would much rather be asked than receive a thoughtful gift their child can't use, and many have a wish list ready to share.
+When in doubt, ask the parents. A quick "I'd love to get something they'll really enjoy. Any ideas?" never feels awkward. It shows you care enough to get it right. Most caregivers would much rather be asked than receive a thoughtful gift their child can't use.
 
 Know a great adaptive brand we're missing? [Tell us about it](https://thefullestproject.org/submit-resource/) and we'll add it to the directory.
