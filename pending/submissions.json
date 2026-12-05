@@ -1160,5 +1160,37 @@
       "source": "https://www.chinaai.app/text-to-speech",
       "lastScraped": "2026-12-05"
     }
+  },
+  {
+    "id": "sub-20261205-fdb86503",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet",
+      "submittedAt": "2026-12-05T15:47:24.379Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Here I Am - QR Code to Introduce child",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Here I Am makes a one-page introduction to a child or adult you care for that anyone can open on a phone. It tells people how to say hi, what the person's signals mean, and what they love. You get a QR code to print on a card for a wheelchair, walker, backpack, lanyard or door.",
+      "phone": "",
+      "email": "",
+      "website": "https://hereiam.heykubi.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "communication"
+      ],
+      "source": "https://hereiam.heykubi.com/",
+      "lastScraped": "2026-12-05"
+    }
   }
 ]
