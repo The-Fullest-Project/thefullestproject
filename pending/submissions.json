@@ -1130,5 +1130,35 @@
       "source": "https://happycloudadaptive.com/",
       "lastScraped": "2026-12-01"
     }
+  },
+  {
+    "id": "sub-20261205-cce1eb31",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-05T04:19:16.992Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "China AI Text to Speech",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "China AI Text to Speech is a browser-based tool that turns written scripts into downloadable audio with a choice of voices. Caregivers and educators can use it to make a short set of instructions, a daily routine, or a classroom handout available in audio for someone who prefers listening or finds on-screen text hard to read. The page includes voice previews. Audio generation uses credits.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.chinaai.app/text-to-speech",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.chinaai.app/text-to-speech",
+      "lastScraped": "2026-12-05"
+    }
   }
 ]
