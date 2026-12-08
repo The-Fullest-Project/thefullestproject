@@ -137,8 +137,13 @@ eleventyComputed:
     <!-- Submit CTA -->
     <div class="mt-12 text-center card p-8">
       <h2 class="text-2xl font-bold mb-4" style="color: var(--color-primary);">{% if isInfluencers %}Know a creator we should feature?{% else %}Know a {{ cat.label | lower }} resource we're missing?{% endif %}</h2>
+      {% if isInfluencers %}
+      <p class="mb-6" style="color: var(--color-text-light);">Suggest someone on Instagram, TikTok, YouTube or elsewhere whose content helps caregivers. It's fine to suggest yourself.</p>
+      <a href="/submit-resource/?type=creator" class="btn-primary no-underline">Suggest a Creator</a>
+      {% else %}
       <p class="mb-6" style="color: var(--color-text-light);">Help us grow our directory by submitting resources you know about.</p>
       <a href="/submit-resource/" class="btn-primary no-underline">Submit a Resource</a>
+      {% endif %}
     </div>
   </div>
 </section>

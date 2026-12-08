@@ -7,8 +7,8 @@ permalink: /submit-resource/
 
 <section class="py-16">
   <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
-    <h1 class="text-4xl font-bold mb-4 text-center" style="color: var(--color-primary);">Submit a Resource</h1>
-    <p class="text-center mb-12" style="color: var(--color-text-light);">
+    <h1 id="submit-heading" class="text-4xl font-bold mb-4 text-center" style="color: var(--color-primary);">Submit a Resource</h1>
+    <p id="submit-intro" class="text-center mb-12" style="color: var(--color-text-light);">
       Know of a program, service, or organization that supports individuals with disabilities? Help us build a more complete directory by sharing it below.
     </p>
 
@@ -16,18 +16,46 @@ permalink: /submit-resource/
       data-worker-url="{{ site.adminWorkerUrl }}/submit" data-newsletter-url="{{ site.adminWorkerUrl }}/newsletter" class="space-y-6">
       <input type="hidden" id="resource-origin" name="submissionSource" value="site-form">
 
+      {# Creator mode (/submit-resource/?type=creator, linked from the
+         Influencers page). Shown by the script below; the platform is folded
+         into the name ("Play Spark (Instagram)") and tags at submit time, so
+         the worker needs no new fields. #}
+      <div id="creator-guide" class="rounded-lg p-5 space-y-3" style="background-color: var(--color-warm-light); border: 2px solid var(--color-highlight);" hidden>
+        <h2 class="text-lg font-bold" style="color: var(--color-primary);">What we look for in a creator</h2>
+        <ul class="list-disc pl-5 space-y-1 text-sm" style="color: var(--color-text);">
+          <li>Shares content that helps caregivers or people with disabilities: real life, practical tips, advocacy, or adaptive products.</li>
+          <li>Posts regularly and keeps a respectful, supportive tone.</li>
+          <li>Has a public account. It's fine to suggest yourself.</li>
+        </ul>
+        <p class="text-sm" style="color: var(--color-text-light);">We link to their profile and write our own short description. We never copy their photos or posts. Every suggestion is reviewed by our team before it appears.</p>
+      </div>
+
+      <div id="creator-platform-wrap" hidden>
+        <label for="creator-platform" class="block text-sm font-semibold mb-2">Platform *</label>
+        <select id="creator-platform" class="form-input">
+          <option value="">Select platform...</option>
+          <option>Instagram</option>
+          <option>TikTok</option>
+          <option>YouTube</option>
+          <option>Facebook</option>
+          <option>Podcast</option>
+          <option>Blog</option>
+          <option>Other</option>
+        </select>
+      </div>
+
       <div>
-        <label for="resource-name" class="block text-sm font-semibold mb-2">Resource/Organization Name *</label>
+        <label for="resource-name" id="resource-name-label" class="block text-sm font-semibold mb-2">Resource/Organization Name *</label>
         <input type="text" id="resource-name" name="resourceName" required class="form-input" placeholder="Name of the resource or organization">
       </div>
 
       <div>
-        <label for="resource-website" class="block text-sm font-semibold mb-2">Website</label>
+        <label for="resource-website" id="resource-website-label" class="block text-sm font-semibold mb-2">Website</label>
         <input type="url" id="resource-website" name="website" class="form-input" placeholder="https://...">
       </div>
 
-      <div>
-        <label for="resource-location" class="block text-sm font-semibold mb-2">Location *</label>
+      <div id="resource-location-wrap">
+        <label for="resource-location" id="resource-location-label" class="block text-sm font-semibold mb-2">Location *</label>
         <select id="resource-location" name="location" required class="form-input">
           <option value="">Select location...</option>
           <option value="National">National</option>
@@ -37,13 +65,13 @@ permalink: /submit-resource/
         </select>
       </div>
 
-      <div>
-        <label for="resource-area" class="block text-sm font-semibold mb-2">Area</label>
+      <div id="resource-area-wrap">
+        <label for="resource-area" id="resource-area-label" class="block text-sm font-semibold mb-2">Area</label>
         <input type="text" id="resource-area" name="area" class="form-input" placeholder="City or region, e.g. Fairfax or Portland">
       </div>
 
-      <div>
-        <label for="resource-category" class="block text-sm font-semibold mb-2">Category *</label>
+      <div id="resource-category-wrap">
+        <label for="resource-category" id="resource-category-label" class="block text-sm font-semibold mb-2">Category *</label>
         <select id="resource-category" name="category" required class="form-input">
           <option value="">Select category...</option>
           {% for cat in categories %}
@@ -53,7 +81,7 @@ permalink: /submit-resource/
       </div>
 
       <div>
-        <label for="resource-description" class="block text-sm font-semibold mb-2">Description *</label>
+        <label for="resource-description" id="resource-description-label" class="block text-sm font-semibold mb-2">Description *</label>
         <textarea id="resource-description" name="description" rows="4" required class="form-input" placeholder="What does this resource offer? Who does it serve?"></textarea>
       </div>
 
@@ -73,7 +101,7 @@ permalink: /submit-resource/
       </div>
 
       <!-- Resource contact info: all optional, three boxes -->
-      <fieldset class="border rounded-lg p-4" style="border-color: #E2E8F0;">
+      <fieldset id="resource-contact" class="border rounded-lg p-4" style="border-color: #E2E8F0;">
         <legend class="text-sm font-semibold px-2">Resource/Organization Contact Information</legend>
         <div class="space-y-4">
           <div>
@@ -184,6 +212,68 @@ permalink: /submit-resource/
   addBtn.addEventListener('click', addTag);
   input.addEventListener('keydown', function(e) {
     if (e.key === 'Enter' || e.key === ',') { e.preventDefault(); addTag(); }
+  });
+})();
+
+// Creator mode: /submit-resource/?type=creator (from the Influencers page).
+// Relabels the form for a social-media creator, pre-sets National +
+// Influencers, hides fields that don't apply, and at submit adds the platform
+// to the name and tags. Runs before the worker-submit listener below, which
+// reads the form after this has updated it.
+(function() {
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('type') !== 'creator') return;
+  var form = document.getElementById('resource-form');
+  if (!form) return;
+  function $(id) { return document.getElementById(id); }
+  function setText(id, text) { var el = $(id); if (el) el.textContent = text; }
+
+  document.title = 'Suggest a Creator | The Fullest Project';
+  setText('submit-heading', 'Suggest a Creator');
+  setText('submit-intro', 'Know someone on Instagram, TikTok, YouTube or elsewhere whose content helps families like yours? Tell us about them and we\u2019ll consider adding them to our Influencers page.');
+  $('creator-guide').hidden = false;
+  $('creator-platform-wrap').hidden = false;
+  $('creator-platform').required = true;
+
+  setText('resource-name-label', 'Creator\u2019s name or account name *');
+  $('resource-name').placeholder = 'e.g. Advocacy Abby or @advocacy.abby';
+  setText('resource-website-label', 'Link to their profile *');
+  $('resource-website').placeholder = 'https://www.instagram.com/...';
+  $('resource-website').required = true;
+  setText('resource-description-label', 'What do they share, and why do you recommend them? *');
+  $('resource-description').placeholder = 'e.g. Daily life with a child who uses a wheelchair, adaptive travel tips, honest talk about caregiving.';
+
+  ['resource-location-wrap', 'resource-area-wrap', 'resource-category-wrap', 'resource-contact'].forEach(function(id) {
+    var el = $(id); if (el) el.hidden = true;
+  });
+  function setDefaults() {
+    $('resource-location').value = 'National';
+    $('resource-category').value = 'influencers';
+  }
+  setDefaults();
+  form.addEventListener('reset', function() { setTimeout(setDefaults, 0); });
+
+  var btn = $('resource-submit-btn');
+  btn.textContent = 'Suggest Creator';
+  // The worker script resets the label after each submit; keep ours.
+  new MutationObserver(function() {
+    if (btn.textContent === 'Submit Resource') btn.textContent = 'Suggest Creator';
+  }).observe(btn, { childList: true });
+
+  form.addEventListener('submit', function() {
+    var platform = $('creator-platform').value;
+    if (!platform) return;
+    var name = $('resource-name');
+    var suffix = ' (' + platform + ')';
+    if (name.value.trim() && name.value.trim().slice(-suffix.length) !== suffix) {
+      name.value = name.value.trim() + suffix;
+    }
+    var tags = $('tags-value');
+    var list = tags.value ? tags.value.split(/,\s*/) : [];
+    if (list.map(function(t) { return t.toLowerCase(); }).indexOf(platform.toLowerCase()) === -1) {
+      list.unshift(platform.toLowerCase());
+    }
+    tags.value = list.join(', ');
   });
 })();
 
