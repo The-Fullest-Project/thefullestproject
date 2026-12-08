@@ -52,6 +52,7 @@
     {
       "type": "tierCard",
       "id": "supporter",
+      "comingSoon": true,
       "visible": true,
       "background": "white",
       "padding": "normal",

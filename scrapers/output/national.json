@@ -2647,33 +2647,6 @@
     }
   },
   {
-    "name": "Juniper Adaptive",
-    "category": [
-      "clothing"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Adaptive clothing designed by occupational therapists for children with disabilities, featuring easy-dress openings and sensory-friendly fabrics.",
-    "phone": "",
-    "website": "https://www.juniperunlimited.com",
-    "address": "",
-    "ageRange": "Children",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "adaptive-clothing",
-      "OT-designed",
-      "kids"
-    ],
-    "source": "https://www.juniperunlimited.com",
-    "lastScraped": "2026-03-07",
-    "dateAdded": "2026-03-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Just Ask!: Be Different, Be Brave, Be You",
     "category": [
       "books"

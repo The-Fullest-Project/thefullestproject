@@ -33,7 +33,10 @@
           <li><a href="/submit-resource/" class="hover:opacity-100 no-underline" style="color: white;">Submit a Resource</a></li>
           <li><a href="/quick-submit/" class="hover:opacity-100 no-underline" style="color: white;">Quick Submit Tool</a></li>
           <li><a href="/get-involved/" class="hover:opacity-100 no-underline" style="color: white;">Get Involved</a></li>
+          {#- Hidden until donations open: set "donationsOpen": true in site.json. #}
+          {%- if site.donationsOpen %}
           <li><a href="/donate/" class="hover:opacity-100 no-underline" style="color: white;">Donate</a></li>
+          {%- endif %}
           <li><a href="/contact/" class="hover:opacity-100 no-underline" style="color: white;">Contact Us</a></li>
         </ul>
       </div>

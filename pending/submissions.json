@@ -971,5 +971,256 @@
       "source": "https://www.wonderlandppec.com/",
       "lastScraped": "2026-11-11"
     }
+  },
+  {
+    "id": "sub-20261118-46818ebd",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet",
+      "submittedAt": "2026-11-18T01:54:16.367Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "WolfPups on Wheels - Grant NonProfit",
+      "category": [
+        "financial"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "WolfPups on Wheels was born from our lived experience and from Bo’s big heart and even bigger imagination. He wanted to make sure every kid felt included, no matter their ability. What began as a personal mission quickly grew into something more: a way to help other families access the life-changing tools that make mobility, communication, and independence possible. We focus on creating lasting change by empowering individuals and families with the resources and therapies they need, fostering confidence, growth, and connection in the communities we serve.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.wolfpupsonwheels.org/about-us",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "grants"
+      ],
+      "source": "https://www.wolfpupsonwheels.org/about-us",
+      "lastScraped": "2026-11-18"
+    }
+  },
+  {
+    "id": "sub-20261119-d60a6034",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-11-19T00:06:36.964Z"
+    },
+    "targetFile": "src/_data/resources/states/FL.json",
+    "payload": {
+      "name": "Helping Hands PPEC, Inc.",
+      "category": [
+        "medical"
+      ],
+      "location": "Florida",
+      "area": "Hialeah / Miami-Dade County",
+      "description": "Helping Hands PPEC, Inc. is a licensed Prescribed Pediatric Extended Care center in Hialeah serving eligible children with complex medical needs in Miami-Dade. The center provides daytime skilled pediatric nursing and therapies. Families and healthcare providers can contact the center to ask about referrals, eligibility and enrollment.",
+      "phone": "305-960-7543",
+      "email": "",
+      "website": "https://helpinghandsppec.com/",
+      "address": "7100 W 20th Ave, Suite G126, Hialeah, FL 33016",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://helpinghandsppec.com/",
+      "lastScraped": "2026-11-19"
+    }
+  },
+  {
+    "id": "sub-20261122-c2c07b89",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-11-22T17:48:13.083Z"
+    },
+    "targetFile": "src/_data/resources/states/MI.json",
+    "payload": {
+      "name": "Forest Ferns Counseling",
+      "category": [
+        "mental-health"
+      ],
+      "location": "Michigan",
+      "area": "Statewide Michigan telehealth; select in-person appointments in Ypsilanti",
+      "description": "Forest Ferns Counseling is a Deaf-led group practice offering affirming mental health therapy for children, teens, adults, and families. Clinicians support Deaf and hard-of-hearing clients, ASL users, mixed Deaf-hearing families, and neurodivergent people, including autistic people and people with ADHD. The practice also supports LGBTQ+ clients and people navigating trauma, chronic illness, or life transitions. Telehealth is available across Michigan, with select in-person appointments in Ypsilanti. Visit the practice website to request a therapist and check insurance and clinician fit. Please list the service area only, without a street address, map pin, or directions.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.forestfernscounseling.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.forestfernscounseling.com/",
+      "lastScraped": "2026-11-22"
+    }
+  },
+  {
+    "id": "sub-20261201-8a5f96a5",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-01T03:06:41.552Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Foundation for Saving Sight: Living with Low Vision",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "A free educational guide for people living with low vision and their caregivers. It explains options such as handheld and stand magnifiers, video magnifiers, and task lighting, and suggests discussing individual needs with a low-vision specialist. Disclosure: The guide is published by Foundation for Saving Sight, which also offers the MacuSave supplement. This submission is for the educational guide, not the supplement.",
+      "phone": "",
+      "email": "admin1@foundationforsavingsight.com",
+      "website": "https://foundationforsavingsight.com/index.php?id=16&main_page=page",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://foundationforsavingsight.com/index.php?id=16&main_page=page",
+      "lastScraped": "2026-12-01"
+    }
+  },
+  {
+    "id": "sub-20261201-16d35148",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-01T07:40:04.877Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Happy Cloud Adaptive Clothing",
+      "category": [
+        "clothing"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Happy Cloud Adaptive Clothing (Lalueza LLC) is a New Jersey / U.S. online store making snap-open adaptive T-shirts and IV infusion covers for treatment days, hospital stays, shoulder recovery, assisted dressing, rehab, long-term care, and hospice. Tees snap open at the shoulders, sides, and chest and can be put on without going over the head. IV infusion covers are stretch sleeves with tubing openings, in Kids and Adult sizes. For external coverage only; they do not replace a sterile dressing. Tees only: Duke Children's Hospital. https://happycloudadaptive.com/",
+      "phone": "",
+      "email": "info@happycloudadaptive.com",
+      "website": "https://happycloudadaptive.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "adaptive clothing",
+        "IV infusion covers",
+        "snap-open shirts",
+        "chest port access",
+        "assisted dressing",
+        "shoulder surgery"
+      ],
+      "source": "https://happycloudadaptive.com/",
+      "lastScraped": "2026-12-01"
+    }
+  },
+  {
+    "id": "sub-20261205-cce1eb31",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-05T04:19:16.992Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "China AI Text to Speech",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "China AI Text to Speech is a browser-based tool that turns written scripts into downloadable audio with a choice of voices. Caregivers and educators can use it to make a short set of instructions, a daily routine, or a classroom handout available in audio for someone who prefers listening or finds on-screen text hard to read. The page includes voice previews. Audio generation uses credits.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.chinaai.app/text-to-speech",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.chinaai.app/text-to-speech",
+      "lastScraped": "2026-12-05"
+    }
+  },
+  {
+    "id": "sub-20261205-fdb86503",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet",
+      "submittedAt": "2026-12-05T15:47:24.379Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Here I Am - QR Code to Introduce child",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Here I Am makes a one-page introduction to a child or adult you care for that anyone can open on a phone. It tells people how to say hi, what the person's signals mean, and what they love. You get a QR code to print on a card for a wheelchair, walker, backpack, lanyard or door.",
+      "phone": "",
+      "email": "",
+      "website": "https://hereiam.heykubi.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "communication"
+      ],
+      "source": "https://hereiam.heykubi.com/",
+      "lastScraped": "2026-12-05"
+    }
+  },
+  {
+    "id": "sub-20261208-c77c76c2",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-08T04:33:01.387Z"
+    },
+    "targetFile": "src/_data/resources/states/NY.json",
+    "payload": {
+      "name": "Medically Modern DME",
+      "category": [
+        "medical"
+      ],
+      "location": "New York",
+      "area": "Statewide (store in Mount Kisco, Westchester County)",
+      "description": "Medically Modern DME supplies diapers, briefs, pull-ups, liners and underpads in youth and adult sizes, delivered anywhere in New York State, with a store at 161 E Main St, Mount Kisco. NY Medicaid may cover adult diapers, briefs, pull-ups, liners and underpads when the ordering practitioner documents medical need, and we check your benefits first. In network with most major insurance plans.",
+      "phone": "(347) 817-1037",
+      "email": "care@medicallymodern.com",
+      "website": "https://www.medicallymoderndme.com/products/incontinence",
+      "address": "161 E Main St, Mount Kisco, NY 10549",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.medicallymoderndme.com/products/incontinence",
+      "lastScraped": "2026-12-08"
+    }
   }
 ]

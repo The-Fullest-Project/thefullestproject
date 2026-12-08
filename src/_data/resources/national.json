@@ -2653,33 +2653,6 @@
     }
   },
   {
-    "name": "Juniper Adaptive",
-    "category": [
-      "clothing"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Adaptive clothing designed by occupational therapists for children with disabilities, featuring easy-dress openings and sensory-friendly fabrics.",
-    "phone": "",
-    "website": "https://www.juniperunlimited.com",
-    "address": "",
-    "ageRange": "Children",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "adaptive-clothing",
-      "OT-designed",
-      "kids"
-    ],
-    "source": "https://www.juniperunlimited.com",
-    "lastScraped": "2026-03-07",
-    "dateAdded": "2026-03-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Just Ask!: Be Different, Be Brave, Be You",
     "category": [
       "books"
@@ -12702,6 +12675,45 @@
     "origin": {
       "type": "submission",
       "detail": "submit-resource-form"
+    }
+  },
+  {
+    "name": "Ted Kangaroo",
+    "category": [
+      "equipment",
+      "sensory",
+      "adaptive-toys"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "Sensory seating and calming tools for children and teens: sensory chairs, rockers, squeeze seats, barrel rolls, a corner nook, compression wear, weighted items and visual timers. Designed for autism, ADHD and sensory processing needs. Some items are listed as HSA/FSA eligible.",
+    "phone": "",
+    "website": "https://ted-kangaroo.com",
+    "address": "",
+    "ageRange": "3+",
+    "disabilityTypes": [
+      "autism",
+      "adhd",
+      "sensory-processing"
+    ],
+    "cost": "Varies",
+    "tags": [
+      "sensory chair",
+      "sensory seating",
+      "rocker",
+      "squeeze seat",
+      "weighted",
+      "compression",
+      "visual timer",
+      "calming",
+      "HSA/FSA"
+    ],
+    "source": "https://ted-kangaroo.com",
+    "lastScraped": "",
+    "dateAdded": "2026-12-04",
+    "origin": {
+      "type": "curated",
+      "detail": "added by Nicole with the gift guide post, 4 Dec 2026"
     }
   }
 ]
