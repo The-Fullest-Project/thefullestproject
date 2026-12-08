@@ -85,6 +85,7 @@ block_types: &block_types
     summary: "Way to help — {{fields.heading}}"
     fields:
       - { label: "Show this section", name: "visible", widget: "boolean", default: true }
+      - { label: "Coming soon", name: "comingSoon", widget: "boolean", default: false, required: false, hint: "On: shows a Coming soon ribbon and greys out the button so it can't be clicked. Turn off when this is ready." }
       - { label: "Large emoji", name: "emoji", widget: "string", hint: "Shown big above the heading, e.g. 🧩" }
       - { label: "Heading", name: "heading", widget: "string" }
       - { label: "Intro text", name: "intro", widget: "text" }

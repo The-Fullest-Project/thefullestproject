@@ -9,16 +9,27 @@
    In `inGrid` mode the whole thing collapses into one equal-height card for a
    grid the page supplies. `shortIntro` is used there when present, because the
    full intro paragraph is written for a full-width section and would blow out
-   the tile. #}
+   the tile.
+
+   `comingSoon: true` lays a "Coming soon" ribbon across the card and swaps its
+   button for a greyed, non-clickable one (a span, so there is no link to
+   follow). Switch it off in the Content Manager when the action goes live. #}
 {%- if inGrid -%}
-<section class="card p-6 flex flex-col text-center h-full" data-block-id="{{ blockId }}" data-block-type="tierCard" data-block-index="{{ blockIndex }}">
+<section class="card p-6 flex flex-col text-center h-full{% if block.comingSoon %} relative overflow-hidden{% endif %}" data-block-id="{{ blockId }}" data-block-type="tierCard" data-block-index="{{ blockIndex }}">
+  {%- if block.comingSoon %}
+  <div class="coming-soon-ribbon">Coming soon</div>
+  {%- endif %}
   <div class="text-4xl mb-2" aria-hidden="true">{{ block.emoji }}</div>
   <h2 class="text-xl font-bold mb-2" style="color: var(--color-primary);" data-block-field="heading">{{ block.heading }}</h2>
   <p class="text-sm mb-5" style="color: var(--color-text-light);" data-block-field="shortIntro">
     {{ block.shortIntro | default(block.intro) }}
   </p>
   <div class="mt-auto">
+    {%- if block.comingSoon %}
+    <span class="btn-primary btn-disabled inline-block" aria-disabled="true" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</span>
+    {%- else %}
     <a href="{{ block.card.ctaUrl }}" class="btn-primary no-underline inline-block" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</a>
+    {%- endif %}
     {%- if block.footnote and block.footnote.text %}
     <p class="text-xs mt-3" style="color: var(--color-text-light);" data-block-field="footnote.text">
       {{ block.footnote.text }} <a href="{{ block.footnote.url }}" class="font-semibold" style="color: var(--color-secondary);">{{ block.footnote.linkLabel }} &rarr;</a>
@@ -36,7 +47,10 @@
         {{ block.intro }}
       </p>
     </div>
-    <div class="card p-8{% if block.card.layout != 'icon' %} text-center{% endif %}{% if block.footnote and block.footnote.text %} mb-6{% endif %}"{% if block.card.borderColor %} style="border: 2px solid var(--color-{{ block.card.borderColor }});"{% endif %}>
+    <div class="card p-8{% if block.comingSoon %} relative overflow-hidden{% endif %}{% if block.card.layout != 'icon' %} text-center{% endif %}{% if block.footnote and block.footnote.text %} mb-6{% endif %}"{% if block.card.borderColor %} style="border: 2px solid var(--color-{{ block.card.borderColor }});"{% endif %}>
+      {%- if block.comingSoon %}
+      <div class="coming-soon-ribbon">Coming soon</div>
+      {%- endif %}
       {%- if block.card.layout == 'icon' %}
       <div class="flex items-center gap-2 mb-2 justify-center">
         <span class="text-3xl" aria-hidden="true">{{ block.card.icon }}</span>
@@ -46,14 +60,22 @@
         {{ block.card.body }}
       </p>
       <div class="text-center">
+        {%- if block.comingSoon %}
+        <span class="btn-secondary btn-disabled text-lg px-8 py-4 inline-block" aria-disabled="true" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</span>
+        {%- else %}
         <a href="{{ block.card.ctaUrl }}" class="btn-secondary no-underline text-lg px-8 py-4 inline-block" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</a>
+        {%- endif %}
       </div>
       {%- else %}
       <h3 class="text-xl font-bold mb-3" style="color: var(--color-primary);" data-block-field="card.heading">{{ block.card.heading }}</h3>
       <p class="mb-6" style="color: var(--color-text-light);" data-block-field="card.body">
         {{ block.card.body }}
       </p>
+      {%- if block.comingSoon %}
+      <span class="btn-primary btn-disabled text-lg px-8 py-4 inline-block" aria-disabled="true" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</span>
+      {%- else %}
       <a href="{{ block.card.ctaUrl }}" class="btn-primary no-underline text-lg px-8 py-4 inline-block" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</a>
+      {%- endif %}
       {%- endif %}
     </div>
     {%- if block.footnote and block.footnote.text %}

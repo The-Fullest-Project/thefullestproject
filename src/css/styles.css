@@ -351,3 +351,34 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary);
   font-size: 1.1em;
 }
+
+/* "Coming soon" on a Get Involved card (tierCard `comingSoon`). A gold ribbon
+   across the top-right corner; the card needs `relative overflow-hidden`. */
+.coming-soon-ribbon {
+  position: absolute;
+  top: 1.4rem;
+  right: -2.9rem;
+  width: 11rem;
+  transform: rotate(45deg);
+  background: var(--color-highlight);
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.35rem 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+}
+
+/* A button shown but not usable (e.g. under "Coming soon"). Rendered as a span,
+   so there is no link; this just makes it look unavailable. */
+.btn-disabled,
+.btn-disabled:hover {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
