@@ -34,7 +34,7 @@
   },
   {
     "name": "Family Support & Community Life",
-    "blurb": "Respite, childcare, sibling support, faith communities, groups near you and creators to follow.",
+    "blurb": "Respite, childcare, sibling support, faith communities and groups near you.",
     "slugs": [
       "respite",
       "childcare",
@@ -42,8 +42,7 @@
       "sibling-support",
       "faith",
       "nonprofit",
-      "housing",
-      "influencers"
+      "housing"
     ]
   },
   {
