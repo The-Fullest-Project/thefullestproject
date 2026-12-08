@@ -1192,5 +1192,35 @@
       "source": "https://hereiam.heykubi.com/",
       "lastScraped": "2026-12-05"
     }
+  },
+  {
+    "id": "sub-20261208-c77c76c2",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-08T04:33:01.387Z"
+    },
+    "targetFile": "src/_data/resources/states/NY.json",
+    "payload": {
+      "name": "Medically Modern DME",
+      "category": [
+        "medical"
+      ],
+      "location": "New York",
+      "area": "Statewide (store in Mount Kisco, Westchester County)",
+      "description": "Medically Modern DME supplies diapers, briefs, pull-ups, liners and underpads in youth and adult sizes, delivered anywhere in New York State, with a store at 161 E Main St, Mount Kisco. NY Medicaid may cover adult diapers, briefs, pull-ups, liners and underpads when the ordering practitioner documents medical need, and we check your benefits first. In network with most major insurance plans.",
+      "phone": "(347) 817-1037",
+      "email": "care@medicallymodern.com",
+      "website": "https://www.medicallymoderndme.com/products/incontinence",
+      "address": "161 E Main St, Mount Kisco, NY 10549",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.medicallymoderndme.com/products/incontinence",
+      "lastScraped": "2026-12-08"
+    }
   }
 ]
