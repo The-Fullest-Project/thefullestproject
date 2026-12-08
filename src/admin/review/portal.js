@@ -473,6 +473,14 @@
     meta.appendChild(originBadge(item.origin));
     meta.appendChild(el('span', 'text-xs', 'Submitted ' + fmtDate(item.origin && item.origin.submittedAt)));
     titleWrap.appendChild(meta);
+    // A note written while preparing the item for review (e.g. "Probably not
+    // relevant: general climate news"). Lives on the envelope, not the payload,
+    // so it never reaches the live site.
+    if (item.reviewNote) {
+      var noteEl = el('p', 'text-sm mt-2 font-semibold', item.reviewNote);
+      noteEl.style.color = /^Probably not/.test(item.reviewNote) ? '#b91c1c' : 'var(--color-primary)';
+      titleWrap.appendChild(noteEl);
+    }
     top.appendChild(titleWrap);
     card.appendChild(top);
 
