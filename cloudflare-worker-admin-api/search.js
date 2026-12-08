@@ -184,7 +184,7 @@ function countFallback(env, ctx, day, reason) {
   if (ctx && ctx.waitUntil) ctx.waitUntil(p);
 }
 
-async function visitorKey(env, request, day) {
+export async function visitorKey(env, request, day) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   const salt = env.EDIT_SESSION_SECRET || env.TURNSTILE_SECRET_KEY || "tfp-search";
   const bytes = new TextEncoder().encode(`${day}|${ip}|${salt}`);
@@ -202,7 +202,7 @@ export function errorCode(code) {
 }
 
 /** {ok, code}: code is Cloudflare's first error code when the check fails. */
-async function verifyTurnstile(env, token, request) {
+export async function verifyTurnstile(env, token, request) {
   if (!token || typeof token !== "string" || token.length > 4096) return { ok: false, code: "no-token" };
   const form = new FormData();
   form.append("secret", env.TURNSTILE_SECRET_KEY);
@@ -228,7 +228,7 @@ async function verifyTurnstile(env, token, request) {
  * src/_data/categories.json through the loader worker.js passes in, and kept
  * for an hour so a busy day doesn't spend the GitHub API allowance.
  */
-async function loadCategories(env, deps) {
+export async function loadCategories(env, deps) {
   if (categoryCache && Date.now() - categoryCache.at < CATEGORY_CACHE_MS) return categoryCache.list;
   const list = await deps.loadCategories(env);
   const clean = (Array.isArray(list) ? list : [])
@@ -308,7 +308,7 @@ export function cleanResult(raw, categories) {
 }
 
 /** One structured-output call to the Messages API. */
-async function askClaude(env, model, { system, schema, user, maxTokens }) {
+export async function askClaude(env, model, { system, schema, user, maxTokens }) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), AI_TIMEOUT_MS);
   // Server-side refusal fallback exists for Opus/Sonnet/Fable, not Haiku.
