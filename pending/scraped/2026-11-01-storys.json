@@ -16,7 +16,8 @@
       "category": "Inclusion",
       "date": "2026-10-27",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-f894c14c",
@@ -35,7 +36,8 @@
       "category": "Inclusion",
       "date": "2026-10-29",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-b47b20c1",
@@ -54,7 +56,8 @@
       "category": "Story",
       "date": "2026-10-26",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-3de2887a",
@@ -73,7 +76,8 @@
       "category": "Story",
       "date": "2026-10-30",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-90d0540a",
@@ -92,7 +96,8 @@
       "category": "Achievement",
       "date": "2026-10-27",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-64f092cd",
@@ -111,7 +116,8 @@
       "category": "Achievement",
       "date": "2026-10-27",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-6a89e518",
@@ -130,7 +136,8 @@
       "category": "News",
       "date": "2026-11-01",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-952ffbe8",
@@ -149,7 +156,8 @@
       "category": "News",
       "date": "2026-10-30",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-68d78693",
@@ -168,7 +176,8 @@
       "category": "Education",
       "date": "2026-10-27",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-e5a9209d",
@@ -187,7 +196,8 @@
       "category": "Education",
       "date": "2026-10-26",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-babf7def",
@@ -206,7 +216,8 @@
       "category": "Story",
       "date": "2026-10-30",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-bba0431a",
@@ -225,7 +236,8 @@
       "category": "Story",
       "date": "2026-10-30",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-c0f467e4",
@@ -244,7 +256,8 @@
       "category": "Story",
       "date": "2026-10-28",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-6fc6ffb7",
@@ -263,7 +276,8 @@
       "category": "Story",
       "date": "2026-10-28",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   },
   {
     "id": "sty-20261101-813b8f3d",
@@ -282,6 +296,7 @@
       "category": "Story",
       "date": "2026-10-30",
       "addedDate": "2026-11-01"
-    }
+    },
+    "keep": true
   }
 ]

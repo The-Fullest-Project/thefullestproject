@@ -31,6 +31,17 @@
     blog: 'Blog Articles'
   };
   var TYPE_ORDER = ['submission', 'resource', 'story', 'spotlight', 'blog'];
+  // Review Queue filter chips. "always" chips show even at 0, so the three the
+  // team asked for (8 Dec 2026) are always there; Spotlights appears only when
+  // there are some, so nothing in the queue is ever unreachable.
+  var QUEUE_FILTERS = [
+    { key: 'all', label: 'All', types: TYPE_ORDER },
+    { key: 'submission', label: 'Website Submissions', types: ['submission'], always: true },
+    { key: 'resource', label: 'Scraped Resources', types: ['resource'], always: true },
+    { key: 'news', label: 'News', types: ['story', 'blog'], always: true },
+    { key: 'spotlight', label: 'Spotlights', types: ['spotlight'] }
+  ];
+  var queueFilter = 'all';
 
   var state = {
     token: sessionStorage.getItem(TOKEN_KEY) || '',
@@ -376,7 +387,39 @@
       return;
     }
 
+    // Filter chips: show one kind of item at a time. "News" covers both
+    // story and blog items, since both end up on the Stories & News page.
+    var countOf = function(types) {
+      return items.filter(function(i) { return types.indexOf(i.type) !== -1; }).length;
+    };
+    var filters = QUEUE_FILTERS.filter(function(f) { return f.key === 'all' || f.always || countOf(f.types) > 0; });
+    if (!filters.some(function(f) { return f.key === queueFilter; })) queueFilter = 'all';
+    var bar = el('div', 'flex flex-wrap items-center gap-2 mb-6');
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'Show');
+    bar.appendChild(el('span', 'text-sm font-semibold mr-1', 'Show:'));
+    filters.forEach(function(f) {
+      var n = f.key === 'all' ? items.length : countOf(f.types);
+      var active = f.key === queueFilter;
+      var chip = el('button', 'text-sm font-semibold px-3 py-1.5 rounded-full border', f.label + ' (' + n + ')');
+      chip.type = 'button';
+      chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+      chip.style.borderColor = 'var(--color-primary)';
+      chip.style.backgroundColor = active ? 'var(--color-primary)' : 'white';
+      chip.style.color = active ? 'white' : 'var(--color-primary)';
+      chip.addEventListener('click', function() { queueFilter = f.key; renderQueue(); });
+      bar.appendChild(chip);
+    });
+    panel.appendChild(bar);
+    var shownTypes = queueFilter === 'all' ? TYPE_ORDER
+      : QUEUE_FILTERS.filter(function(f) { return f.key === queueFilter; })[0].types;
+    if (countOf(shownTypes) === 0) {
+      panel.appendChild(el('p', 'card p-6 text-center font-semibold', 'Nothing waiting in this group.'));
+      return;
+    }
+
     TYPE_ORDER.forEach(function(type) {
+      if (shownTypes.indexOf(type) === -1) return;
       var group = items.filter(function(i) { return i.type === type; });
       if (group.length === 0) return;
 

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "blg-20261208-1367db10",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-08T05:12:34.646989+00:00"
+    },
+    "payload": {
+      "title": "ESCWA Wins 2027 Global Award for Disability Inclusion - Mirage News",
+      "source": "Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0dqdXdlQ042aTNXNlBLb1ZZTUpWaWFrRUczV050NjBTLWtNMUZMaFB1WGNqekxRcUZXT2VGcHZQWUFIZ29HUzlEU0lNVHVKTy1pMkwyRFp5MEJRWm5XWENwTlZ5bmhlbm9WbzlMMzEyeUlNbEVYRVA4eTFsTVo5TTdrMUMtUQ?oc=5",
+      "date": "2026-12-03",
+      "category": "Adaptive Technology",
+      "slug": "escwa-wins-2027-global-award-for-disability-inclusion-mirage"
+    }
+  },
+  {
+    "id": "blg-20261208-eef5b7f0",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-08T05:12:34.647013+00:00"
+    },
+    "payload": {
+      "title": "Jeopardising success: policy, practice and culture create barriers for disabled pre-service teachers - EducationHQ",
+      "source": "EducationHQ",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1ZwRkRHZGg5Xy1JZDFmWDJqOFNtM3ZHa2dsaENHaDFJNEYzY21BVHZHX0UwdUxVbm1WUEdfTXhYUkNtSW1Cc1NkempIQnlXcTBrU1ZWMDJuakhvOHRkb0F0R2FNWVA1X0dTdTZ2Z2hfZGlzdTkzLVhUemtEWG0tQWFaakw1bjhQbkNJN2tURm1SSUNRYUdXU1dTaEVSZ0s0bGhXQWhKMzU2QQ?oc=5",
+      "date": "2026-12-04",
+      "category": "Education",
+      "slug": "jeopardising-success-policy-practice-and-culture-create-barr"
+    }
+  },
+  {
+    "id": "blg-20261208-29f4f67f",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-08T05:12:34.647022+00:00"
+    },
+    "payload": {
+      "title": "How Cross-Movement Collaboration Can Advance Disabled People’s Reproductive Equity - Center for American Progress",
+      "source": "Center for American Progress",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkVNa2tZaEtfbjZDMWFuR0kzMnBhd01ib1V3Vmg2d0RTNUNaMjk4S0FRVlN4d2twNFJlUXVyc0Q4aFFsVzMycG9GMGFaQ1NxU0VsbHpSMU5iV21HMy1ZVUFWZjdGRFhPU19hWXBfUXdnVC13ZWJDZE56dkxzb1owMWZ3NzhXMGhHVFZvWUhHbDdvRjAwRzR6UFBXU3IxMTZxZUJCQnFFWTJCdFZpNHd6bVRvRi02dnJJQ01TZTY5R3U?oc=5",
+      "date": "2026-12-03",
+      "category": "Resources",
+      "slug": "how-cross-movement-collaboration-can-advance-disabled-people"
+    }
+  }
+]

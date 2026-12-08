@@ -182,6 +182,12 @@ def scrape():
     # Seed dedup with everything already live or pending, once for the whole run.
     seen = all_live_resource_keys() | pending_store.load_pending_keys("resource")
     total_queued = 0
+    # Circuit breaker. Each failing state can cost ~4 minutes (two 120 s reads),
+    # so when Overpass is down a full 51-state sweep ran ~6 hours and hit
+    # GitHub's job limit, cancelling every later step (stories, gigs, deploy)
+    # for five straight weeks in Nov-Dec 2026. Stop after a few in a row.
+    max_consecutive_fail = int_env("TFP_OSM_MAX_CONSECUTIVE_FAIL", 3)
+    consecutive_fail = 0
 
     for i, code in enumerate(states):
         if max_total and total_queued >= max_total:
@@ -192,8 +198,13 @@ def scrape():
             candidates = _candidates_for_state(code, cap)
         except Exception as e:  # per-state failure: logged, surfaced by finish()
             run.fail_target(f"{code}: {e}")
+            consecutive_fail += 1
+            if max_consecutive_fail and consecutive_fail >= max_consecutive_fail:
+                print(f"  {consecutive_fail} states failed in a row; Overpass looks down, stopping the sweep")
+                break
             continue
 
+        consecutive_fail = 0
         run.succeed(seen=len(candidates))
         queued, seen = queue_new_resources(
             candidates, "osm_overpass",

@@ -202,6 +202,10 @@ def _prune_threshold(env, news_age, scraper_resource_age):
     so reviewers get ample time. Human-entered items (submission / quick-submit /
     bulk-import) are NEVER auto-pruned.
     """
+    # "keep": true pins an item until a person approves or rejects it (used for
+    # the Oct-Nov 2026 stories restored after the clean-up removed them unread).
+    if env.get("keep"):
+        return None
     t = env.get("type")
     if t in NEWS_TYPES:
         return news_age

@@ -1222,5 +1222,37 @@
       "source": "https://www.medicallymoderndme.com/products/incontinence",
       "lastScraped": "2026-12-08"
     }
+  },
+  {
+    "id": "sub-20261208-7a775580",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-08T04:55:16.605Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Test Creator (TikTok)",
+      "category": [
+        "influencers"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Adaptive tips",
+      "phone": "",
+      "email": "",
+      "website": "https://www.tiktok.com/@test",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "tiktok"
+      ],
+      "source": "https://www.tiktok.com/@test",
+      "lastScraped": "2026-12-08"
+    }
   }
 ]

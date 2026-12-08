@@ -111,15 +111,15 @@
     "disabilityTypes": [],
     "cost": "",
     "tags": [
-      "disability",
-      "tax-advantaged",
-      "savings",
       "able-act",
       "financial-planning",
-      "financial"
+      "tax-advantaged",
+      "savings",
+      "financial",
+      "disability"
     ],
     "source": "https://www.ablenrc.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "AbleData",
@@ -139,7 +139,7 @@
       "assistive-tech"
     ],
     "source": "https://abledata.acl.gov/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "AbleGamers Charity",
@@ -557,7 +557,7 @@
       "camps"
     ],
     "source": "https://www.acacamps.org/campers-families/find-a-camp",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "AngelSense GPS Tracker",
@@ -703,7 +703,7 @@
       "assistive-tech"
     ],
     "source": "https://www.at3center.net/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Autism Speaks",
@@ -1088,15 +1088,15 @@
     "disabilityTypes": [],
     "cost": "",
     "tags": [
-      "support",
-      "anticipatory-grief",
-      "mental-health",
-      "caregiver",
       "help-desk",
-      "grief"
+      "caregiver",
+      "grief",
+      "anticipatory-grief",
+      "support",
+      "mental-health"
     ],
     "source": "https://www.caregiveraction.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Carewell",
@@ -1357,7 +1357,7 @@
       "assistive-tech"
     ],
     "source": "https://www.closingthegap.com/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Coalition for Responsible Home Education (CRHE)",
@@ -1649,7 +1649,7 @@
       "early-intervention"
     ],
     "source": "https://ectacenter.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Easterseals",
@@ -1957,7 +1957,7 @@
       "insurance"
     ],
     "source": "https://familyvoices.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Feeding Matters",
@@ -2086,7 +2086,7 @@
       "medical"
     ],
     "source": "https://palfreyassociates.com/disability-friendly-doctor/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Firefly by Leckey",
@@ -2487,7 +2487,7 @@
       "housing"
     ],
     "source": "https://www.hud.gov/program_offices/fair_housing_equal_opp/disability_overview",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "HumanWare - Braille & Low Vision",
@@ -3238,7 +3238,7 @@
       "sports"
     ],
     "source": "https://www.miracleleague.com/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "MobilityWorks",
@@ -3473,7 +3473,7 @@
       "financial"
     ],
     "source": "https://www.ndrn.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "National Down Syndrome Congress",
@@ -3895,7 +3895,7 @@
       "transition"
     ],
     "source": "https://www.pacer.org/transition/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Parent Center Hub (CPIR)",
@@ -4108,7 +4108,7 @@
     "area": "",
     "description": "Disability parenting podcast covering real experiences of raising children with disabilities. Offers community and shared stories for caregivers navigating the disability parenting journey.",
     "phone": "",
-    "website": "",
+    "website": "https://www.instagram.com/raisingdisabledpodcast/",
     "instagram": "https://www.instagram.com/raisingdisabledpodcast/",
     "address": "",
     "ageRange": "",
@@ -4121,12 +4121,15 @@
       "disability",
       "influencer"
     ],
-    "source": "",
+    "source": "https://www.instagram.com/raisingdisabledpodcast/",
     "lastScraped": "2026-03-08",
     "dateAdded": "2026-03-08",
     "origin": {
       "type": "scraper",
       "detail": "legacy-backfill"
+    },
+    "socials": {
+      "instagram": "https://www.instagram.com/raisingdisabledpodcast/"
     }
   },
   {
@@ -4182,7 +4185,7 @@
       "emergency"
     ],
     "source": "https://www.ready.gov/disability",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Rebuilding Together",
@@ -4202,7 +4205,7 @@
       "home-modifications"
     ],
     "source": "https://www.rebuildingtogether.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Rifton Equipment",
@@ -4410,15 +4413,15 @@
     "disabilityTypes": [],
     "cost": "",
     "tags": [
-      "support",
-      "sibling-support",
-      "advocacy",
       "peer",
       "sibling",
-      "network"
+      "advocacy",
+      "network",
+      "sibling-support",
+      "support"
     ],
     "source": "https://www.siblingleadership.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Sibling Support Project (Sibshops)",
@@ -4438,7 +4441,7 @@
       "sibling-support"
     ],
     "source": "https://siblingsupport.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Smartbox - Grid AAC",
@@ -4490,7 +4493,7 @@
       "financial"
     ],
     "source": "https://www.ssa.gov/benefits/disability/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Sonic Alert",
@@ -4634,7 +4637,7 @@
       "planning"
     ],
     "source": "https://www.specialneedsalliance.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Special Olympics",
@@ -4654,7 +4657,7 @@
       "sports"
     ],
     "source": "https://www.specialolympics.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "SPED Homeschool",
@@ -5259,7 +5262,7 @@
       "transition"
     ],
     "source": "https://thinkcollege.net/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "This Beach Is Loud!",
@@ -10142,7 +10145,7 @@
       "mental-health"
     ],
     "source": "https://www.nami.org/",
-    "lastScraped": "2026-11-01"
+    "lastScraped": "2026-12-08"
   },
   {
     "name": "Medically Complex Caregiver",

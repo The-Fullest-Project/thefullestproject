@@ -15,7 +15,8 @@
       "date": "2026-10-29",
       "category": "Caregiver Tips",
       "slug": "americas-caregiver-crisis-is-also-a-mental-health-crisis-wsb"
-    }
+    },
+    "keep": true
   },
   {
     "id": "blg-20261101-3f25f8df",
@@ -33,7 +34,8 @@
       "date": "2026-10-29",
       "category": "Adaptive Technology",
       "slug": "iep-teams-must-consider-assistive-technology-which-may-inclu"
-    }
+    },
+    "keep": true
   },
   {
     "id": "blg-20261101-2016c20c",
@@ -51,6 +53,7 @@
       "date": "2026-10-31",
       "category": "Resources",
       "slug": "commentary-a-new-approach-to-closing-the-disability-wealth-g"
-    }
+    },
+    "keep": true
   }
 ]

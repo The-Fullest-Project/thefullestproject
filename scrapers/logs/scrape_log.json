@@ -1,60 +1,5 @@
 [
   {
-    "scraper": "blog_content",
-    "timestamp": "2026-07-19T03:17:17.167908",
-    "entries_found": 1,
-    "entries": [
-      {
-        "action": "no_new_posts"
-      }
-    ]
-  },
-  {
-    "scraper": "osm_overpass",
-    "timestamp": "2026-07-26T03:36:04.703099",
-    "status": "PARTIAL",
-    "targets_attempted": 51,
-    "targets_succeeded": 45,
-    "entries_found": 913,
-    "entries_queued": 131,
-    "entries": [
-      {
-        "action": "error",
-        "name": "OH: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "WA: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "WY: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "AR: HTTP Error 504: Gateway Timeout"
-      },
-      {
-        "action": "error",
-        "name": "IA: HTTP Error 504: Gateway Timeout"
-      },
-      {
-        "action": "error",
-        "name": "NH: HTTP Error 504: Gateway Timeout"
-      }
-    ]
-  },
-  {
-    "scraper": "cms_providers",
-    "timestamp": "2026-07-26T03:36:07.496533",
-    "status": "OK",
-    "targets_attempted": 2,
-    "targets_succeeded": 2,
-    "entries_found": 79,
-    "entries_queued": 0,
-    "entries": []
-  },
-  {
     "scraper": "spotlight_scraper",
     "timestamp": "2026-07-26T03:37:40.475790",
     "entries_found": 1,
@@ -1041,6 +986,79 @@
         "title": "Commentary: A New Approach to Closing the Disability Wealth Gap - Tennessee Lookout",
         "source": "Tennessee Lookout",
         "slug": "commentary-a-new-approach-to-closing-the-disability-wealth-g"
+      }
+    ]
+  },
+  {
+    "scraper": "osm_overpass",
+    "timestamp": "2026-12-08T05:08:26.280439",
+    "status": "FAILED",
+    "targets_attempted": 3,
+    "targets_succeeded": 0,
+    "entries_found": 0,
+    "entries_queued": 0,
+    "entries": [
+      {
+        "action": "error",
+        "name": "WY: HTTP Error 502: Bad Gateway"
+      },
+      {
+        "action": "error",
+        "name": "AL: The read operation timed out"
+      },
+      {
+        "action": "error",
+        "name": "AK: HTTP Error 502: Bad Gateway"
+      }
+    ]
+  },
+  {
+    "scraper": "spotlight_scraper",
+    "timestamp": "2026-12-08T05:12:32.532741",
+    "entries_found": 3,
+    "entries": [
+      {
+        "action": "queued",
+        "name": "How Colorado Became the Epicenter for Adaptive Sports",
+        "category": "Adventures",
+        "website": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zU05zMzhrVW1OQm9RYXhNNkNvMkZqN0h5ajBZeWRwenRWT3JjT1NqRlNTeUp0am5EVjVuV0Z1NzdHZGF4dGZNSzlEYlVjV1ozOGRWOEw3TnVyVmxfU0FaSHFnbUhwRVZ6YTNuNmtPcUhqYzk4YmVJUkRHdw?oc=5"
+      },
+      {
+        "action": "queued",
+        "name": "AccesSurf Marks 20 Years of Adaptive Ocean Recreation",
+        "category": "Adventures",
+        "website": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFltaWxMQ3dXYUEyQm9qeHJlbnpNVDdmaXR3RGVkQjZ3QVpZQzRQY1g0NDJYbVlMWE1hcnQxRkFBekVfSzVlUlBqa0drY1lnei1TZVpYMU43NjRhamFMVG1UTTgwblpCUzg1UmFiYk1GbmNRc09oaFhRODRxU0RyRnFaYjZfRHhqTmRFN0g4Z1dDdUozNTcwR2FnbHFFMmM?oc=5"
+      },
+      {
+        "action": "queued",
+        "name": "20 Years On",
+        "category": "Community",
+        "website": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXNBNE5sSEdTVGF3ajVBTFJ2WGdDUUhXNVQzM3ZVc0FwSmdfVXZyTDZpZXo1ZUhyM2cxTFdhdjNnUk1jRWJtZHNtOFdhQUZVYVlIVUJRc1Z2RU80ZGZhSlJVYXZpUjJpYTF0UEJpQ00wa3NuenpXQWVEY2ZBdTRYamlLOU55Y3lwRWU5NWRfbzEtZF9OdnBOWEFQczVHU2JTbHI4ZDZPSlRBTnJPVkdwTk91Zw?oc=5"
+      }
+    ]
+  },
+  {
+    "scraper": "blog_content",
+    "timestamp": "2026-12-08T05:12:34.647736",
+    "entries_found": 3,
+    "entries": [
+      {
+        "action": "queued",
+        "title": "ESCWA Wins 2027 Global Award for Disability Inclusion - Mirage News",
+        "source": "Mirage News",
+        "slug": "escwa-wins-2027-global-award-for-disability-inclusion-mirage"
+      },
+      {
+        "action": "queued",
+        "title": "Jeopardising success: policy, practice and culture create barriers for disabled pre-service teachers - EducationHQ",
+        "source": "EducationHQ",
+        "slug": "jeopardising-success-policy-practice-and-culture-create-barr"
+      },
+      {
+        "action": "queued",
+        "title": "How Cross-Movement Collaboration Can Advance Disabled People’s Reproductive Equity - Center for American Progress",
+        "source": "Center for American Progress",
+        "slug": "how-cross-movement-collaboration-can-advance-disabled-people"
       }
     ]
   }

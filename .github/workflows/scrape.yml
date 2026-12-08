@@ -32,6 +32,11 @@ jobs:
           pip install "anthropic>=0.40"
 
       - name: Run scrapers
+        # A hung source must never take the rest of the job down with it (in
+        # Nov-Dec 2026 it hit the 6-hour job limit five weeks running, so stories,
+        # gigs and the deploy never ran). Cap it and carry on.
+        timeout-minutes: 90
+        continue-on-error: true
         env:
           # Bound the weekly review-queue intake so a small team isn't flooded.
           # All 50 states + DC are still covered: osm_overpass rotates the state
@@ -46,7 +51,7 @@ jobs:
           # to free-only extraction if ANTHROPIC_API_KEY is unset.
           TFP_LLM_ENRICH: "1"
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scrapers/run_all.py
+        run: python -u scrapers/run_all.py  # -u: log each scraper as it runs, so a hang shows where
 
       - name: Fill missing fields on queued resources
         env:
