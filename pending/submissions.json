@@ -1284,5 +1284,35 @@
       "source": "https://electricwheelchairshop.com/",
       "lastScraped": "2026-12-08"
     }
+  },
+  {
+    "id": "sub-20261208-9c80e8c6",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-08T14:54:01.322Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Visual Support Tools for Autism – Free Printable Communication Cards",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Families can download and print visual communication cards in English, Spanish and French. A child can point to a picture to show a need or ask for help at home, at school or on an outing. The cards are free to use. The parent-created resource hub also introduces illustrated books about school, hospital visits and friendship for families who want to explore those experiences together.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.visualsupporttoolsasd.com/free-autism-printables/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.visualsupporttoolsasd.com/free-autism-printables/",
+      "lastScraped": "2026-12-08"
+    }
   }
 ]
