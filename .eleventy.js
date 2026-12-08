@@ -56,10 +56,16 @@ module.exports = function(eleventyConfig) {
       external: true
     }));
     const items = [...posts, ...stories].sort((a, b) => b.date - a.date);
+    // Each article knows its own section, so the search results on /blog/ can
+    // label it and colour its icon without looking the section up again.
+    items.forEach(item => {
+      item.section = NEWS_SECTIONS.includes(item.topic) ? item.topic : "Resources";
+      item.sectionSlug = item.section.toLowerCase().replace(/\s+/g, "-");
+    });
     return NEWS_SECTIONS.map(name => ({
       name,
       slug: name.toLowerCase().replace(/\s+/g, "-"),
-      items: items.filter(item => (NEWS_SECTIONS.includes(item.topic) ? item.topic : "Resources") === name)
+      items: items.filter(item => item.section === name)
     }));
   });
 

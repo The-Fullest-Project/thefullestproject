@@ -12,7 +12,29 @@ permalink: /blog/
       {{ pages.blog.intro }}
     </p>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    {# Search: filters every article (not just the four shown per section) by
+       title or section name. Typing hides the sections and shows a flat list;
+       clearing brings the sections back. Works without JS as plain sections.
+       ?q= in the URL pre-fills it. See js/newsSearch.js. #}
+    <div class="max-w-2xl mx-auto mb-10" id="news-search-wrap" hidden>
+      <label for="news-search" class="sr-only">Search Stories &amp; News</label>
+      <input type="search" id="news-search" class="form-input w-full" placeholder="Search articles, e.g. IEP, wheelchair, autism" autocomplete="off">
+      <p id="news-search-count" class="text-sm mt-2 text-center" style="color: var(--color-text-light);" aria-live="polite"></p>
+    </div>
+
+    {% set allNews = [] %}
+    {% for section in collections.newsSections %}{% for item in section.items %}{% set allNews = (allNews.push(item), allNews) %}{% endfor %}{% endfor %}
+    <ul id="news-results" class="max-w-3xl mx-auto flex flex-col gap-5" hidden>
+      {% set showSection = true %}
+      {% for item in allNews | sort(true, false, "date") %}
+      <li data-search="{{ (item.title ~ ' ' ~ item.section) | lower }}">
+        {% include "components/news-link.njk" %}
+      </li>
+      {% endfor %}
+      {% set showSection = false %}
+    </ul>
+
+    <div id="news-sections" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {% for section in collections.newsSections %}
       {% if section.items.length %}
       <section class="card overflow-hidden flex flex-col" aria-labelledby="news-{{ section.slug }}">
@@ -37,3 +59,5 @@ permalink: /blog/
     </div>
   </div>
 </section>
+
+<script src="/js/newsSearch.js"></script>

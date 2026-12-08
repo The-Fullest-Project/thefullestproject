@@ -1,3 +1,12 @@
-{# One article title and date. Expects `item` from collections.newsSections. #}
-<a href="{{ item.url }}" class="font-semibold no-underline" style="color: var(--color-text);"{% if item.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}{% if item.external %}<span class="sr-only"> (opens in a new tab)</span>{% endif %}</a>
-<time class="block text-xs mt-1" datetime="{{ item.date | dateFormat }}" style="color: var(--color-text-light);">{{ item.date | dateFormat }}</time>
+{# One article: a small icon in its section's colour, then the title and date.
+   Expects `item` from collections.newsSections (item.sectionSlug picks the
+   colour). The icon is decorative; the title link carries the meaning. #}
+<div class="flex items-start gap-3">
+  <span class="news-icon news-icon--{{ item.sectionSlug }}" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4h12a2 2 0 0 1 2 2v13a1 1 0 0 0 2 0V8"/><path d="M4 4v14a2 2 0 0 0 2 2h14"/><path d="M8 8h6M8 12h6M8 16h4"/></svg>
+  </span>
+  <div class="min-w-0">
+    <a href="{{ item.url }}" class="font-semibold no-underline" style="color: var(--color-text);"{% if item.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.title }}{% if item.external %}<span class="sr-only"> (opens in a new tab)</span>{% endif %}</a>
+    <span class="block text-xs mt-1" style="color: var(--color-text-light);">{% if showSection %}{{ item.section }} · {% endif %}<time datetime="{{ item.date | dateFormat }}">{{ item.date | dateFormat }}</time></span>
+  </div>
+</div>
