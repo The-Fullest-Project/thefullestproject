@@ -1254,5 +1254,35 @@
       "source": "https://www.tiktok.com/@test",
       "lastScraped": "2026-12-08"
     }
+  },
+  {
+    "id": "sub-20261208-6d09cca2",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-08T06:03:14.086Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Electric Wheelchair Shop",
+      "category": [
+        "equipment"
+      ],
+      "location": "National",
+      "area": "New York, NY",
+      "description": "Electric Wheelchair Shop is a US online retailer of electric wheelchairs, power chairs, mobility scooters, and mobility accessories. Phone: +1 (725) 895-3996. Hours: Mon–Fri 9:00 AM–5:00 PM PT.",
+      "phone": "+1 (725) 895-3996",
+      "email": "",
+      "website": "https://electricwheelchairshop.com/",
+      "address": "476 5th Avenue, New York, NY 10018, United States",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://electricwheelchairshop.com/",
+      "lastScraped": "2026-12-08"
+    }
   }
 ]
