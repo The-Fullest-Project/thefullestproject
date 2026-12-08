@@ -1,40 +1,32 @@
-Weekly Scrape Digest — 2026-11-01
+Weekly Scrape Digest — 2026-12-08
 ==================================================
 
 !! SOURCE HEALTH ALERTS — a scraper may be broken:
-  - osm_overpass: FAILED (0/51 targets ok, 0 parsed)
+  - osm_overpass: FAILED (0/3 targets ok, 0 parsed)
 
 AWAITING REVIEW — approve or reject at https://thefullestproject.org/admin/review/
-  blog: 4 pending (3 new this run)
-  resource: 206 pending
-  spotlight: 6 pending (3 new this run)
-  story: 42 pending (15 new this run)
-  submission: 14 pending
+  blog: 3 pending (3 new this run)
+  spotlight: 3 pending (3 new this run)
+  story: 12 pending (12 new this run)
+  submission: 39 pending (2 new this run)
 
 Scraper: osm_overpass
   Entries processed: 0
-  - [error] UT: HTTP Error 502: Bad Gateway
-  - [error] VT: HTTP Error 502: Bad Gateway
-  - [error] VA: The read operation timed out
-  - [error] WA: HTTP Error 502: Bad Gateway
-  - [error] WV: The read operation timed out
-  - [error] WI: HTTP Error 502: Bad Gateway
-  - [error] WY: The read operation timed out
+  - [error] WY: HTTP Error 502: Bad Gateway
   - [error] AL: The read operation timed out
-  - [error] AK: The read operation timed out
-  - [error] AZ: The read operation timed out
+  - [error] AK: HTTP Error 502: Bad Gateway
 
 Scraper: spotlight_scraper
   Entries processed: 3
-  - [queued] VA awards $352,800 to two Michigan organizations for adaptive sports
-  - [queued] Construction begins on accessible hand-launch dock in Fairhaven
-  - [queued] How a Service Dog in Training Can Advance Disability Inclusion in Belize
+  - [queued] How Colorado Became the Epicenter for Adaptive Sports
+  - [queued] AccesSurf Marks 20 Years of Adaptive Ocean Recreation
+  - [queued] 20 Years On
 
 Scraper: blog_content
   Entries processed: 3
-  - [queued] America’s caregiver crisis is also a mental health crisis - WSB-TV
-  - [queued] IEP Teams Must Consider Assistive Technology, Which May Include Artificial Intelligence - Special Education Action
-  - [queued] Commentary: A New Approach to Closing the Disability Wealth Gap - Tennessee Lookout
+  - [queued] ESCWA Wins 2027 Global Award for Disability Inclusion - Mirage News
+  - [queued] Jeopardising success: policy, practice and culture create barriers for disabled pre-service teachers - EducationHQ
+  - [queued] How Cross-Movement Collaboration Can Advance Disabled People’s Reproductive Equity - Center for American Progress
 
 —
 The Fullest Project | thefullestproject.org

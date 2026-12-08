@@ -1,0 +1,86 @@
+[
+  {
+    "id": "spt-20261208-c183e29e",
+    "type": "spotlight",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "spotlight_scraper",
+      "submittedAt": "2026-12-08T05:12:32.531945+00:00"
+    },
+    "payload": {
+      "name": "How Colorado Became the Epicenter for Adaptive Sports",
+      "description": "How Colorado Became the Epicenter for Adaptive Sports - 5280",
+      "category": "Adventures",
+      "website": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zU05zMzhrVW1OQm9RYXhNNkNvMkZqN0h5ajBZeWRwenRWT3JjT1NqRlNTeUp0am5EVjVuV0Z1NzdHZGF4dGZNSzlEYlVjV1ozOGRWOEw3TnVyVmxfU0FaSHFnbUhwRVZ6YTNuNmtPcUhqYzk4YmVJUkRHdw?oc=5",
+      "socialLinks": {
+        "instagram": "",
+        "facebook": ""
+      },
+      "thumbnail": "/images/spotlights/adventures.svg",
+      "location": "National",
+      "tags": [
+        "adventures",
+        "auto-discovered"
+      ],
+      "featured": false,
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "spt-20261208-192a44e2",
+    "type": "spotlight",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "spotlight_scraper",
+      "submittedAt": "2026-12-08T05:12:32.531971+00:00"
+    },
+    "payload": {
+      "name": "AccesSurf Marks 20 Years of Adaptive Ocean Recreation",
+      "description": "AccesSurf Marks 20 Years of Adaptive Ocean Recreation - Wisevoter",
+      "category": "Adventures",
+      "website": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRFltaWxMQ3dXYUEyQm9qeHJlbnpNVDdmaXR3RGVkQjZ3QVpZQzRQY1g0NDJYbVlMWE1hcnQxRkFBekVfSzVlUlBqa0drY1lnei1TZVpYMU43NjRhamFMVG1UTTgwblpCUzg1UmFiYk1GbmNRc09oaFhRODRxU0RyRnFaYjZfRHhqTmRFN0g4Z1dDdUozNTcwR2FnbHFFMmM?oc=5",
+      "socialLinks": {
+        "instagram": "",
+        "facebook": ""
+      },
+      "thumbnail": "/images/spotlights/adventures.svg",
+      "location": "National",
+      "tags": [
+        "adventures",
+        "auto-discovered"
+      ],
+      "featured": false,
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "spt-20261208-9d333aea",
+    "type": "spotlight",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "spotlight_scraper",
+      "submittedAt": "2026-12-08T05:12:32.531980+00:00"
+    },
+    "payload": {
+      "name": "20 Years On",
+      "description": "20 Years On: How the UN is Advancing Disability Inclusion Across Europe and Central Asia - United Nations Sustainable Development Group",
+      "category": "Community",
+      "website": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXNBNE5sSEdTVGF3ajVBTFJ2WGdDUUhXNVQzM3ZVc0FwSmdfVXZyTDZpZXo1ZUhyM2cxTFdhdjNnUk1jRWJtZHNtOFdhQUZVYVlIVUJRc1Z2RU80ZGZhSlJVYXZpUjJpYTF0UEJpQ00wa3NuenpXQWVEY2ZBdTRYamlLOU55Y3lwRWU5NWRfbzEtZF9OdnBOWEFQczVHU2JTbHI4ZDZPSlRBTnJPVkdwTk91Zw?oc=5",
+      "socialLinks": {
+        "instagram": "",
+        "facebook": ""
+      },
+      "thumbnail": "/images/spotlights/community.svg",
+      "location": "National",
+      "tags": [
+        "community",
+        "auto-discovered"
+      ],
+      "featured": false,
+      "date": "2026-12-08"
+    }
+  }
+]
