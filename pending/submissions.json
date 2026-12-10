@@ -1314,5 +1314,35 @@
       "source": "https://www.visualsupporttoolsasd.com/free-autism-printables/",
       "lastScraped": "2026-12-08"
     }
+  },
+  {
+    "id": "sub-20261210-c8d577e1",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-10T03:52:27.837Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Special Needs Care Network",
+      "category": [
+        "other"
+      ],
+      "location": "National",
+      "area": "Nationwide / virtual",
+      "description": "Special Needs Care Network is a free matching service for families of children with special needs. A dedicated coordinator learns what the child needs, contacts ABA therapy, speech therapy, evaluation and special needs school providers, and matches the family with a good fit nearby. Free for families, nationwide.",
+      "phone": "(804) 384-9904",
+      "email": "kyle@specialneedsusa.com",
+      "website": "https://specialneedsusa.com",
+      "address": "30 N Gould St Ste R, Sheridan, WY 82801",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://specialneedsusa.com",
+      "lastScraped": "2026-12-10"
+    }
   }
 ]
