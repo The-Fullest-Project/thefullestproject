@@ -84,27 +84,6 @@
     "reviewNote": "Maybe relevant: Headline suggests youth wheelchair basketball, likely UK; article not located (article not found; excerpt not written)"
   },
   {
-    "id": "sty-20261004-89446be4",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689127+00:00"
-    },
-    "payload": {
-      "title": "Pedri, Yéremy Pino and Eusebio Ledesma honoured with the Canarias Award for Outstanding Sporting Achievement - Tenerife Weekly",
-      "sourceName": "Tenerife Weekly",
-      "sourceUrl": "https://tenerifeweekly.com/2026/10/02/pedri-yeremy-pino-and-eusebio-ledesma-honoured-with-the-canarias-award-for-outstanding-sporting-achievement/",
-      "excerpt": "Footballers Pedri and Yeremy Pino, recognized as World Cup winners with Spain, and wrestler Eusebio Ledesma are named for the 2026 Canary Islands Sports Awards for individual achievement.",
-      "category": "Achievement",
-      "date": "2026-10-02",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: General sports awards in Spain; no disability angle"
-  },
-  {
     "id": "sty-20261004-0a27ed06",
     "type": "story",
     "status": "pending",
