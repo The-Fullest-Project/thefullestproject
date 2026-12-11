@@ -8,6 +8,8 @@ import {
 import {
   handleSearch, handleSearchOutcome, handleSearchStats, handleSearchTest, searchCors
 } from "./search.js";
+// "Fill in the form for me" on /submit-resource/ (public /draft).
+import { handleDraft } from "./draft.js";
 
 /**
  * Cloudflare Worker: tfp-admin-api
@@ -20,6 +22,7 @@ import {
  *                       (+ Formspree notification forward + Brevo thank-you)
  *   POST /newsletter  — newsletter signup → Brevo double-opt-in
  *   POST /search, POST /search/outcome — AI-assisted resource search (search.js)
+ *   POST /draft — draft a submission from a website link (draft.js)
  *
  * Admin routes (GitHub OAuth token with push permission, or X-Admin-Key):
  *   GET  /pending     — every pending envelope across the store
@@ -95,6 +98,18 @@ export default {
         return searchCors(env, request, res);
       } catch (err) {
         return searchCors(env, request, json({ mode: "fallback", reason: "error" }));
+      }
+    }
+
+    // Same origin list as search: the submit form is on the live and preview sites.
+    if (path === "/draft") {
+      if (request.method === "OPTIONS") {
+        return searchCors(env, request, new Response(null, { status: 204 }));
+      }
+      try {
+        return searchCors(env, request, await handleDraft(request, env, ctx, { loadCategories: loadSearchCategories }));
+      } catch (err) {
+        return searchCors(env, request, json({ mode: "unreadable", reason: "error" }));
       }
     }
 

@@ -29,6 +29,10 @@ SEARCH_DAILY_LIMIT = "15"       # AI searches per visitor per day (Nicole, 14 No
 SEARCH_DAILY_BUDGET_USD = "1.60" # ≈ $50 a month; keyword search takes over when spent
 SEARCH_MODEL = "claude-opus-5-5"
 SEARCH_SIGNED_IN_ONLY = "0"     # "1" once accounts launch, if search moves to signed-in visitors
+DRAFT_ENABLED = "1"             # "0" turns off AI drafts on the submit form (page facts still fill in)
+DRAFT_DAILY_LIMIT = "10"        # AI drafts per visitor per day
+DRAFT_DAILY_BUDGET_USD = "0.50" # separate from the search budget
+DRAFT_MODEL = "claude-haiku-5-5"
 
 # Daily search counts and the per-visitor counter (never what people type).
 # Created 14 Nov 2026 with: npx wrangler kv namespace create SEARCH_STATS
