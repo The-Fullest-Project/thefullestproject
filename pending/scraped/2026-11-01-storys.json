@@ -1,26 +1,5 @@
 [
   {
-    "id": "sty-20261101-676e35b4",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.287927+00:00"
-    },
-    "payload": {
-      "title": "Building climate resilient livelihoods in Timor-Leste with the Kiwa Initiative - International Union for Conservation of Nature",
-      "sourceName": "International Union for Conservation of Nature",
-      "sourceUrl": "https://iucn.org/story/202610/building-climate-resilient-livelihoods-timor-leste-kiwa-initiative",
-      "excerpt": "An IUCN-supported Kiwa Initiative project in Timor-Leste trains rural communities in climate-resilient gardening and water management and helps women earn income from natural dyes and textiles.",
-      "category": "Inclusion",
-      "date": "2026-10-27",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: Climate and livelihoods; disability only a passing mention"
-  },
-  {
     "id": "sty-20261101-f894c14c",
     "type": "story",
     "status": "pending",
