@@ -187,26 +187,5 @@
     },
     "keep": true,
     "reviewNote": "Relevant: US adaptive sports funding"
-  },
-  {
-    "id": "sty-20261011-42aa64a7",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065511+00:00"
-    },
-    "payload": {
-      "title": "Tracy Kashian shares lessons from 60 Ideas in 60 Minutes - The Business Journal",
-      "sourceName": "The Business Journal",
-      "sourceUrl": "https://thebusinessjournal.com/tracy-kashian-community-leadership-60-ideas/",
-      "excerpt": "Fresno property executive Tracy Kashian shares leadership advice from The Business Journal's 60 Ideas in Sixty Minutes event, including staying in touch with tenants and building partnerships early.",
-      "category": "Story",
-      "date": "2026-10-09",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: Business leadership; no disability angle"
   }
 ]
