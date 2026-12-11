@@ -147,27 +147,6 @@
     "reviewNote": "Maybe relevant: Local NY infrastructure; accessibility features are a minor part"
   },
   {
-    "id": "sty-20261004-5fb72961",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689156+00:00"
-    },
-    "payload": {
-      "title": "Mid-State Technical College launches 3 new career paths. Apply now. - stevenspointjournal.com",
-      "sourceName": "stevenspointjournal.com",
-      "sourceUrl": "https://www.yahoo.com/news/articles/mid-state-technical-college-launches-210059492.html",
-      "excerpt": "Mid-State Technical College in Wisconsin adds three programs: Community Health Worker, Therapeutic Activity Specialist and Tree Health Specialist, offering shorter routes into health care, community services and natural resources jobs.",
-      "category": "Story",
-      "date": "2026-09-28",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: Local college programs; disability only implied in one certificate"
-  },
-  {
     "id": "sty-20261004-394111ef",
     "type": "story",
     "status": "pending",
