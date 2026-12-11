@@ -12,6 +12,29 @@ permalink: /submit-resource/
       Know of a program, service, or organization that supports individuals with disabilities? Help us build a more complete directory by sharing it below.
     </p>
 
+    {# Link-first step (js/submitDraft.js). Paste a website and the tfp-admin-api
+       worker drafts the form from that page (/draft, see the worker's draft.js);
+       the person checks it and submits as usual. Hidden without JavaScript, and
+       skipped for the creator form and the Quick Submit bookmarklet, which
+       arrive with their own details. #}
+    <div id="draft-step" class="card p-6 mb-8" hidden
+         data-worker="{{ site.adminWorkerUrl }}/draft" data-sitekey="{{ site.turnstile.siteKey }}">
+      <label for="draft-url" class="block text-lg font-bold mb-1" style="color: var(--color-primary);">Start with their website</label>
+      <p class="text-sm mb-3" style="color: var(--color-text-light);">Paste the link and we'll fill in the form for you. You just check it and press Submit.</p>
+      <div class="flex flex-col sm:flex-row gap-2">
+        <input type="url" id="draft-url" class="form-input flex-1" placeholder="https://www.example.org" autocomplete="url" inputmode="url">
+        <button type="button" id="draft-btn" class="btn-primary shrink-0">Fill in the form for me</button>
+      </div>
+      <div id="draft-turnstile" class="mt-2"></div>
+      <p id="draft-status" class="text-sm mt-3" role="status" aria-live="polite"></p>
+      <button type="button" id="draft-skip" class="text-sm font-semibold mt-2 underline" style="color: var(--color-secondary); background: none; border: 0; padding: 0; cursor: pointer;">No website? Fill in the form yourself</button>
+    </div>
+
+    <div id="draft-note" class="rounded-lg p-4 mb-6 text-sm" style="background-color: var(--color-warm-light); border: 2px solid var(--color-highlight);" hidden>
+      <strong>We filled this in from the website.</strong> Please check each field and change anything that isn't right. Our team also reviews every submission before it goes on the site.
+      <span id="draft-note-extra" class="block mt-2"></span>
+    </div>
+
     <form id="resource-form" action="https://formspree.io/f/{{ site.formspree.submitResource }}" method="POST"
       data-worker-url="{{ site.adminWorkerUrl }}/submit" data-newsletter-url="{{ site.adminWorkerUrl }}/newsletter" class="space-y-6">
       <input type="hidden" id="resource-origin" name="submissionSource" value="site-form">
@@ -101,8 +124,10 @@ permalink: /submit-resource/
       </div>
 
       <!-- Resource contact info: all optional, three boxes -->
-      <fieldset id="resource-contact" class="border rounded-lg p-4" style="border-color: #E2E8F0;">
-        <legend class="text-sm font-semibold px-2">Resource/Organization Contact Information</legend>
+      <details id="resource-contact" class="border rounded-lg p-4" style="border-color: #E2E8F0;">
+      <summary class="text-sm font-semibold cursor-pointer">More details (optional): phone, email, address</summary>
+      <fieldset class="mt-4">
+        <legend class="sr-only">Resource/Organization Contact Information</legend>
         <div class="space-y-4">
           <div>
             <label for="resource-phone" class="block text-sm font-semibold mb-2">Phone (optional)</label>
@@ -118,6 +143,7 @@ permalink: /submit-resource/
           </div>
         </div>
       </fieldset>
+      </details>
 
       <!-- About you + newsletter opt-in -->
       <div class="rounded-lg p-4 space-y-4" style="background-color: var(--color-warm-light);">
@@ -149,6 +175,7 @@ permalink: /submit-resource/
   </div>
 </section>
 
+<script src="/js/submitDraft.js"></script>
 <script>
 // Auto-fill form fields from URL params (used by bookmarklet)
 (function() {
@@ -308,6 +335,29 @@ permalink: /submit-resource/
     var wantsList = !!(optin && optin.checked);
     var listEmail = emailField ? emailField.value.trim() : '';
 
+    var isCreator = new URLSearchParams(window.location.search).get('type') === 'creator';
+    // Both paths land on our own /thank-you/ page rather than Formspree's.
+    function thankYou(joinedList) {
+      var q = [];
+      if (isCreator) q.push('type=creator');
+      if (joinedList) q.push('list=1');
+      window.location.href = '/thank-you/' + (q.length ? '?' + q.join('&') : '');
+    }
+    // Worker unreachable: send to Formspree in the background (its AJAX mode,
+    // free plan) and still show our page. Only if that fails too does the
+    // browser post the form natively and land on Formspree's own page.
+    function viaFormspree() {
+      return fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function(res) {
+        if (!res.ok) throw new Error('formspree ' + res.status);
+        thankYou(false);
+      })
+      .catch(function() {
+        form.removeEventListener('submit', handler);
+        form.submit();
+      });
+    }
+
     fetch(workerUrl, { method: 'POST', body: new FormData(form) })
     .then(function(res) {
       if (res.status >= 500) { throw { fallback: true }; }
@@ -315,21 +365,16 @@ permalink: /submit-resource/
     })
     .then(function(result) {
       if (result.ok) {
-        var msg = result.data.message || 'Thank you! Your resource has been submitted for review.';
+        var joined = false;
         if (wantsList && listEmail && newsletterUrl && newsletterUrl.indexOf('http') === 0) {
           var nl = new FormData();
           nl.append('email', listEmail);
-          fetch(newsletterUrl, { method: 'POST', body: nl }).catch(function() {});
-          msg += ' We’ve also emailed you a link to confirm joining our list — click it to finish signing up.';
+          // keepalive lets the request finish after we navigate away.
+          fetch(newsletterUrl, { method: 'POST', body: nl, keepalive: true }).catch(function() {});
+          joined = true;
         }
-        status.textContent = msg;
-        status.className = 'mt-4 p-4 rounded-lg text-center font-semibold';
-        status.style.backgroundColor = 'var(--color-warm-light)';
-        status.style.color = 'var(--color-primary)';
-        form.reset();
-        document.getElementById('tag-chips').textContent = '';
-        document.getElementById('tags-value').value = '';
-        if (emailLabel) emailLabel.textContent = 'Your Email';
+        thankYou(joined);
+        return;
       } else {
         status.textContent = 'Error: ' + (result.data.error || 'Something went wrong') + '. Please check the form and try again.';
         status.className = 'mt-4 p-4 rounded-lg text-center font-semibold';
@@ -338,8 +383,7 @@ permalink: /submit-resource/
       }
     })
     .catch(function() {
-      form.removeEventListener('submit', handler);
-      form.submit();
+      return viaFormspree();
     })
     .finally(function() {
       btn.disabled = false;

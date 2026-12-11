@@ -382,3 +382,22 @@ h1, h2, h3, h4, h5, h6 {
   transform: none;
   box-shadow: none;
 }
+
+/* Stories & News: the small icon before each article title, coloured by the
+   article's section to match that section's banner (components/news-art.njk). */
+.news-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  margin-top: 0.1rem;
+  color: white;
+  background: var(--color-primary);
+}
+.news-icon--caregiver-tips { background: var(--color-secondary); }
+.news-icon--resources { background: var(--color-accent); }
+.news-icon--expert-insights { background: var(--color-highlight); color: var(--color-text); }
+.news-icon--education { background: var(--color-warm); color: var(--color-primary); }

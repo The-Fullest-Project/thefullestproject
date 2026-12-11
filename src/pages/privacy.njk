@@ -23,6 +23,14 @@ permalink: /privacy/
     <li><strong>Data processing:</strong> Gig submissions are processed by a Cloudflare Worker that stores gig data in our site's source repository. Gig data is retained until the gig expires or is closed by the poster.</li>
   </ul>
 
+  <h2 class="text-2xl font-bold mb-4" style="color: var(--color-primary);">Submitting a Resource</h2>
+  <p class="mb-4">When you paste a website link and use "Fill in the form for me":</p>
+  <ul class="list-disc pl-6 mb-6 space-y-2">
+    <li><strong>What happens to the link:</strong> We read that public web page and send its text to Anthropic's Claude AI, which drafts the form for you to check. Nothing about you is sent, and we don't store the link or the draft.</li>
+    <li><strong>Counts and limits:</strong> We keep daily totals. To apply the daily limit, we keep a scrambled code made from your internet address for two days; it can't be turned back into the address.</li>
+    <li><strong>Bot check:</strong> Cloudflare Turnstile checks that the request comes from a person before the AI runs.</li>
+  </ul>
+
   <h2 class="text-2xl font-bold mb-4" style="color: var(--color-primary);">How We Use Your Information</h2>
   <ul class="list-disc pl-6 mb-6 space-y-2">
     <li>To respond to your inquiries and messages</li>
