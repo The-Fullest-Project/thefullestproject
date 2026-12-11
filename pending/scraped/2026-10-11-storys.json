@@ -189,27 +189,6 @@
     "reviewNote": "Relevant: US adaptive sports funding"
   },
   {
-    "id": "sty-20261011-53537b3b",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065504+00:00"
-    },
-    "payload": {
-      "title": "Free Grants and Programs for Small Business - U.S. Chamber of Commerce",
-      "sourceName": "U.S. Chamber of Commerce",
-      "sourceUrl": "https://www.uschamber.com/co/run/business-financing/small-business-grants-and-programs",
-      "excerpt": "A regularly updated U.S. Chamber of Commerce list of government and private grants, loans and programs for small businesses, with a short section of resources for entrepreneurs with disabilities.",
-      "category": "Story",
-      "date": "2026-10-08",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: General small-business funding list; disability is a small section"
-  },
-  {
     "id": "sty-20261011-42aa64a7",
     "type": "story",
     "status": "pending",
