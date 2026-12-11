@@ -189,27 +189,6 @@
     "reviewNote": "Relevant: US adaptive sports funding"
   },
   {
-    "id": "sty-20261011-d8ee9251",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065496+00:00"
-    },
-    "payload": {
-      "title": "Veterans’ Sports Program Funding Paused; Kharkiv Gym Launches Suspended Memberships to Support Veterans - Inkorr",
-      "sourceName": "Inkorr",
-      "sourceUrl": "https://inkorr.com/en/prijom-zaavok-na-programu-veteranskij-sport-prizupineno-klub-u-harkovi-zaprovadiv-pidviseni-abonementi-dla-veteraniv-349467",
-      "excerpt": "Ukraine paused applications for its Veterans' Sports program after funds ran out; a Kharkiv gym now lets members buy 'suspended' memberships for veterans, two of whom, both amputees, describe sport as key to recovery.",
-      "category": "Story",
-      "date": "2026-10-05",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Maybe relevant: Rehabilitation sport for injured veterans; Ukraine"
-  },
-  {
     "id": "sty-20261011-53537b3b",
     "type": "story",
     "status": "pending",
