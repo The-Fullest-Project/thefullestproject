@@ -39,7 +39,8 @@
         "text": "Prefer to add one now?",
         "linkLabel": "Submit a resource",
         "url": "/submit-resource/"
-      }
+      },
+      "linkStart": true
     },
     {
       "type": "custom",

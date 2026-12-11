@@ -177,4 +177,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
   btn.addEventListener('click', run);
   urlInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); run(); } });
+
+  // Arriving from the paste-a-website box on the homepage or Get Involved
+  // (components/link-start.njk): start drafting straight away.
+  var startUrl = (params.get('url') || '').trim();
+  if (startUrl) {
+    urlInput.value = startUrl;
+    run();
+  }
 });

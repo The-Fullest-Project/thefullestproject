@@ -73,7 +73,8 @@
         "heading": "Know a resource we're missing?",
         "body": "Add a program, service, or organization that supports individuals with disabilities and their caregivers. It takes about a minute.",
         "ctaLabel": "Add a Resource",
-        "ctaUrl": "/submit-resource/"
+        "ctaUrl": "/submit-resource/",
+        "linkStart": true
       },
       "heading": "Help build the directory",
       "intro": "There are hundreds of programs and communities built to support the disability community, but no central place to find them — so finding the right one still depends on who you know. We're changing that, and every family knows resources others are still searching for. Share what you know; we review each one before it goes live.",

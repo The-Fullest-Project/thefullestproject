@@ -12,7 +12,12 @@
         <p class="text-sm mb-5 flex-grow" style="color: var(--color-text-light);" data-block-field="primary.body">
           {{ block.primary.body }}
         </p>
+        {%- if block.primary.linkStart %}
+        {% set linkStartId = "link-start-" + blockId %}{% set linkStartCompact = false %}
+        {% include "components/link-start.njk" %}
+        {%- else %}
         <a href="{{ block.primary.ctaUrl }}" class="btn-primary no-underline text-center" data-block-field="primary.ctaLabel">{{ block.primary.ctaLabel }}</a>
+        {%- endif %}
       </div>
       <div class="card p-6 flex flex-col" style="border: 2px solid var(--color-pink);">
         <div class="flex items-center gap-2 mb-2">

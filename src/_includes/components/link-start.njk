@@ -1,0 +1,17 @@
+{# Paste-a-link start for the submit form, shown on the homepage and Get Involved.
+   It sends the link to /submit-resource/?url=…, where js/submitDraft.js puts it
+   in the "Start with their website" box and starts drafting straight away, so
+   the visitor's first click already fills in the form.
+   Set `linkStartId` (unique on the page) and optionally `linkStartCompact`
+   (stack the input and button, for narrow cards) before including. #}
+<form action="/submit-resource/" method="get" class="text-left">
+  <label for="{{ linkStartId }}" class="block text-sm font-semibold mb-1" style="color: var(--color-primary);">Paste their website</label>
+  <div class="flex flex-col{% if not linkStartCompact %} sm:flex-row{% endif %} gap-2">
+    <input type="text" id="{{ linkStartId }}" name="url" required class="form-input flex-1 min-w-0"
+      placeholder="www.example.org" inputmode="url" autocomplete="url" spellcheck="false">
+    <button type="submit" class="btn-primary shrink-0">Fill in the form for me</button>
+  </div>
+  <p class="text-xs mt-2" style="color: var(--color-text-light);">
+    We'll fill in the form from their site for you to check. <a href="/submit-resource/" class="font-semibold" style="color: var(--color-secondary);">No website?</a>
+  </p>
+</form>

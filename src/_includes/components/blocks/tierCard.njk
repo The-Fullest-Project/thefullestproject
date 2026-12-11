@@ -13,7 +13,11 @@
 
    `comingSoon: true` lays a "Coming soon" ribbon across the card and swaps its
    button for a greyed, non-clickable one (a span, so there is no link to
-   follow). Switch it off in the Content Manager when the action goes live. #}
+   follow). Switch it off in the Content Manager when the action goes live.
+
+   `linkStart: true` (grid mode) adds the paste-a-website box above the button
+   (components/link-start.njk) and drops the footnote, which only linked to
+   the same form. #}
 {%- if inGrid -%}
 <section class="card p-6 flex flex-col text-center h-full{% if block.comingSoon %} relative overflow-hidden{% endif %}" data-block-id="{{ blockId }}" data-block-type="tierCard" data-block-index="{{ blockIndex }}">
   {%- if block.comingSoon %}
@@ -25,12 +29,19 @@
     {{ block.shortIntro | default(block.intro) }}
   </p>
   <div class="mt-auto">
+    {%- if block.linkStart and not block.comingSoon %}
+    <div class="mb-4">
+      {% set linkStartId = "link-start-" + blockId %}{% set linkStartCompact = true %}
+      {% include "components/link-start.njk" %}
+    </div>
+    <p class="text-xs mb-2 font-semibold" style="color: var(--color-text-light);">Or send them as you browse:</p>
+    {%- endif %}
     {%- if block.comingSoon %}
     <span class="btn-primary btn-disabled inline-block" aria-disabled="true" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</span>
     {%- else %}
     <a href="{{ block.card.ctaUrl }}" class="btn-primary no-underline inline-block" data-block-field="card.ctaLabel">{{ block.card.ctaLabel }}</a>
     {%- endif %}
-    {%- if block.footnote and block.footnote.text %}
+    {%- if block.footnote and block.footnote.text and not block.linkStart %}
     <p class="text-xs mt-3" style="color: var(--color-text-light);" data-block-field="footnote.text">
       {{ block.footnote.text }} <a href="{{ block.footnote.url }}" class="font-semibold" style="color: var(--color-secondary);">{{ block.footnote.linkLabel }} &rarr;</a>
     </p>
