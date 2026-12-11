@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!--
+  Brevo double-opt-in template: "Confirm your subscription".
+  The tfp-admin-api worker sends it (BREVO_DOI_TEMPLATE_ID) when someone joins
+  from any newsletter form. Paste this whole file into Brevo's HTML / code
+  editor. {{ doubleoptin }} is Brevo's confirmation link: keep it on the button
+  and the backup link or the confirm step breaks.
+  Subject:   One click and you're in 💛
+  Preheader: Confirm your email to join the Fullest Community.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirm your subscription</title>
+</head>
+<body style="margin:0; padding:0; background-color:#F6EFDC;">
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all;">Confirm your email to join the Fullest Community.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6EFDC;">
+  <tr>
+    <td align="center" style="padding:32px 16px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px; background-color:#ffffff; border-radius:16px;">
+        <tr>
+          <td align="center" style="padding:32px 32px 8px 32px;">
+            <a href="https://thefullestproject.org/"><img src="https://thefullestproject.org/images/logo.png" width="170" alt="The Fullest Project" style="display:block; border:0; width:170px; height:auto;"></a>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 40px 0 40px; font-family:'Open Sans', Arial, sans-serif; font-size:16px; line-height:1.6; color:#333333;">
+            <h1 style="margin:0 0 16px 0; font-family:'Nunito', Arial, sans-serif; font-size:26px; line-height:1.3; color:#3A668C; text-align:center;">We're so glad you're here</h1>
+            <p style="margin:0 0 16px 0;">Hi there,</p>
+            <p style="margin:0 0 16px 0;">We're Nicole and Erin, the two moms behind The Fullest Project. We started it because so much of what helped our own kids came from someone who happened to know someone, or where to look. No family should have to rely on luck to find that.</p>
+            <p style="margin:0 0 24px 0;">Before we send you anything, please confirm this is really you:</p>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:0 40px 8px 40px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center" style="border-radius:10px; background-color:#3A668C;">
+                  <a href="{{ doubleoptin }}" style="display:inline-block; padding:15px 34px; font-family:'Nunito', Arial, sans-serif; font-size:18px; font-weight:bold; color:#ffffff; text-decoration:none; border-radius:10px;">Yes, count me in</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:24px 40px 0 40px; font-family:'Open Sans', Arial, sans-serif; font-size:16px; line-height:1.6; color:#333333;">
+            <p style="margin:0 0 12px 0; font-weight:bold; color:#3A668C;">Here's what you'll get from us:</p>
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr><td width="28" valign="top" style="font-size:16px; line-height:1.6;">🧩</td><td style="padding:0 0 8px 0; font-size:16px; line-height:1.6;">New resources as we add them to the directory, from local programs to national ones</td></tr>
+              <tr><td width="28" valign="top" style="font-size:16px; line-height:1.6;">📚</td><td style="padding:0 0 8px 0; font-size:16px; line-height:1.6;">Practical guides for the hard parts, like IEP meetings, therapies and equipment</td></tr>
+              <tr><td width="28" valign="top" style="font-size:16px; line-height:1.6;">💛</td><td style="padding:0 0 8px 0; font-size:16px; line-height:1.6;">Real stories and encouragement from families who understand</td></tr>
+            </table>
+            <p style="margin:8px 0 16px 0;">Just a few emails a month. No spam, and you can unsubscribe anytime.</p>
+            <p style="margin:0 0 16px 0;">We'd also love to hear from you. Hit reply and tell us a little about your family, or what you wish had been easier to find. We read every message.</p>
+            <p style="margin:0 0 4px 0;">With love,</p>
+            <p style="margin:0 0 28px 0; font-family:'Nunito', Arial, sans-serif; font-size:18px; font-weight:bold; color:#D77E5E;">Nicole &amp; Erin</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:20px 40px 32px 40px; border-top:1px solid #F6EFDC; font-family:'Open Sans', Arial, sans-serif; font-size:13px; line-height:1.5; color:#777777;">
+            <p style="margin:0 0 8px 0;">Button not working? Copy this link into your browser:<br><a href="{{ doubleoptin }}" style="color:#3A668C; word-break:break-all;">{{ doubleoptin }}</a></p>
+            <p style="margin:0;">Didn't sign up? Just ignore this email and you won't hear from us.</p>
+          </td>
+        </tr>
+      </table>
+      <p style="margin:16px 0 0 0; font-family:'Open Sans', Arial, sans-serif; font-size:12px; color:#777777;">The Fullest Project · <a href="https://thefullestproject.org/" style="color:#777777;">thefullestproject.org</a></p>
+    </td>
+  </tr>
+</table>
+</body>
+</html>
