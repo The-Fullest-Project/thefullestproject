@@ -147,27 +147,6 @@
     "reviewNote": "Relevant: Documentary on living with a rare condition; airs on HBO in the US"
   },
   {
-    "id": "sty-20261101-68d78693",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.288018+00:00"
-    },
-    "payload": {
-      "title": "What ‘Sold a Story’ Misses About Direct Instruction (Opinion) - Education Week",
-      "sourceName": "Education Week",
-      "sourceUrl": "https://www.edweek.org/teaching-learning/opinion-what-sold-a-story-misses-about-direct-instruction/2026/10",
-      "excerpt": "Special education administrator Nathan Parham reflects on Direct Instruction, a scripted reading program featured in the podcast 'Sold a Story,' and questions its focus on efficiency and test scores.",
-      "category": "Education",
-      "date": "2026-10-27",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: Reading instruction debate; no direct disability content"
-  },
-  {
     "id": "sty-20261101-e5a9209d",
     "type": "story",
     "status": "pending",
