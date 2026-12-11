@@ -42,6 +42,23 @@
     { key: 'spotlight', label: 'Spotlights', types: ['spotlight'] }
   ];
   var queueFilter = 'all';
+  // Second row of chips: the relevance note written on news items
+  // (item.reviewNote starts "Relevant", "Maybe relevant" or "Probably not").
+  var RELEVANCE_FILTERS = [
+    { key: 'all', label: 'Any relevance' },
+    { key: 'yes', label: 'Relevant' },
+    { key: 'maybe', label: 'Maybe relevant' },
+    { key: 'no', label: 'Probably not relevant' },
+    { key: 'none', label: 'No note' }
+  ];
+  var relevanceFilter = 'all';
+  function relevanceOf(item) {
+    var n = item.reviewNote || '';
+    if (/^Relevant/i.test(n)) return 'yes';
+    if (/^Maybe/i.test(n)) return 'maybe';
+    if (/^Probably not/i.test(n)) return 'no';
+    return 'none';
+  }
 
   var state = {
     token: sessionStorage.getItem(TOKEN_KEY) || '',
@@ -413,6 +430,38 @@
     panel.appendChild(bar);
     var shownTypes = queueFilter === 'all' ? TYPE_ORDER
       : QUEUE_FILTERS.filter(function(f) { return f.key === queueFilter; })[0].types;
+
+    // Relevance chips: only when something in the chosen group has a note.
+    var inTypes = items.filter(function(i) { return shownTypes.indexOf(i.type) !== -1; });
+    if (inTypes.some(function(i) { return relevanceOf(i) !== 'none'; })) {
+      var relCount = function(key) {
+        return key === 'all' ? inTypes.length : inTypes.filter(function(i) { return relevanceOf(i) === key; }).length;
+      };
+      if (relevanceFilter !== 'all' && relCount(relevanceFilter) === 0) relevanceFilter = 'all';
+      var relBar = el('div', 'flex flex-wrap items-center gap-2 mb-6 -mt-3');
+      relBar.setAttribute('role', 'group');
+      relBar.setAttribute('aria-label', 'Relevance');
+      relBar.appendChild(el('span', 'text-sm font-semibold mr-1', 'Relevance:'));
+      RELEVANCE_FILTERS.forEach(function(f) {
+        var n = relCount(f.key);
+        if (f.key !== 'all' && n === 0) return;
+        var active = f.key === relevanceFilter;
+        var colour = f.key === 'no' ? '#b91c1c' : 'var(--color-primary)';
+        var chip = el('button', 'text-sm font-semibold px-3 py-1 rounded-full border', f.label + ' (' + n + ')');
+        chip.type = 'button';
+        chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+        chip.style.borderColor = colour;
+        chip.style.backgroundColor = active ? colour : 'white';
+        chip.style.color = active ? 'white' : colour;
+        chip.addEventListener('click', function() { relevanceFilter = f.key; renderQueue(); });
+        relBar.appendChild(chip);
+      });
+      panel.appendChild(relBar);
+    } else {
+      relevanceFilter = 'all';
+    }
+    var relevanceOk = function(i) { return relevanceFilter === 'all' || relevanceOf(i) === relevanceFilter; };
+    items = items.filter(relevanceOk);
     if (countOf(shownTypes) === 0) {
       panel.appendChild(el('p', 'card p-6 text-center font-semibold', 'Nothing waiting in this group.'));
       return;
