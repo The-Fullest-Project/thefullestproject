@@ -1,0 +1,67 @@
+---
+layout: layouts/base.njk
+title: Thank You!
+description: "Thanks for sharing a resource with The Fullest Project."
+permalink: /thank-you/
+eleventyExcludeFromCollections: true
+---
+
+{# Landing page after the submit-resource form. Both submit paths end here:
+   the admin worker (normal) and Formspree (fallback when the worker is down).
+   ?type=creator switches the wording for the Suggest a Creator form;
+   ?list=1 means they ticked the email-list box (the worker sends a
+   double-opt-in confirmation email). #}
+<section class="py-16 md:py-20">
+  <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div class="mx-auto mb-6 flex items-center justify-center rounded-full" style="width: 88px; height: 88px; background-color: var(--color-warm);" aria-hidden="true">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+    </div>
+    <h1 id="ty-heading" class="text-4xl font-bold mb-4" style="color: var(--color-primary);">Thank you for sharing!</h1>
+    <p id="ty-intro" class="text-lg mb-10" style="color: var(--color-text-light);">
+      Your suggestion is on its way to our team. Every resource you share helps another caregiver find what they need.
+    </p>
+
+    <div class="card text-left p-6 md:p-8 mb-10" style="background-color: var(--color-warm-light, #FBF7EC);">
+      <h2 class="text-xl font-bold mb-4" style="color: var(--color-primary);">What happens next</h2>
+      <ol class="space-y-4">
+        <li class="flex gap-4">
+          <span class="flex-shrink-0 flex items-center justify-center rounded-full font-bold text-white" style="width: 32px; height: 32px; background-color: var(--color-secondary);" aria-hidden="true">1</span>
+          <span><strong>We take a look.</strong> <span id="ty-step1">A member of our team checks each suggestion to make sure it's a good fit for families.</span></span>
+        </li>
+        <li class="flex gap-4">
+          <span class="flex-shrink-0 flex items-center justify-center rounded-full font-bold text-white" style="width: 32px; height: 32px; background-color: var(--color-secondary);" aria-hidden="true">2</span>
+          <span><strong>It goes live.</strong> <span id="ty-step2">Once approved, it's added to our resource directory for other caregivers to find.</span></span>
+        </li>
+        <li id="ty-list" class="flex gap-4" hidden>
+          <span class="flex-shrink-0 flex items-center justify-center rounded-full font-bold text-white" style="width: 32px; height: 32px; background-color: var(--color-accent);" aria-hidden="true">✉</span>
+          <span><strong>Check your inbox.</strong> We've emailed you a link to confirm joining our email list. Click it to finish signing up.</span>
+        </li>
+      </ol>
+    </div>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a id="ty-again" href="/submit-resource/" class="btn-primary no-underline">Share another resource</a>
+      <a id="ty-browse" href="/resources/" class="btn-secondary no-underline">Browse resources</a>
+    </div>
+    <p class="mt-8 text-sm"><a href="/" style="color: var(--color-secondary);">Back to home</a></p>
+  </div>
+</section>
+
+<script>
+(function() {
+  var p = new URLSearchParams(window.location.search);
+  function set(id, text) { var el = document.getElementById(id); if (el) el.textContent = text; }
+  if (p.get('type') === 'creator') {
+    document.title = 'Thank You! | The Fullest Project';
+    set('ty-heading', 'Thanks for the suggestion!');
+    set('ty-intro', 'We love finding creators who make families like ours feel seen. Your suggestion is on its way to our team.');
+    set('ty-step1', 'A member of our team looks through their content to make sure it’s a good fit for families.');
+    set('ty-step2', 'Once approved, they’re added to our Influencers page for other caregivers to discover.');
+    set('ty-again', 'Suggest another creator');
+    document.getElementById('ty-again').href = '/submit-resource/?type=creator';
+    set('ty-browse', 'See the Influencers page');
+    document.getElementById('ty-browse').href = '/resources/influencers/';
+  }
+  if (p.get('list') === '1') document.getElementById('ty-list').hidden = false;
+})();
+</script>

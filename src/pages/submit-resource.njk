@@ -335,6 +335,29 @@ permalink: /submit-resource/
     var wantsList = !!(optin && optin.checked);
     var listEmail = emailField ? emailField.value.trim() : '';
 
+    var isCreator = new URLSearchParams(window.location.search).get('type') === 'creator';
+    // Both paths land on our own /thank-you/ page rather than Formspree's.
+    function thankYou(joinedList) {
+      var q = [];
+      if (isCreator) q.push('type=creator');
+      if (joinedList) q.push('list=1');
+      window.location.href = '/thank-you/' + (q.length ? '?' + q.join('&') : '');
+    }
+    // Worker unreachable: send to Formspree in the background (its AJAX mode,
+    // free plan) and still show our page. Only if that fails too does the
+    // browser post the form natively and land on Formspree's own page.
+    function viaFormspree() {
+      return fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function(res) {
+        if (!res.ok) throw new Error('formspree ' + res.status);
+        thankYou(false);
+      })
+      .catch(function() {
+        form.removeEventListener('submit', handler);
+        form.submit();
+      });
+    }
+
     fetch(workerUrl, { method: 'POST', body: new FormData(form) })
     .then(function(res) {
       if (res.status >= 500) { throw { fallback: true }; }
@@ -342,21 +365,16 @@ permalink: /submit-resource/
     })
     .then(function(result) {
       if (result.ok) {
-        var msg = result.data.message || 'Thank you! Your resource has been submitted for review.';
+        var joined = false;
         if (wantsList && listEmail && newsletterUrl && newsletterUrl.indexOf('http') === 0) {
           var nl = new FormData();
           nl.append('email', listEmail);
-          fetch(newsletterUrl, { method: 'POST', body: nl }).catch(function() {});
-          msg += ' We’ve also emailed you a link to confirm joining our list — click it to finish signing up.';
+          // keepalive lets the request finish after we navigate away.
+          fetch(newsletterUrl, { method: 'POST', body: nl, keepalive: true }).catch(function() {});
+          joined = true;
         }
-        status.textContent = msg;
-        status.className = 'mt-4 p-4 rounded-lg text-center font-semibold';
-        status.style.backgroundColor = 'var(--color-warm-light)';
-        status.style.color = 'var(--color-primary)';
-        form.reset();
-        document.getElementById('tag-chips').textContent = '';
-        document.getElementById('tags-value').value = '';
-        if (emailLabel) emailLabel.textContent = 'Your Email';
+        thankYou(joined);
+        return;
       } else {
         status.textContent = 'Error: ' + (result.data.error || 'Something went wrong') + '. Please check the form and try again.';
         status.className = 'mt-4 p-4 rounded-lg text-center font-semibold';
@@ -365,8 +383,7 @@ permalink: /submit-resource/
       }
     })
     .catch(function() {
-      form.removeEventListener('submit', handler);
-      form.submit();
+      return viaFormspree();
     })
     .finally(function() {
       btn.disabled = false;
