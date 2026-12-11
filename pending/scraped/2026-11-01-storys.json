@@ -147,27 +147,6 @@
     "reviewNote": "Relevant: Documentary on living with a rare condition; airs on HBO in the US"
   },
   {
-    "id": "sty-20261101-e5a9209d",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.288026+00:00"
-    },
-    "payload": {
-      "title": "Chino Valley Unified has a strong academic record. Can Sonja Shaw take credit? - EdSource",
-      "sourceName": "EdSource",
-      "sourceUrl": "https://edsource.org/2026/sonja-shaw-state-superintendent-chino-credit/768795",
-      "excerpt": "EdSource examines whether California superintendent candidate Sonja Shaw can claim credit for Chino Valley Unified's post-pandemic academic gains, which teachers and union leaders attribute to earlier practices.",
-      "category": "Education",
-      "date": "2026-10-26",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: California school politics; no disability angle"
-  },
-  {
     "id": "sty-20261101-babf7def",
     "type": "story",
     "status": "pending",
