@@ -105,27 +105,6 @@
     "reviewNote": "Relevant: US special education trends by state"
   },
   {
-    "id": "sty-20261004-54a3411f",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689139+00:00"
-    },
-    "payload": {
-      "title": "From exclusion to opportunity: Six literacy initiatives transform lives - UNESCO",
-      "sourceName": "UNESCO",
-      "sourceUrl": "https://www.unesco.org/en/articles/exclusion-opportunity-six-literacy-initiatives-transform-lives",
-      "excerpt": "Profiles the six winners of the 2026 UNESCO International Literacy Prizes, from Lebanon, Nigeria, Thailand, the Netherlands, Mexico and Colombia, which teach reading and writing to refugees, out-of-school children and other excluded groups.",
-      "category": "Education",
-      "date": "2026-09-29",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: Global literacy prizes; disability only a passing mention (Deaf communities)"
-  },
-  {
     "id": "sty-20261004-2ca09305",
     "type": "story",
     "status": "pending",
