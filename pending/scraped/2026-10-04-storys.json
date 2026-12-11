@@ -1,26 +1,5 @@
 [
   {
-    "id": "sty-20261004-b779ffbd",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689076+00:00"
-    },
-    "payload": {
-      "title": "What Does Disability Inclusion Look Like in Practice? ‘All In’ Puts Lived Experience at the Centre - Fair Play Talks",
-      "sourceName": "Fair Play Talks",
-      "sourceUrl": "https://www.fairplaytalks.com/2026/09/27/what-does-disability-inclusion-look-like-in-practice-all-in-puts-lived-experience-at-the-centre/",
-      "excerpt": "Covers 'All In,' a 10-film series from The Valuable 500 and BBC StoryWorks in which disabled people and companies such as Procter & Gamble, Amazon and Sephora discuss building accessibility into products and workplaces from the start.",
-      "category": "Inclusion",
-      "date": "2026-09-27",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Disability inclusion and accessibility at work; UK outlet, global series premiered in New York"
-  },
-  {
     "id": "sty-20261004-912170c9",
     "type": "story",
     "status": "pending",
