@@ -147,27 +147,6 @@
     "reviewNote": "Relevant: Disability and parenthood"
   },
   {
-    "id": "sty-20261011-4ce6d81d",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065466+00:00"
-    },
-    "payload": {
-      "title": "Introducing LGBT stories linked to more inclusive attitudes in primary schools - Phys.org",
-      "sourceName": "Phys.org",
-      "sourceUrl": "https://phys.org/news/2026-10-lgbt-stories-linked-inclusive-attitudes.html",
-      "excerpt": "A small University of Alicante study of 77 sixth-graders in Spain found that reading and discussing LGBT-inclusive literature was linked to more accepting attitudes toward gay and lesbian peers.",
-      "category": "Education",
-      "date": "2026-10-09",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: LGBT inclusion study in Spain; no disability angle"
-  },
-  {
     "id": "sty-20261011-1d5e2180",
     "type": "story",
     "status": "pending",
