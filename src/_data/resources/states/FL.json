@@ -376,24 +376,24 @@
     }
   },
   {
-    "name": "Miracle League of South Florida",
+    "name": "Miracle League of Miami-Dade",
     "category": [
       "sports"
     ],
     "location": "Florida",
-    "area": "South Florida",
-    "description": "Adaptive baseball league providing opportunities for children with disabilities to play baseball on a custom-designed accessible field.",
-    "phone": "",
-    "website": "https://www.miracleleaguesouthflorida.com",
-    "address": "",
-    "ageRange": "4-18",
+    "area": "Miami",
+    "description": "Adaptive baseball league for children and adults with disabilities, playing on a custom-designed accessible field at Tamiami Park.",
+    "phone": "(786) 224-4800",
+    "website": "https://www.mlomd.org/",
+    "address": "Tamiami Park, 11201 SW 24th Street, Miami, FL 33165",
+    "ageRange": "",
     "disabilityTypes": [],
-    "cost": "Free",
+    "cost": "",
     "tags": [
       "sports"
     ],
-    "source": "https://www.miracleleaguesouthflorida.com",
-    "lastScraped": "2026-03-06",
+    "source": "https://www.mlomd.org/",
+    "lastScraped": "2026-12-12",
     "dateAdded": "2026-03-06",
     "origin": {
       "type": "scraper",
