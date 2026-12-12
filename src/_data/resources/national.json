@@ -122,26 +122,6 @@
     "lastScraped": "2026-12-08"
   },
   {
-    "name": "AbleData",
-    "category": [
-      "assistive-tech"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "National database of assistive technology products with over 40,000 products for people with disabilities.",
-    "phone": "",
-    "website": "https://abledata.acl.gov/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "assistive-tech"
-    ],
-    "source": "https://abledata.acl.gov/",
-    "lastScraped": "2026-12-08"
-  },
-  {
     "name": "AbleGamers Charity",
     "category": [
       "gaming",
@@ -9102,34 +9082,6 @@
     "phone": "",
     "website": "https://www.mobilityworks.com/locations/wheelchair-vans-for-sale-in-alexandria-virginia/",
     "address": "5751 General Washington Dr, Alexandria, VA",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "wheelchair-van",
-      "mobility",
-      "dealer",
-      "accessible-vehicle"
-    ],
-    "source": "https://www.mobilityworks.com/locations/",
-    "lastScraped": "2026-06-07",
-    "dateAdded": "2026-06-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "MobilityWorks - Sterling",
-    "category": [
-      "vehicle-mods"
-    ],
-    "location": "Virginia",
-    "area": "sterling",
-    "description": "MobilityWorks wheelchair accessible vehicle dealer. Sales, service, and rentals of wheelchair vans and adaptive driving equipment.",
-    "phone": "",
-    "website": "https://www.mobilityworks.com/virginia/sterling/",
-    "address": "Sterling, VA",
     "ageRange": "",
     "disabilityTypes": [],
     "cost": "",

@@ -128,11 +128,6 @@ NATIONAL_SOURCES = {
             "description": "National network providing AT information, device demonstrations, and lending programs in every state.",
         },
         {
-            "url": "https://abledata.acl.gov/",
-            "name": "AbleData",
-            "description": "National database of assistive technology products with over 40,000 products for people with disabilities.",
-        },
-        {
             "url": "https://www.closingthegap.com/",
             "name": "Closing the Gap",
             "description": "Resource for assistive technology in education and employment for individuals with disabilities.",

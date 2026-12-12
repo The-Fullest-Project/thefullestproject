@@ -4405,38 +4405,6 @@
     }
   },
   {
-    "name": "The Arc of South Hampton Roads",
-    "category": [
-      "nonprofit",
-      "community"
-    ],
-    "location": "Virginia",
-    "area": "Virginia Beach",
-    "description": "Local Arc chapter providing community-based services, day support programs, respite care, and advocacy for individuals with intellectual and developmental disabilities.",
-    "phone": "(757) 461-4NRC",
-    "website": "https://www.thearcofshr.org/",
-    "address": "958 First Colonial Road, Virginia Beach, VA 23454",
-    "ageRange": "",
-    "disabilityTypes": [
-      "intellectual",
-      "developmental"
-    ],
-    "cost": "Varies",
-    "tags": [
-      "advocacy",
-      "day support",
-      "respite",
-      "community programs"
-    ],
-    "source": "https://www.thearcofshr.org/",
-    "lastScraped": "2026-03-09",
-    "dateAdded": "2026-03-09",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Eggleston Services",
     "category": [
       "employment",

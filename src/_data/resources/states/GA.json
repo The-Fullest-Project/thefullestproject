@@ -50,31 +50,6 @@
     }
   },
   {
-    "name": "The Arc Georgia",
-    "category": [
-      "nonprofit"
-    ],
-    "location": "Georgia",
-    "area": "",
-    "description": "Statewide advocacy organization for people with intellectual and developmental disabilities providing information, referral, and community support.",
-    "phone": "404-634-9465",
-    "website": "https://www.thearcgeorgia.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "nonprofit"
-    ],
-    "source": "https://www.thearcgeorgia.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Special Olympics Georgia",
     "category": [
       "sports"

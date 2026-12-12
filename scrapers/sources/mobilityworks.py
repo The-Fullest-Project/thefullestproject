@@ -177,18 +177,6 @@ def seed_locations():
             tags=["wheelchair-van", "accessible-vehicle", "dealer", "mobility"],
             source="https://www.mobilityworks.com/locations/"
         ),
-        make_resource(
-            name="MobilityWorks - Sterling",
-            category=["vehicle-mods"],
-            location="Virginia",
-            area="sterling",
-            description="MobilityWorks wheelchair accessible vehicle dealer. Sales, service, and rentals of wheelchair vans and adaptive driving equipment.",
-            website="https://www.mobilityworks.com/virginia/sterling/",
-            phone="",
-            address="Sterling, VA",
-            tags=["wheelchair-van", "accessible-vehicle", "dealer", "mobility"],
-            source="https://www.mobilityworks.com/locations/"
-        ),
     ]
 
 

@@ -1003,34 +1003,6 @@
     }
   },
   {
-    "name": "Portland Children's Museum - Accessibility",
-    "category": [
-      "sensory",
-      "recreation"
-    ],
-    "location": "Oregon",
-    "area": "Portland",
-    "description": "Children's museum offering accessible play experiences and sensory-friendly hours for children with disabilities and sensory needs.",
-    "phone": "",
-    "website": "https://www.portlandcm.org/visit/accessibility",
-    "address": "4015 SW Canyon Rd, Portland, OR 97221",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Admission fee",
-    "tags": [
-      "sensory-friendly",
-      "museum",
-      "children"
-    ],
-    "source": "https://www.portlandcm.org/visit/accessibility",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Portland Parks & Recreation - Adaptive & Inclusive Recreation",
     "category": [
       "recreation",
