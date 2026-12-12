@@ -1412,5 +1412,41 @@
       "source": "https://www.billyfootwear.com",
       "lastScraped": "2026-12-12"
     }
+  },
+  {
+    "id": "sub-20261212-6932c866",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-12T02:58:34.803Z"
+    },
+    "targetFile": "src/_data/resources/states/VA.json",
+    "payload": {
+      "name": "RAE's Home",
+      "category": [
+        "housing"
+      ],
+      "location": "Virginia",
+      "area": "",
+      "description": "RAE's Home is a supportive residential living home in Virginia for adults with intellectual and developmental disabilities who need daily support but not 24-hour nursing care. It offers supervised residential support, personalized care plans, skill development, and community integration, with family involvement in planning.",
+      "phone": "",
+      "email": "",
+      "website": "https://raeshome.org/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "intellectual disability",
+        "developmental disability",
+        "residential care",
+        "medicaid waiver",
+        "supervised living"
+      ],
+      "source": "https://raeshome.org/",
+      "lastScraped": "2026-12-12"
+    }
   }
 ]
