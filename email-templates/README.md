@@ -36,3 +36,10 @@ Brevo is the live copy: paste a file into Brevo's HTML / code editor to update i
   `RESOURCE_NAME`, and `RESOURCE_URL` (the category page searched for the
   resource, via `?q=` in `src/js/categoryFilter.js`). The worker always sends
   `RESOURCE_NAME` and `RESOURCE_URL`.
+
+## OPTED_IN (thank-you and resource-live emails)
+
+The worker sends `OPTED_IN` = "yes" when the submitter ticked "Add me to The
+Fullest Project email list" on the submit form (the form starts the double
+opt-in separately). Both emails then drop the "Join the Fullest Community"
+invitation; the thank-you shows a "look out for the confirm email" line instead.
