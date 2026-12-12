@@ -198,25 +198,5 @@
       "addedDate": "2026-12-08"
     },
     "reviewNote": "Relevant: Funding opportunity for US disability nonprofits"
-  },
-  {
-    "id": "sty-20261208-a35d2c7f",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-12-08T05:12:30.322204+00:00"
-    },
-    "payload": {
-      "title": "Being the bridge: Celebrating Cisco’s Community Impact Champions - Cisco Blogs",
-      "sourceName": "Cisco Blogs",
-      "sourceUrl": "https://blogs.cisco.com/our-corporate-purpose/being-the-bridge-celebrating-ciscos-community-impact-champions",
-      "excerpt": "Cisco profiles employee volunteer organizers in Poland, Singapore and the US, including holiday visits to a Krakow center for adults with intellectual disabilities.",
-      "category": "Story",
-      "date": "2026-12-04",
-      "addedDate": "2026-12-08"
-    },
-    "reviewNote": "Probably not relevant: Corporate volunteering blog; one minor disability item"
   }
 ]
