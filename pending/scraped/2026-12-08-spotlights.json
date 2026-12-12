@@ -54,33 +54,5 @@
       "featured": false,
       "date": "2026-12-08"
     }
-  },
-  {
-    "id": "spt-20261208-9d333aea",
-    "type": "spotlight",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "spotlight_scraper",
-      "submittedAt": "2026-12-08T05:12:32.531980+00:00"
-    },
-    "payload": {
-      "name": "20 Years On",
-      "description": "20 Years On: How the UN is Advancing Disability Inclusion Across Europe and Central Asia - United Nations Sustainable Development Group",
-      "category": "Community",
-      "website": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXNBNE5sSEdTVGF3ajVBTFJ2WGdDUUhXNVQzM3ZVc0FwSmdfVXZyTDZpZXo1ZUhyM2cxTFdhdjNnUk1jRWJtZHNtOFdhQUZVYVlIVUJRc1Z2RU80ZGZhSlJVYXZpUjJpYTF0UEJpQ00wa3NuenpXQWVEY2ZBdTRYamlLOU55Y3lwRWU5NWRfbzEtZF9OdnBOWEFQczVHU2JTbHI4ZDZPSlRBTnJPVkdwTk91Zw?oc=5",
-      "socialLinks": {
-        "instagram": "",
-        "facebook": ""
-      },
-      "thumbnail": "/images/spotlights/community.svg",
-      "location": "National",
-      "tags": [
-        "community",
-        "auto-discovered"
-      ],
-      "featured": false,
-      "date": "2026-12-08"
-    }
   }
 ]
