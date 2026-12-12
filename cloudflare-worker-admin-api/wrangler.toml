@@ -14,10 +14,10 @@ compatibility_date = "2026-06-01"
 # the public repo — this KV maps a pending submission id to its submitter email
 # so the worker can thank them when the item is approved. To activate:
 #   npx wrangler kv namespace create SUBMITTER_EMAILS
-# then uncomment below with the printed id and redeploy. The code no-ops until then.
-# [[kv_namespaces]]
-# binding = "SUBMITTER_EMAILS"
-# id = "<paste-namespace-id-here>"
+# Created 12 Dec 2026 (Nicole approved). Holds {email, firstName} per pending id.
+[[kv_namespaces]]
+binding = "SUBMITTER_EMAILS"
+id = "9f377475f97c4a9b89b19353f82939c9"
 
 # AI-assisted resource search (search.js). Plain settings live here, not in the
 # dashboard, so a redeploy can't wipe them. Secrets it needs (dashboard):
@@ -33,6 +33,7 @@ DRAFT_ENABLED = "1"             # "0" turns off AI drafts on the submit form (pa
 DRAFT_DAILY_LIMIT = "10"        # AI drafts per visitor per day
 DRAFT_DAILY_BUDGET_USD = "0.50" # separate from the search budget
 DRAFT_MODEL = "claude-haiku-5-5"
+BREVO_APPROVED_TEMPLATE_ID = "4" # Brevo "your resource is now live" email (email-templates/brevo-resource-live.html)
 
 # Daily search counts and the per-visitor counter (never what people type).
 # Created 14 Nov 2026 with: npx wrangler kv namespace create SEARCH_STATS

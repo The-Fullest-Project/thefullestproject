@@ -356,17 +356,16 @@ async function handleSubmit(request, env, ctx) {
     }).catch(() => {}));
   }
 
-  // Brevo: thank a NEW submitter and invite them to the list — never blocks
+  // Brevo: thank the submitter (every submission) — never blocks
   const email = (data.submitterEmail || "").trim();
   if (email) {
-    ctx.waitUntil(brevoThankSubmitter(email, env, {
-      firstName: (data.submitterName || "").trim().split(/\s+/)[0].slice(0, 40),
-      resourceName: payload.name
-    }).catch(() => {}));
+    const firstName = (data.submitterName || "").trim().split(/\s+/)[0].slice(0, 40);
+    ctx.waitUntil(brevoThankSubmitter(email, env, { firstName, resourceName: payload.name }).catch(() => {}));
     // Privately remember who submitted (off-repo, in KV) so an admin approval
     // can email them a thank-you. The public repo never stores emails.
     if (env.SUBMITTER_EMAILS) {
-      ctx.waitUntil(env.SUBMITTER_EMAILS.put(envelope.id, email, { expirationTtl: 120 * 86400 }).catch(() => {}));
+      // JSON {email, firstName}; entries written before Dec 2026 are a bare email.
+      ctx.waitUntil(env.SUBMITTER_EMAILS.put(envelope.id, JSON.stringify({ email, firstName }), { expirationTtl: 120 * 86400 }).catch(() => {}));
     }
   }
 
@@ -517,7 +516,7 @@ async function handleApprove(body, env, auth, ctx) {
               live.push({ ...payload, dateAdded: today, origin: stripTimestamps(envl.origin) });
               changes.set(target, pretty(live));
               approved.push(envl.id);
-              if (envl.type === "submission") approvedSubmissions.push({ id: envl.id, name: payload.name });
+              if (envl.type === "submission") approvedSubmissions.push({ id: envl.id, name: payload.name, category: (payload.category || [])[0] || "" });
 
               // Flagged for the newsletter: copy into the drafts store with an
               // AI-drafted (or template) starter paragraph, same atomic commit.
@@ -983,9 +982,18 @@ async function brevoThankSubmitter(email, env, details = {}) {
 async function notifyApprovedSubmitters(items, env) {
   for (const it of items) {
     try {
-      const email = await env.SUBMITTER_EMAILS.get(it.id);
+      const stored = await env.SUBMITTER_EMAILS.get(it.id);
+      if (!stored) continue;
+      let email = stored, firstName = "";
+      if (stored.startsWith("{")) {
+        try { ({ email = "", firstName = "" } = JSON.parse(stored)); } catch (_) { continue; }
+      }
       if (!email) continue;
-      await brevoApprovalThankYou(email, it.name, env);
+      await brevoApprovalThankYou(email, {
+        resourceName: it.name,
+        firstName,
+        url: resourceUrl(it.category, it.name)
+      }, env);
       await env.SUBMITTER_EMAILS.delete(it.id);
     } catch (err) {
       console.log("approval email failed for", it.id, err.message);
@@ -993,15 +1001,31 @@ async function notifyApprovedSubmitters(items, env) {
   }
 }
 
-async function brevoApprovalThankYou(email, resourceName, env) {
+/** Where an approved resource can be seen: its category page, searched for its
+ *  name (categoryFilter.js reads ?q=). The directory hub if there's no category. */
+function resourceUrl(category, name) {
+  const base = "https://thefullestproject.org/resources/";
+  const slug = /^[a-z0-9-]+$/.test(category || "") ? category : "";
+  if (!slug) return base;
+  return `${base}${slug}/` + (name ? `?q=${encodeURIComponent(name)}` : "");
+}
+
+/** "Your resource is now live" email (template copy: email-templates/
+ *  brevo-resource-live.html). Params: RESOURCE_NAME, FIRSTNAME, RESOURCE_URL. */
+async function brevoApprovalThankYou(email, details, env) {
   if (!brevoConfigured(env) || !env.BREVO_APPROVED_TEMPLATE_ID) return;
+  const params = {
+    RESOURCE_NAME: details.resourceName || "your resource",
+    RESOURCE_URL: details.url || "https://thefullestproject.org/resources/"
+  };
+  if (details.firstName) params.FIRSTNAME = details.firstName;
   await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
     headers: brevoHeaders(env),
     body: JSON.stringify({
       to: [{ email }],
       templateId: parseInt(env.BREVO_APPROVED_TEMPLATE_ID, 10),
-      params: { RESOURCE_NAME: resourceName || "your resource" }
+      params
     })
   });
 }
