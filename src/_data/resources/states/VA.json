@@ -4627,7 +4627,7 @@
     }
   },
   {
-    "name": "The Arc of Roanoke Valley",
+    "name": "The Arc of Roanoke",
     "category": [
       "nonprofit",
       "community"
@@ -4635,9 +4635,9 @@
     "location": "Virginia",
     "area": "Roanoke",
     "description": "Provides services and advocacy for people with intellectual and developmental disabilities in the Roanoke Valley including residential services, day support, and community engagement programs.",
-    "phone": "(540) 344-2120",
-    "website": "https://www.arcgrv.org/",
-    "address": "",
+    "phone": "(540) 613-5020",
+    "website": "https://thearc.org/chapter/the-arc-of-roanoke/",
+    "address": "PO Box 13382, Roanoke, VA 24033",
     "ageRange": "",
     "disabilityTypes": [
       "intellectual",
@@ -4650,8 +4650,8 @@
       "day support",
       "community"
     ],
-    "source": "https://www.arcgrv.org/",
-    "lastScraped": "2026-03-09",
+    "source": "https://thearc.org/chapter/the-arc-of-roanoke/",
+    "lastScraped": "2026-12-12",
     "dateAdded": "2026-03-09",
     "origin": {
       "type": "scraper",
