@@ -1412,5 +1412,41 @@
       "source": "https://www.billyfootwear.com",
       "lastScraped": "2026-12-12"
     }
+  },
+  {
+    "id": "sub-20261212-4815ba97",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-12T02:45:11.800Z"
+    },
+    "targetFile": "src/_data/resources/states/VA.json",
+    "payload": {
+      "name": "Best Buddies in VA & DC",
+      "category": [
+        "community"
+      ],
+      "location": "Virginia",
+      "area": "Virginia and Washington, D.C.",
+      "description": "Best Buddies in Virginia and Washington, D.C. offers one-to-one friendship, integrated employment, leadership development, inclusive living, and family support programs. They serve people with and without intellectual and developmental disabilities (IDD), including families raising a child with IDD.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.bestbuddies.org/vadc/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "intellectual disability",
+        "idd",
+        "friendship",
+        "employment",
+        "family support"
+      ],
+      "source": "https://www.bestbuddies.org/vadc/",
+      "lastScraped": "2026-12-12"
+    }
   }
 ]
