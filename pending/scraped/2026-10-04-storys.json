@@ -21,27 +21,6 @@
     "reviewNote": "Maybe relevant: Disability inclusion, but Eswatini-specific"
   },
   {
-    "id": "sty-20261004-b7219c33",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689107+00:00"
-    },
-    "payload": {
-      "title": "N.C. A&amp;T Announces 2026 February One Scholars Cohort - ncat.edu",
-      "sourceName": "ncat.edu",
-      "sourceUrl": "https://www.ncat.edu/news/2026/10/feb-one-2026.php",
-      "excerpt": "N.C. A&T announces 16 February One Scholars for fall 2026, who receive fully funded four-year scholarships named for the 1960 Greensboro sit-in by the A&T Four.",
-      "category": "Story",
-      "date": "2026-10-02",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Probably not relevant: University scholarship announcement; no disability angle"
-  },
-  {
     "id": "sty-20261004-44d1c270",
     "type": "story",
     "status": "pending",
