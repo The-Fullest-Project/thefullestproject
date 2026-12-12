@@ -52,6 +52,8 @@
             class="px-4 py-2 rounded-t-lg text-sm font-semibold whitespace-nowrap bg-white" style="color: var(--color-primary);">Review Queue <span id="queue-count-badge" class="tag" hidden></span></button>
           <button role="tab" id="tab-requests" aria-controls="panel-requests" aria-selected="false"
             class="px-4 py-2 rounded-t-lg text-sm font-semibold whitespace-nowrap text-white/80 hover:text-white">Requests</button>
+          <button role="tab" id="tab-links" aria-controls="panel-links" aria-selected="false"
+            class="px-4 py-2 rounded-t-lg text-sm font-semibold whitespace-nowrap text-white/80 hover:text-white">Links <span id="links-count-badge" class="tag" hidden></span></button>
           <button role="tab" id="tab-newsletter" aria-controls="panel-newsletter" aria-selected="false"
             class="px-4 py-2 rounded-t-lg text-sm font-semibold whitespace-nowrap text-white/80 hover:text-white">Newsletter</button>
           <button role="tab" id="tab-history" aria-controls="panel-history" aria-selected="false"
@@ -73,6 +75,7 @@
     <main id="portal-main" class="max-w-6xl mx-auto px-4 py-8">
       <section role="tabpanel" id="panel-queue" aria-labelledby="tab-queue"></section>
       <section role="tabpanel" id="panel-requests" aria-labelledby="tab-requests" hidden></section>
+      <section role="tabpanel" id="panel-links" aria-labelledby="tab-links" hidden></section>
       <section role="tabpanel" id="panel-newsletter" aria-labelledby="tab-newsletter" hidden></section>
       <section role="tabpanel" id="panel-history" aria-labelledby="tab-history" hidden></section>
       <section role="tabpanel" id="panel-bulk" aria-labelledby="tab-bulk" hidden></section>
@@ -86,6 +89,6 @@
   <div id="toast-region" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 items-center" aria-live="polite"></div>
 
   <script src="/admin/review/papaparse.min.js"></script>
-  <script src="/admin/review/portal.js?v=20261211"></script>
+  <script src="/admin/review/portal.js?v=20261212"></script>
 </body>
 </html>

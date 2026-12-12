@@ -147,6 +147,21 @@
       detail: '', page: '', note: '', createdAt: '2026-10-12T09:00:00Z', replies: [] }
   ];
 
+  var mockLinkReport = { runAt: '2027-01-01T10:20:00Z',
+    totals: { checked: 1382, skipped: 13, broken: 2, moved: 1, unreachable: 1, blocked: 1, suppressed: 0 },
+    issues: [
+      { id: 'm1', kind: 'resource', url: 'https://gone.example.org/', verdict: 'broken', reason: 'The website address no longer exists',
+        homeOk: null, firstSeen: '2027-01-01', resource: { file: 'src/_data/resources/states/VA.json', name: 'Example Respite House', location: 'Virginia', category: 'respite', field: 'website' } },
+      { id: 'm2', kind: 'resource', url: 'https://old-name.example.org/', verdict: 'moved', reason: 'Now goes to a different website: new-name.example.org',
+        finalUrl: 'https://new-name.example.org/', homeOk: null, firstSeen: '2026-12-01', resource: { file: 'src/_data/resources/national.json', name: 'Example National Org', location: 'National', category: 'community', field: 'website' } },
+      { id: 'm3', kind: 'resource', url: 'https://example-closed.org/', verdict: 'broken', reason: 'Page not found (404)', homeOk: true,
+        firstSeen: '2026-12-01', resource: { file: 'src/_data/resources/states/OR.json', name: 'Example Camp', location: 'Oregon', category: 'camps', field: 'source' } },
+      { id: 'm4', kind: 'page', url: 'https://blog-ref.example.org/article', verdict: 'unreachable', reason: 'Timed out twice', homeOk: false,
+        firstSeen: '2027-01-01', pages: ['/our-blog/example-post/'] },
+      { id: 'm5', kind: 'resource', url: 'https://cloudflare-protected.example.org/', verdict: 'blocked', reason: 'The site blocks automated checks (403); probably fine',
+        homeOk: null, firstSeen: '2027-01-01', resource: { file: 'src/_data/resources/states/VA.json', name: 'Example Therapy Center', location: 'Virginia', category: 'therapy', field: 'website' } }
+    ] };
+
   function mockFetch(path, opts) {
     if (path === '/change-requests/reply') {
       var posted = JSON.parse(opts.body);
@@ -160,7 +175,16 @@
       return Promise.resolve({ file: 'src/_data/resources/states/VA.json', resource: { name: mockName,
         category: ['respite'], location: 'Virginia', description: 'Weekend respite care.', website: 'https://example.org' } });
     }
+    if (path === '/link-check/decide') {
+      var choice = JSON.parse(opts.body);
+      return Promise.resolve({ ok: true, decision: Object.assign({ at: new Date().toISOString(),
+        url: (mockLinkReport.issues.filter(function (i) { return i.id === choice.id; })[0] || {}).url }, choice),
+        newUrlCheck: choice.newUrl ? { ok: choice.newUrl.indexOf('typo') === -1 } : null });
+    }
     var fixtures = {
+      '/link-check': { report: mockLinkReport, decisions: {
+        m3: { decision: 'research', by: 'Erin', at: '2027-01-02T15:00:00Z', url: 'https://example-closed.org/', note: 'Calling them Monday.' } },
+        people: ['Nicole', 'Erin', 'Shelley', 'Patrick'] },
       '/duplicates/keep-both': { ok: true, key: 'dupkept-mock' },
       '/duplicates': { pairCount: 2, clusterCount: 0, clusters: [],
         kept: [{ key: 'dupkept-demo', nameA: 'Example Camp North', nameB: 'Example Camp South' }],
@@ -322,7 +346,7 @@
   }
 
   // ── Tabs ──────────────────────────────────────────────────────────────────
-  var TABS = ['queue', 'requests', 'newsletter', 'history', 'bulk', 'live', 'duplicates', 'emails', 'search'];
+  var TABS = ['queue', 'requests', 'links', 'newsletter', 'history', 'bulk', 'live', 'duplicates', 'emails', 'search'];
   function activateTab(name) {
     TABS.forEach(function(t) {
       var tab = byId('tab-' + t);
@@ -337,7 +361,7 @@
     });
     if (!state.loadedTabs[name]) {
       state.loadedTabs[name] = true;
-      ({ queue: loadQueue, requests: loadRequests, newsletter: loadNewsletter,
+      ({ queue: loadQueue, requests: loadRequests, links: loadLinks, newsletter: loadNewsletter,
          history: loadHistory, bulk: renderBulk, live: renderLiveEditor,
          duplicates: loadDuplicates, emails: loadEmails, search: loadSearchStats })[name]();
     }
@@ -1662,6 +1686,324 @@
       if (err.message === 'Signed out') return;
       clear(panel);
       panel.appendChild(el('p', 'card p-6', 'Could not load search counts: ' + err.message));
+    });
+  }
+
+  // ── Links (monthly link check) ────────────────────────────────────────────
+  // scripts/check-links.js runs on the 1st of each month (GitHub Action
+  // link-check.yml) and writes pending/link-check/latest.json. Each problem gets
+  // a decision here; the worker applies "update" and "remove" to the live
+  // directory straight away and records the rest in decisions.json.
+
+  var linkState = { report: null, decisions: {}, filter: 'open' };
+
+  var LINK_VERDICTS = {
+    broken: ['Broken', 'The page or the whole website is gone.'],
+    moved: ['Goes to a different website', 'Often a merger or a new name, so the listing should point at the new address. Sometimes the old domain has been taken over by someone else entirely.'],
+    unreachable: ['Couldn\'t reach', 'Timed out, a server error or a security-certificate problem on two tries. Open it yourself: some of these are temporary.'],
+    blocked: ['Couldn\'t check automatically', 'These sites turn away automated checks. They are almost always fine; open one if it looks doubtful.']
+  };
+  var LINK_DECISION_TEXT = {
+    fixed: 'Link updated', remove: 'Listing removed', fine: 'Link is fine',
+    research: 'Needs research', decide: 'Needs a team decision', handled: 'Fixed by hand'
+  };
+  var LINK_FIELD_TEXT = {
+    website: 'Website', source: 'Source link', appStore: 'App Store link', playStore: 'Google Play link'
+  };
+
+  function linkBucket(issue) {
+    var d = linkState.decisions[issue.id];
+    if (d && d.url === issue.url) {
+      if (d.decision === 'research') return 'research';
+      if (d.decision === 'decide') return 'decide';
+      return 'done';
+    }
+    return issue.verdict === 'blocked' ? 'blocked' : 'open';
+  }
+
+  function updateLinksBadge() {
+    var badge = byId('links-count-badge');
+    if (!badge || !linkState.report) return;
+    var n = linkState.report.issues.filter(function (i) {
+      var b = linkBucket(i);
+      return b === 'open' || b === 'decide';
+    }).length;
+    badge.textContent = n;
+    badge.hidden = n === 0;
+  }
+
+  function loadLinks() {
+    var panel = byId('panel-links');
+    clear(panel);
+    var status = el('p', 'text-sm');
+    status.style.color = 'var(--color-text-light)';
+    status.textContent = 'Loading the latest link check...';
+    panel.appendChild(status);
+
+    apiFetch('/link-check').then(function (data) {
+      linkState.report = data.report;
+      linkState.decisions = data.decisions || {};
+      if (data.people && data.people.length) crPeople = data.people;
+      renderLinks();
+    }).catch(function (err) {
+      if (err.message === 'Signed out') return;
+      clear(panel);
+      panel.appendChild(el('p', 'card p-6', 'Could not load the link check: ' + err.message));
+    });
+  }
+
+  function renderLinks() {
+    var panel = byId('panel-links');
+    clear(panel);
+    var report = linkState.report;
+
+    var intro = el('div', 'card p-5 mb-6');
+    intro.appendChild(el('h2', 'text-lg font-bold mb-1', 'Link check'));
+    var how = el('p', 'text-sm mb-2');
+    how.style.color = 'var(--color-text-light)';
+    how.textContent = 'Every link on the site is checked automatically on the 1st of each month, and an email goes out when the results are in. Pick a decision for each problem below. "Update link" and "Remove listing" change the live site straight away (it takes a few minutes to show).';
+    intro.appendChild(how);
+
+    if (!report) {
+      intro.appendChild(el('p', 'text-sm font-semibold', 'The first check hasn\'t run yet. It will run on the 1st of next month.'));
+      panel.appendChild(intro);
+      return;
+    }
+    var t = report.totals || {};
+    intro.appendChild(el('p', 'text-sm',
+      'Last checked ' + fmtDate(report.runAt) + ': ' + (t.checked || 0).toLocaleString() + ' links. ' +
+      (t.suppressed ? t.suppressed + ' marked "Link is fine" earlier are hidden. ' : '') +
+      'Social media links are not checked, because those sites block automated checks.'));
+
+    var whoRow = el('div', 'flex flex-wrap items-center gap-2 mt-3');
+    var whoLabel = el('label', 'text-sm font-semibold', 'You are:');
+    whoLabel.setAttribute('for', 'links-who');
+    var who = personSelect('links-who', crMe(), 'Choose your name');
+    who.addEventListener('change', function () { crSetMe(who.value); });
+    whoRow.appendChild(whoLabel);
+    whoRow.appendChild(who);
+    intro.appendChild(whoRow);
+    panel.appendChild(intro);
+
+    var counts = { open: 0, decide: 0, research: 0, blocked: 0, done: 0 };
+    report.issues.forEach(function (i) { counts[linkBucket(i)]++; });
+
+    var chips = el('div', 'flex flex-wrap gap-2 mb-5');
+    chips.setAttribute('role', 'group');
+    chips.setAttribute('aria-label', 'Show');
+    [
+      ['open', 'Needs a decision'], ['decide', 'Team decision needed'], ['research', 'Being researched'],
+      ['blocked', 'Couldn\'t check automatically'], ['done', 'Decided']
+    ].forEach(function (c) {
+      var b = el('button', 'px-3 py-1 rounded-full text-sm font-semibold border', c[1] + ' (' + counts[c[0]] + ')');
+      b.type = 'button';
+      var on = linkState.filter === c[0];
+      b.setAttribute('aria-pressed', String(on));
+      b.style.borderColor = 'var(--color-primary)';
+      b.style.backgroundColor = on ? 'var(--color-primary)' : 'white';
+      b.style.color = on ? 'white' : 'var(--color-primary)';
+      b.addEventListener('click', function () { linkState.filter = c[0]; renderLinks(); });
+      chips.appendChild(b);
+    });
+    panel.appendChild(chips);
+
+    var shown = report.issues.filter(function (i) { return linkBucket(i) === linkState.filter; });
+    if (!shown.length) {
+      panel.appendChild(el('p', 'card p-6 text-sm', linkState.filter === 'open'
+        ? 'Nothing waiting for a decision. Nice.' : 'Nothing here.'));
+    }
+    ['broken', 'moved', 'unreachable', 'blocked'].forEach(function (v) {
+      var group = shown.filter(function (i) { return i.verdict === v; });
+      if (!group.length) return;
+      panel.appendChild(el('h3', 'text-base font-bold mb-1', LINK_VERDICTS[v][0] + ' (' + group.length + ')'));
+      var note = el('p', 'text-sm mb-3', LINK_VERDICTS[v][1]);
+      note.style.color = 'var(--color-text-light)';
+      panel.appendChild(note);
+      var list = el('div', 'flex flex-col gap-3 mb-8');
+      group.forEach(function (i) { list.appendChild(linkIssueCard(i)); });
+      panel.appendChild(list);
+    });
+    updateLinksBadge();
+  }
+
+  function externalLink(url, text) {
+    var a = el('a', 'underline break-all', text || url);
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.style.color = 'var(--color-primary)';
+    return a;
+  }
+
+  function linkIssueCard(issue) {
+    var card = el('div', 'card p-4');
+    var r = issue.resource;
+    var d = linkState.decisions[issue.id];
+    if (d && d.url !== issue.url) d = null;
+
+    var head = el('div', 'flex flex-wrap items-center gap-2 mb-1');
+    if (r) {
+      var title = externalLink('/resources/' + (r.category || '') + '/?q=' + encodeURIComponent(r.name), r.name);
+      title.className = 'font-bold underline';
+      title.title = 'Open the listing on the site';
+      head.appendChild(title);
+      if (r.location) head.appendChild(el('span', 'tag', r.location));
+    } else {
+      head.appendChild(el('span', 'font-bold', 'Link in a page or post'));
+    }
+    card.appendChild(head);
+
+    var line = el('p', 'text-sm');
+    line.appendChild(document.createTextNode((r ? (LINK_FIELD_TEXT[r.field] || r.field.replace('socials.', '') + ' profile') : 'Link') + ': '));
+    line.appendChild(externalLink(issue.url));
+    card.appendChild(line);
+
+    var why = el('p', 'text-sm font-semibold mt-1', issue.reason);
+    why.style.color = issue.verdict === 'broken' ? 'var(--color-error)' : 'var(--color-secondary)';
+    card.appendChild(why);
+
+    if (issue.verdict === 'moved' && issue.finalUrl) {
+      var lands = el('p', 'text-sm');
+      lands.appendChild(document.createTextNode('Now lands on: '));
+      lands.appendChild(externalLink(issue.finalUrl));
+      card.appendChild(lands);
+    }
+    if (issue.homeOk === true) card.appendChild(el('p', 'text-sm', 'The site\'s home page still works, so the page has probably just moved.'));
+    if (issue.homeOk === false) card.appendChild(el('p', 'text-sm', 'The site\'s home page doesn\'t load either.'));
+    if (issue.pages && issue.pages.length) {
+      var on = el('p', 'text-sm');
+      on.appendChild(document.createTextNode('Appears on: '));
+      issue.pages.forEach(function (p, n) {
+        if (n) on.appendChild(document.createTextNode(', '));
+        on.appendChild(externalLink(p));
+      });
+      card.appendChild(on);
+    }
+    var since = el('p', 'text-xs mt-1', 'First reported ' + fmtDate(issue.firstSeen));
+    since.style.color = 'var(--color-text-light)';
+    card.appendChild(since);
+
+    if (d) {
+      var box = el('div', 'mt-3 p-3 rounded text-sm');
+      box.style.backgroundColor = 'var(--color-warm)';
+      box.appendChild(el('p', 'font-semibold', (LINK_DECISION_TEXT[d.decision] || d.decision) + ', by ' + d.by + ' on ' + fmtDate(d.at)));
+      if (d.decision === 'fixed') {
+        var nu = el('p', '');
+        if (d.newUrl) { nu.appendChild(document.createTextNode('New link: ')); nu.appendChild(externalLink(d.newUrl)); }
+        else nu.textContent = 'The link was taken off the listing.';
+        box.appendChild(nu);
+      }
+      if (d.note) box.appendChild(el('p', 'whitespace-pre-wrap', d.note));
+      card.appendChild(box);
+    }
+
+    var applied = d && (d.decision === 'fixed' || d.decision === 'remove');
+    if (!applied) card.appendChild(linkActions(issue, d));
+    return card;
+  }
+
+  function linkActions(issue, current) {
+    var wrap = el('div', 'mt-3');
+    var row = el('div', 'flex flex-wrap gap-2');
+    var form = el('div', 'mt-3');
+    var r = issue.resource;
+
+    function btn(label, onClick, primary) {
+      var b = el('button', primary ? 'btn-primary text-sm px-3 py-1' : 'btn-secondary text-sm px-3 py-1', label);
+      b.type = 'button';
+      b.addEventListener('click', onClick);
+      row.appendChild(b);
+      return b;
+    }
+
+    if (r) {
+      btn('Update link', function () { showUrlForm(); }, true);
+      btn('Remove listing', function (e) {
+        if (!confirm('Remove "' + r.name + '" from the directory? It will also be blocked so the scrapers never add it back.')) return;
+        decideLink(issue, { decision: 'remove' }, e.target);
+      });
+    } else {
+      btn('Fixed by hand', function (e) { decideLink(issue, { decision: 'handled' }, e.target); }, true);
+    }
+    btn('Link is fine', function (e) { decideLink(issue, { decision: 'fine' }, e.target); });
+    btn('Needs research', function () { showNoteForm('research', 'What needs looking into? (for example "Call them to ask if the program still runs")'); });
+    btn('Needs a team decision', function () { showNoteForm('decide', 'What should the team decide? The team gets an email.'); });
+    if (current) btn('Clear mark', function (e) { decideLink(issue, { decision: 'clear' }, e.target); });
+
+    function showUrlForm() {
+      clear(form);
+      var id = 'link-new-' + issue.id;
+      var label = el('label', 'block text-sm font-semibold mb-1', 'New web address');
+      label.setAttribute('for', id);
+      var input = el('input', 'form-input w-full');
+      input.id = id;
+      input.type = 'url';
+      input.placeholder = 'https://www.example.org';
+      input.value = issue.verdict === 'moved' && issue.finalUrl ? issue.finalUrl : '';
+      form.appendChild(label);
+      form.appendChild(input);
+      if (r.field !== 'website') {
+        var hint = el('p', 'text-xs mt-1', 'Leave it empty to take this link off the listing and keep everything else.');
+        hint.style.color = 'var(--color-text-light)';
+        form.appendChild(hint);
+      }
+      var save = el('button', 'btn-primary text-sm px-3 py-1 mt-2', 'Save new link');
+      save.type = 'button';
+      save.addEventListener('click', function () { decideLink(issue, { decision: 'fixed', newUrl: input.value.trim() }, save); });
+      form.appendChild(save);
+      input.focus();
+    }
+
+    function showNoteForm(decision, prompt) {
+      clear(form);
+      var id = 'link-note-' + issue.id;
+      var label = el('label', 'block text-sm font-semibold mb-1', prompt);
+      label.setAttribute('for', id);
+      var ta = el('textarea', 'form-input w-full');
+      ta.id = id;
+      ta.rows = 2;
+      if (current && current.note) ta.value = current.note;
+      form.appendChild(label);
+      form.appendChild(ta);
+      var save = el('button', 'btn-primary text-sm px-3 py-1 mt-2', 'Save');
+      save.type = 'button';
+      save.addEventListener('click', function () { decideLink(issue, { decision: decision, note: ta.value.trim() }, save); });
+      form.appendChild(save);
+      ta.focus();
+    }
+
+    wrap.appendChild(row);
+    wrap.appendChild(form);
+    return wrap;
+  }
+
+  function decideLink(issue, choice, button) {
+    var who = byId('links-who');
+    if (!who || !who.value) {
+      toast('Choose your name at the top first, so the team knows who decided.', true);
+      if (who) who.focus();
+      return;
+    }
+    if ((choice.decision === 'research' || choice.decision === 'decide') && !choice.note) {
+      toast('Add a short note first.', true);
+      return;
+    }
+    button.disabled = true;
+    var body = Object.assign({ id: issue.id, by: who.value }, choice);
+    apiFetch('/link-check/decide', { method: 'POST', body: JSON.stringify(body) }).then(function (data) {
+      if (choice.decision === 'clear') delete linkState.decisions[issue.id];
+      else linkState.decisions[issue.id] = data.decision;
+      if (data.newUrlCheck && !data.newUrlCheck.ok) {
+        toast('Saved, but the new link did not load when we tried it. Please open it and check it.', true);
+      } else {
+        toast({ fixed: 'Link updated on the live site.', remove: 'Listing removed from the site.',
+          decide: 'Saved. The team has been emailed.', clear: 'Mark cleared.' }[choice.decision] || 'Saved.');
+      }
+      renderLinks();
+    }).catch(function (err) {
+      if (err.message === 'Signed out') return;
+      button.disabled = false;
+      toast(err.message, true);
     });
   }
 

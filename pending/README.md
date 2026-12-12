@@ -7,6 +7,8 @@ Reviewed at https://thefullestproject.org/admin/review/
 |------|-----------|----------|
 | `submissions.json` | tfp-admin-api worker only | Website resource submissions (incl. Quick Submit bookmarklet) and bulk imports |
 | `scraped/<date>-<type>s.json` | Weekly scrape Action only | New items found by scrapers: resources, stories, spotlights, blog article candidates |
+| `link-check/latest.json` | Monthly link-check Action only (`scripts/check-links.js`) | Broken, moved and unreachable links found on the 1st of the month; shown in the portal's Links tab |
+| `link-check/decisions.json` | tfp-admin-api worker only | The team's decision on each reported link (who, when, note); "Link is fine" hides a link for 180 days |
 
 The weekly Action only **creates** new dated batch files; the worker only
 **edits/deletes** existing ones (approve moves the payload into `src/_data/`,

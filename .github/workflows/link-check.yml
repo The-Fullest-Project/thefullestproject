@@ -1,0 +1,52 @@
+name: Monthly Link Check
+
+# Checks every link on the site once a month and lists the problems in the
+# review portal's Links tab (/admin/review/#links), where the team records a
+# decision for each. Writes only pending/link-check/latest.json; decisions are
+# written by the tfp-admin-api worker to decisions.json, so the two never
+# conflict. Nothing is deployed: pending/ is not part of the site.
+
+on:
+  schedule:
+    - cron: '0 10 1 * *'  # 1st of every month, 10:00 UTC (5-6am Eastern)
+  workflow_dispatch:      # "Run workflow" button for an extra check
+
+permissions:
+  contents: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build pages (so links in blog posts and guides are checked too)
+        run: npm run build:11ty
+
+      - name: Check links and email the summary
+        run: node scripts/check-links.js --notify
+
+      - name: Commit the report
+        run: |
+          git config user.name "GitHub Actions Bot"
+          git config user.email "actions@github.com"
+          git add pending/link-check/latest.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Monthly link check: update report"
+          # A portal decision may land mid-run; it writes a different file.
+          git pull --rebase origin main
+          git push

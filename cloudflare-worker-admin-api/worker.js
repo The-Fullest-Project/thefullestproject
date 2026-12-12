@@ -31,6 +31,9 @@ import { handleDraft } from "./draft.js";
  *   POST /reject      — {items:[{id, file}], block?:true}
  *   POST /bulk-import — {items:[resource fields], detail?, publish?:false}
  *   GET  /emails      — Brevo contacts proxy (read-only)
+ *   GET  /link-check  — monthly link-check report + recorded decisions
+ *   POST /link-check/decide — {id, decision, note?, newUrl?, by} record (and for
+ *                       "fixed"/"remove" apply) a decision on a reported link
  *
  * Environment (Cloudflare dashboard):
  *   GITHUB_TOKEN              — PAT with repo scope (worker's own commits)
@@ -236,6 +239,12 @@ export default {
       }
       if (request.method === "GET" && path === "/search-stats") {
         return cors(env, await handleSearchStats(new URL(request.url), env));
+      }
+      if (request.method === "GET" && path === "/link-check") {
+        return cors(env, await handleLinkCheckGet(env));
+      }
+      if (request.method === "POST" && path === "/link-check/decide") {
+        return cors(env, await handleLinkCheckDecide(await request.json(), env, auth, ctx));
       }
       if (request.method === "POST" && path === "/search-test") {
         return cors(env, await handleSearchTest(await request.json(), env, ctx,
@@ -2452,4 +2461,208 @@ async function handleMergeResources(body, env, auth) {
   if (missing) return json({ error: `Could not find "${missing}" — it may already have been merged` }, 404);
   if (!merged) return json({ error: "Nothing was merged" }, 500);
   return json({ ok: true, kept: merged.name, removed: removeName, resource: merged });
+}
+
+// ─── Monthly link check ──────────────────────────────────────────────────────
+
+/**
+ * The monthly GitHub Action (scripts/check-links.js) writes the report to
+ * latest.json; only this worker writes decisions.json. Disjoint writers, as
+ * with the rest of pending/, so the Action's commit and a portal decision
+ * never conflict.
+ *
+ * Decisions:
+ *   fixed    — replace the link with newUrl (resource links are edited live;
+ *              an empty newUrl on a non-website field removes just that link)
+ *   remove   — remove the listing and blocklist it so scrapers never re-add it
+ *   fine     — the link works; the checker hides it for 180 days
+ *   research — someone is looking into it (note says what)
+ *   decide   — needs a team decision; emails CR_NOTIFY_EMAILS so it is not
+ *              left waiting for someone to happen to open the tab
+ *   handled  — a link inside a page or post, fixed by hand
+ *   clear    — undo a research/decide/fine/handled mark
+ */
+const LINK_REPORT_PATH = "pending/link-check/latest.json";
+const LINK_DECISIONS_PATH = "pending/link-check/decisions.json";
+const LINK_DECISIONS = ["fixed", "remove", "fine", "research", "decide", "handled", "clear"];
+const LINK_DECISION_LABELS = {
+  fixed: "Link updated", remove: "Listing removed", fine: "Link is fine",
+  research: "Needs research", decide: "Needs a team decision",
+  handled: "Fixed by hand", clear: "Mark cleared"
+};
+
+async function handleLinkCheckGet(env) {
+  const [report, decisions] = await Promise.all([
+    readRepoFile(env, LINK_REPORT_PATH),
+    readRepoFile(env, LINK_DECISIONS_PATH)
+  ]);
+  return json({
+    report: report ? report.json : null,
+    decisions: decisions ? decisions.json : {},
+    people: CR_PEOPLE
+  });
+}
+
+function getLinkField(entry, field) {
+  if (field.startsWith("socials.")) return entry.socials ? entry.socials[field.slice(8)] : undefined;
+  return entry[field];
+}
+
+function setLinkField(entry, field, value) {
+  if (field.startsWith("socials.")) {
+    const key = field.slice(8);
+    entry.socials = entry.socials || {};
+    if (value) entry.socials[key] = value; else delete entry.socials[key];
+    return;
+  }
+  if (value) entry[field] = value; else delete entry[field];
+}
+
+/** A quick look at a replacement link, so a typo is caught before anyone relies on it. */
+async function probeUrl(url) {
+  try {
+    const res = await fetch(url, {
+      redirect: "follow",
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; TFP link check)" },
+      signal: AbortSignal.timeout(10000)
+    });
+    return { status: res.status, ok: res.status < 400 || [401, 403, 429].includes(res.status), finalUrl: res.url };
+  } catch (err) {
+    return { status: null, ok: false, error: err.name || "error" };
+  }
+}
+
+async function handleLinkCheckDecide(body, env, auth, ctx) {
+  const id = String(body?.id || "");
+  const decision = String(body?.decision || "");
+  const note = String(body?.note || "").trim().slice(0, 1000);
+  const by = cleanPerson(body?.by);
+  if (!id || !LINK_DECISIONS.includes(decision)) return json({ error: "Unknown decision" }, 400);
+  if (!by) return json({ error: "Choose your name first, so the team knows who decided" }, 400);
+  if ((decision === "research" || decision === "decide") && !note) {
+    return json({ error: "Add a short note saying what needs looking into" }, 400);
+  }
+
+  let newUrl = "";
+  if (decision === "fixed") {
+    newUrl = String(body?.newUrl || "").trim();
+    if (newUrl && !/^https?:\/\//i.test(newUrl)) newUrl = "https://" + newUrl;
+    if (newUrl) {
+      try { newUrl = new URL(newUrl).href; } catch (e) { return json({ error: "That doesn't look like a web address" }, 400); }
+    }
+  }
+  const newUrlCheck = newUrl ? await probeUrl(newUrl) : null;
+
+  let issue = null, problem = null, applied = "", record = null;
+  const result = await commitWithRetry(env, async (headSha) => {
+    problem = null; applied = ""; record = null;
+    const changes = new Map();
+
+    const report = await readRepoFile(env, LINK_REPORT_PATH, headSha);
+    issue = (report?.json?.issues || []).find(i => i.id === id) || null;
+    if (!issue) {
+      problem = json({ error: "That link is no longer in the report — the monthly check may have run again. Reload the tab." }, 404);
+      return changes;
+    }
+    const decFile = await readRepoFile(env, LINK_DECISIONS_PATH, headSha);
+    const decisions = decFile ? decFile.json : {};
+    const r = issue.resource;
+
+    if (decision === "fixed" || decision === "remove") {
+      if (issue.kind !== "resource" || !r || !isResourceFile(r.file)) {
+        problem = json({ error: "This link is inside a page or post, so it has to be changed there. Fix it, then choose \"Fixed by hand\"." }, 400);
+        return changes;
+      }
+      if (decision === "fixed" && !newUrl && r.field === "website") {
+        problem = json({ error: "Enter the new web address" }, 400);
+        return changes;
+      }
+      const file = await readRepoFile(env, r.file, headSha);
+      const rows = file ? file.json : [];
+      const index = rows.findIndex(x => x.name === r.name);
+      if (index === -1) {
+        problem = json({ error: `"${r.name}" is no longer in the directory — it may have been renamed or removed already.` }, 404);
+        return changes;
+      }
+
+      if (decision === "fixed") {
+        const entry = rows[index];
+        const current = getLinkField(entry, r.field);
+        if (current !== issue.url) {
+          problem = json({ error: `This link was already changed to ${current || "nothing"} since the check ran.` }, 409);
+          return changes;
+        }
+        setLinkField(entry, r.field, newUrl);
+        if (r.field === "website" && entry.source === issue.url) entry.source = newUrl;
+        applied = newUrl ? "updated" : "link-removed";
+      } else {
+        rows.splice(index, 1);
+        const bl = await readRepoFile(env, BLOCKLIST_PATH, headSha);
+        const blocklist = bl ? bl.json : { urls: [], names: [] };
+        let changed = false;
+        if (!blocklist.names.includes(r.name)) { blocklist.names.push(r.name); changed = true; }
+        if (r.field === "website" && !blocklist.urls.includes(issue.url)) { blocklist.urls.push(issue.url); changed = true; }
+        if (changed) {
+          blocklist.names.sort(); blocklist.urls.sort();
+          changes.set(BLOCKLIST_PATH, pretty(blocklist) + "\n");
+        }
+        applied = "removed";
+      }
+      changes.set(r.file, pretty(rows));
+    }
+
+    if (decision === "clear") {
+      const prev = decisions[id];
+      if (prev && (prev.decision === "fixed" || prev.decision === "remove")) {
+        problem = json({ error: "That change is already live on the site. Use Edit Live to change it back." }, 400);
+        return changes;
+      }
+      delete decisions[id];
+    } else {
+      record = {
+        decision, by, at: new Date().toISOString(), url: issue.url, kind: issue.kind,
+        ...(note ? { note } : {}),
+        ...(decision === "fixed" ? { newUrl } : {}),
+        ...(applied ? { applied } : {}),
+        ...(r ? { name: r.name, file: r.file, field: r.field } : {})
+      };
+      decisions[id] = record;
+    }
+    changes.set(LINK_DECISIONS_PATH, pretty(decisions) + "\n");
+    return changes;
+  }, () => `Link check: ${LINK_DECISION_LABELS[decision]} — ${issue?.resource?.name || issue?.url || id} via admin portal (by ${by})`);
+
+  if (problem) return problem;
+  if (result.error) return result.error;
+
+  if (decision === "decide" && ctx) {
+    ctx.waitUntil(notifyLinkDecision(issue, record, env).catch(() => {}));
+  }
+  return json({ ok: true, id, decision: record, applied, newUrlCheck, commitSha: result.sha });
+}
+
+/** "Needs a team decision" emails the team, so the hand-off doesn't rely on someone checking the tab. */
+async function notifyLinkDecision(issue, record, env) {
+  if (!env.BREVO_API_KEY || !env.CR_NOTIFY_EMAILS || !record) return;
+  const to = String(env.CR_NOTIFY_EMAILS).split(",").map(e => e.trim()).filter(Boolean).map(email => ({ email }));
+  if (!to.length) return;
+  const what = issue.resource ? issue.resource.name : issue.url;
+  const html = [
+    `<p style="margin:0 0 12px">${escapeHtml(record.by)} flagged a link for a team decision.</p>`,
+    `<p style="margin:0 0 4px;font-size:18px"><b>${escapeHtml(what)}</b></p>`,
+    `<p style="margin:0 0 12px;color:#666">${escapeHtml(issue.reason || "")}<br>${escapeHtml(issue.url)}</p>`,
+    `<div style="border-left:4px solid #3A668C;padding:8px 12px;margin:0 0 12px;background:#F2F6FA;white-space:pre-wrap">${escapeHtml(record.note || "")}</div>`,
+    `<p style="margin:16px 0 0"><a href="https://thefullestproject.org/admin/review/#links">Open the Links tab</a></p>`
+  ].join("");
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST",
+    headers: brevoHeaders(env),
+    body: JSON.stringify({
+      sender: { name: "The Fullest Project", email: env.CR_SENDER_EMAIL || "hello@thefullestproject.org" },
+      to,
+      subject: `Link needs a decision: ${what}`.slice(0, 150),
+      htmlContent: `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#222">${html}</div>`
+    })
+  });
+  if (!res.ok) throw new Error(`Brevo ${res.status}: ${await res.text()}`);
 }

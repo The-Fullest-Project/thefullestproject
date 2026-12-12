@@ -15,6 +15,8 @@ worker in `../cloudflare-worker/`.
 | `POST /reject` | admin | `{items:[{id, file}], block?:true}` — removes envelopes; blocklists scraper-origin items |
 | `POST /bulk-import` | admin | `{items:[resource fields], detail?, publish?:false}` — queue (default) or direct-publish |
 | `GET /emails` | admin | Brevo contacts proxy (read-only; API key never reaches the browser) |
+| `GET /link-check` | admin | Monthly link-check report (`pending/link-check/latest.json`) + recorded decisions + the people list |
+| `POST /link-check/decide` | admin | `{id, decision, by, note?, newUrl?}` — `fixed` edits the live link (empty `newUrl` drops a non-website link), `remove` deletes and blocklists the listing, `fine`/`research`/`decide`/`handled` are recorded, `clear` undoes a mark. `decide` emails `CR_NOTIFY_EMAILS`. One commit. |
 | `GET /health` | public | `{status: "ok"}` |
 
 Admin auth: `Authorization: token <github-oauth-token>` (or `Bearer`) — the
