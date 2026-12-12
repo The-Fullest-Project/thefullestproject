@@ -12674,5 +12674,34 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "BILLY Footwear",
+    "category": [
+      "clothing"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "BILLY Footwear makes zipper shoes using universal design, offering styles for women, men, and kids. The shoes are designed to be put on and taken off without velcro or stuffing the foot in, and the page lists AFO-friendly shoes, PDAC approved shoes, and HSA/FSA eligibility.",
+    "phone": "",
+    "email": "",
+    "website": "https://www.billyfootwear.com",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "zipper shoes",
+      "afo friendly",
+      "adaptive footwear",
+      "hsa fsa"
+    ],
+    "source": "https://www.billyfootwear.com",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
