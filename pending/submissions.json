@@ -1377,5 +1377,40 @@
       "source": "https://www.medicalmissionaries.org/donate-supplies/",
       "lastScraped": "2026-12-11"
     }
+  },
+  {
+    "id": "sub-20261212-c4b6427a",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-12T02:01:56.325Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "BILLY Footwear",
+      "category": [
+        "clothing"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "BILLY Footwear makes zipper shoes using universal design, offering styles for women, men, and kids. The shoes are designed to be put on and taken off without velcro or stuffing the foot in, and the page lists AFO-friendly shoes, PDAC approved shoes, and HSA/FSA eligibility.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.billyfootwear.com",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "zipper shoes",
+        "afo friendly",
+        "adaptive footwear",
+        "hsa fsa"
+      ],
+      "source": "https://www.billyfootwear.com",
+      "lastScraped": "2026-12-12"
+    }
   }
 ]
