@@ -359,7 +359,10 @@ async function handleSubmit(request, env, ctx) {
   // Brevo: thank a NEW submitter and invite them to the list — never blocks
   const email = (data.submitterEmail || "").trim();
   if (email) {
-    ctx.waitUntil(brevoThankSubmitter(email, env).catch(() => {}));
+    ctx.waitUntil(brevoThankSubmitter(email, env, {
+      firstName: (data.submitterName || "").trim().split(/\s+/)[0].slice(0, 40),
+      resourceName: payload.name
+    }).catch(() => {}));
     // Privately remember who submitted (off-repo, in KV) so an admin approval
     // can email them a thank-you. The public repo never stores emails.
     if (env.SUBMITTER_EMAILS) {
@@ -938,29 +941,36 @@ async function brevoContactExists(email, env) {
   return res.status === 200;
 }
 
-/** Thank-you for resource submitters: transactional email, sent ONLY when the
- *  email is new to us. Contact is stored as transactional_only — list
- *  membership requires the double-opt-in linked from the email's CTA. */
-async function brevoThankSubmitter(email, env) {
+/** Thank-you for resource submitters: transactional email sent for every
+ *  submission that leaves an email, personalised with FIRSTNAME and
+ *  RESOURCE_NAME params (template copy: email-templates/brevo-submission-
+ *  thank-you.html). A contact new to us is stored as transactional_only, so
+ *  this never adds anyone to the list; list membership needs the double opt-in. */
+async function brevoThankSubmitter(email, env, details = {}) {
   if (!brevoConfigured(env) || !env.BREVO_THANKYOU_TEMPLATE_ID) return;
-  if (await brevoContactExists(email, env)) return; // not new — no email
 
-  const today = new Date().toISOString().split("T")[0];
-  await fetch("https://api.brevo.com/v3/contacts", {
-    method: "POST",
-    headers: brevoHeaders(env),
-    body: JSON.stringify({
-      email,
-      attributes: { SOURCE: "resource-submission", DATE_ADDED: today, OPT_IN_STATUS: "transactional_only" },
-      updateEnabled: true
-    })
-  });
+  if (!(await brevoContactExists(email, env))) {
+    const today = new Date().toISOString().split("T")[0];
+    await fetch("https://api.brevo.com/v3/contacts", {
+      method: "POST",
+      headers: brevoHeaders(env),
+      body: JSON.stringify({
+        email,
+        attributes: { SOURCE: "resource-submission", DATE_ADDED: today, OPT_IN_STATUS: "transactional_only" },
+        updateEnabled: true
+      })
+    });
+  }
+  const params = {};
+  if (details.firstName) params.FIRSTNAME = details.firstName;
+  if (details.resourceName) params.RESOURCE_NAME = details.resourceName;
   await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
     headers: brevoHeaders(env),
     body: JSON.stringify({
       to: [{ email }],
-      templateId: parseInt(env.BREVO_THANKYOU_TEMPLATE_ID, 10)
+      templateId: parseInt(env.BREVO_THANKYOU_TEMPLATE_ID, 10),
+      ...(Object.keys(params).length ? { params } : {})
     })
   });
 }
