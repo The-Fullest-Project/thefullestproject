@@ -1412,5 +1412,41 @@
       "source": "https://www.billyfootwear.com",
       "lastScraped": "2026-12-12"
     }
+  },
+  {
+    "id": "sub-20261212-5602a419",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-12T02:16:06.742Z"
+    },
+    "targetFile": "src/_data/resources/states/VA.json",
+    "payload": {
+      "name": "Fairfax County Public Library Aging and Disability Resources Guide",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "Virginia",
+      "area": "Fairfax County",
+      "description": "This library research guide lists accessibility and assistive technology resources, including Talking Books, home delivery, and screen reader training for JAWS and ZoomText. It is intended for people with disabilities, people who cannot read standard print, caregivers, and service providers.",
+      "phone": "",
+      "email": "",
+      "website": "https://research.fairfaxcounty.gov/aging-and-disability",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "talking books",
+        "screen reader",
+        "low vision",
+        "home delivery",
+        "accessibility"
+      ],
+      "source": "https://research.fairfaxcounty.gov/aging-and-disability",
+      "lastScraped": "2026-12-12"
+    }
   }
 ]
