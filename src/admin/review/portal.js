@@ -1705,7 +1705,7 @@
   };
   var LINK_DECISION_TEXT = {
     fixed: 'Link updated', remove: 'Listing removed', fine: 'Link is fine',
-    research: 'Needs research', decide: 'Needs a team decision', handled: 'Fixed by hand'
+    research: 'Needs research', decide: 'Needs a team decision', handled: 'Fixed by hand / edited'
   };
   var LINK_FIELD_TEXT = {
     website: 'Website', source: 'Source link', appStore: 'App Store link', playStore: 'Google Play link'
@@ -1907,6 +1907,7 @@
     var row = el('div', 'flex flex-wrap gap-2');
     var form = el('div', 'mt-3');
     var r = issue.resource;
+    var editBtn = null;
 
     function btn(label, onClick, primary) {
       var b = el('button', primary ? 'btn-primary text-sm px-3 py-1' : 'btn-secondary text-sm px-3 py-1', label);
@@ -1918,6 +1919,7 @@
 
     if (r) {
       btn('Update link', function () { showUrlForm(); }, true);
+      editBtn = btn('Edit listing', function () { toggleEditor(); });
       btn('Remove listing', function (e) {
         if (!confirm('Remove "' + r.name + '" from the directory? It will also be blocked so the scrapers never add it back.')) return;
         decideLink(issue, { decision: 'remove' }, e.target);
@@ -1930,7 +1932,53 @@
     btn('Needs a team decision', function () { showNoteForm('decide', 'What should the team decide? The team gets an email.'); });
     if (current) btn('Clear mark', function (e) { decideLink(issue, { decision: 'clear' }, e.target); });
 
+    // The whole listing in the Edit Live form, for when more than the link is
+    // out of date (new name, phone, description).
+    function toggleEditor() {
+      if (form.getAttribute('data-editor') === '1') {
+        clear(form); form.removeAttribute('data-editor'); editBtn.textContent = 'Edit listing'; return;
+      }
+      var who = byId('links-who');
+      if (!who || !who.value) {
+        toast('Choose your name at the top first, so the team knows who decided.', true);
+        if (who) who.focus();
+        return;
+      }
+      clear(form);
+      editBtn.disabled = true;
+      editBtn.textContent = 'Loading...';
+      apiFetch('/live-resource?file=' + encodeURIComponent(r.file) + '&name=' + encodeURIComponent(r.name))
+        .then(function (data) {
+          editBtn.disabled = false;
+          editBtn.textContent = 'Close editor';
+          form.setAttribute('data-editor', '1');
+          renderLiveEditForm(form, data.file, data.resource, {
+            onSaved: function (edited) {
+              var now = r.field.indexOf('socials.') === 0
+                ? (edited.socials || {})[r.field.slice(8)] : edited[r.field];
+              if (now === issue.url) {
+                toast('Saved. The reported link is unchanged, so pick a decision for it too.');
+                return;
+              }
+              decideLink(issue, { decision: 'handled',
+                note: 'Listing edited in full' + (now ? '; link is now ' + now : '; link removed') }, editBtn);
+            },
+            onDeleted: function () {
+              decideLink(issue, { decision: 'handled', note: 'Listing deleted from the editor' }, editBtn);
+            }
+          });
+        })
+        .catch(function (err) {
+          if (err.message === 'Signed out') return;
+          editBtn.disabled = false;
+          editBtn.textContent = 'Edit listing';
+          toast(err.message || 'Could not load that listing', true);
+        });
+    }
+
     function showUrlForm() {
+      form.removeAttribute('data-editor');
+      if (editBtn) editBtn.textContent = 'Edit listing';
       clear(form);
       var id = 'link-new-' + issue.id;
       var label = el('label', 'block text-sm font-semibold mb-1', 'New web address');
@@ -1955,6 +2003,8 @@
     }
 
     function showNoteForm(decision, prompt) {
+      form.removeAttribute('data-editor');
+      if (editBtn) editBtn.textContent = 'Edit listing';
       clear(form);
       var id = 'link-note-' + issue.id;
       var label = el('label', 'block text-sm font-semibold mb-1', prompt);
@@ -2154,7 +2204,10 @@
     return card;
   }
 
-  function renderLiveEditForm(container, file, resource) {
+  // hooks (optional): onSaved(editedResource), onDeleted() - used by the Links tab
+  // to record a decision when a listing is edited from there.
+  function renderLiveEditForm(container, file, resource, hooks) {
+    hooks = hooks || {};
     clear(container);
     var item = {
       id: 'live-' + Math.random().toString(36).slice(2, 8),
@@ -2184,6 +2237,7 @@
         var gone = el('p', 'text-sm mt-2', 'Removed from the site.');
         gone.style.color = 'var(--color-text-light)';
         container.appendChild(gone);
+        if (hooks.onDeleted) hooks.onDeleted();
       });
     });
 
@@ -2199,6 +2253,7 @@
         save.textContent = 'Saved';
         toast('Saved - live in a minute or two');
         liveIndex = null; // the cached index is now stale
+        if (hooks.onSaved) hooks.onSaved(edited);
       }).catch(function (err) {
         save.disabled = false;
         save.textContent = 'Save changes';
