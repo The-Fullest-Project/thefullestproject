@@ -1412,5 +1412,41 @@
       "source": "https://www.billyfootwear.com",
       "lastScraped": "2026-12-12"
     }
+  },
+  {
+    "id": "sub-20261212-8e3ee142",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-12T03:41:40.625Z"
+    },
+    "targetFile": "src/_data/resources/states/VA.json",
+    "payload": {
+      "name": "Water Relief Aquatic Physical Therapy",
+      "category": [
+        "therapy"
+      ],
+      "location": "Virginia",
+      "area": "Northern Virginia",
+      "description": "Water Relief offers aquatic physical therapy, adaptive swim lessons, and virtual POTS/EDS coaching in Northern Virginia. They serve children and adults, including people with developmental delays, autism, Down syndrome, and chronic conditions. They also offer an online aquatic therapy course for physical therapists and rehabilitation professionals.",
+      "phone": "7035949245",
+      "email": "",
+      "website": "https://waterreliefpt.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "aquatic therapy",
+        "adaptive swim",
+        "pots",
+        "eds",
+        "autism"
+      ],
+      "source": "https://waterreliefpt.com/",
+      "lastScraped": "2026-12-12"
+    }
   }
 ]
