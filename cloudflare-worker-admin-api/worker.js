@@ -360,12 +360,15 @@ async function handleSubmit(request, env, ctx) {
   const email = (data.submitterEmail || "").trim();
   if (email) {
     const firstName = (data.submitterName || "").trim().split(/\s+/)[0].slice(0, 40);
-    ctx.waitUntil(brevoThankSubmitter(email, env, { firstName, resourceName: payload.name }).catch(() => {}));
+    // Ticked "add me to the email list": the form also starts the double opt-in,
+    // so the emails swap their join-the-list invitation for a confirm reminder.
+    const optedIn = !!data.newsletterOptIn;
+    ctx.waitUntil(brevoThankSubmitter(email, env, { firstName, resourceName: payload.name, optedIn }).catch(() => {}));
     // Privately remember who submitted (off-repo, in KV) so an admin approval
     // can email them a thank-you. The public repo never stores emails.
     if (env.SUBMITTER_EMAILS) {
       // JSON {email, firstName}; entries written before Dec 2026 are a bare email.
-      ctx.waitUntil(env.SUBMITTER_EMAILS.put(envelope.id, JSON.stringify({ email, firstName }), { expirationTtl: 120 * 86400 }).catch(() => {}));
+      ctx.waitUntil(env.SUBMITTER_EMAILS.put(envelope.id, JSON.stringify({ email, firstName, optedIn }), { expirationTtl: 120 * 86400 }).catch(() => {}));
     }
   }
 
@@ -963,6 +966,7 @@ async function brevoThankSubmitter(email, env, details = {}) {
   const params = {};
   if (details.firstName) params.FIRSTNAME = details.firstName;
   if (details.resourceName) params.RESOURCE_NAME = details.resourceName;
+  params.OPTED_IN = details.optedIn ? "yes" : "no";
   await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
     headers: brevoHeaders(env),
@@ -984,14 +988,15 @@ async function notifyApprovedSubmitters(items, env) {
     try {
       const stored = await env.SUBMITTER_EMAILS.get(it.id);
       if (!stored) continue;
-      let email = stored, firstName = "";
+      let email = stored, firstName = "", optedIn = false;
       if (stored.startsWith("{")) {
-        try { ({ email = "", firstName = "" } = JSON.parse(stored)); } catch (_) { continue; }
+        try { ({ email = "", firstName = "", optedIn = false } = JSON.parse(stored)); } catch (_) { continue; }
       }
       if (!email) continue;
       await brevoApprovalThankYou(email, {
         resourceName: it.name,
         firstName,
+        optedIn,
         url: resourceUrl(it.category, it.name)
       }, env);
       await env.SUBMITTER_EMAILS.delete(it.id);
@@ -1016,7 +1021,8 @@ async function brevoApprovalThankYou(email, details, env) {
   if (!brevoConfigured(env) || !env.BREVO_APPROVED_TEMPLATE_ID) return;
   const params = {
     RESOURCE_NAME: details.resourceName || "your resource",
-    RESOURCE_URL: details.url || "https://thefullestproject.org/resources/"
+    RESOURCE_URL: details.url || "https://thefullestproject.org/resources/",
+    OPTED_IN: details.optedIn ? "yes" : "no"
   };
   if (details.firstName) params.FIRSTNAME = details.firstName;
   await fetch("https://api.brevo.com/v3/smtp/email", {
