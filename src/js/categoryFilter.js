@@ -254,6 +254,10 @@ document.addEventListener('DOMContentLoaded', function() {
     if (typeFilterWrap) typeFilterWrap.hidden = false;
   }
 
+  // ?q= pre-fills the search box: the "your resource is now live" email links
+  // to /resources/<category>/?q=<resource name>.
+  if (params.get('q') && searchInput) searchInput.value = params.get('q');
+
   if (searchInput) searchInput.addEventListener('input', filterCards);
   if (stateFilter) stateFilter.addEventListener('change', function() {
     populateCityFilter();

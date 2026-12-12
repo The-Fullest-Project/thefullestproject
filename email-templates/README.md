@@ -23,3 +23,16 @@ Brevo is the live copy: paste a file into Brevo's HTML / code editor to update i
 - Params from the worker: `FIRSTNAME` (first word of the name they gave) and
   `RESOURCE_NAME`. Both have fallbacks ("there", "a resource") so the email
   reads fine when they're missing.
+
+## brevo-resource-live.html
+
+- Sent by: the tfp-admin-api worker (`BREVO_APPROVED_TEMPLATE_ID`, Brevo
+  transactional) when an admin approves a website submission whose submitter
+  left an email. Needs the `SUBMITTER_EMAILS` KV namespace, where the worker
+  privately keeps the email and first name until approval (120 days).
+- Subject: {{ params.RESOURCE_NAME }} is now live on The Fullest Project 🎉
+- Preview text: The resource you shared is now in our directory for other families to find.
+- Params from the worker: `FIRSTNAME` (may be missing; falls back to "there"),
+  `RESOURCE_NAME`, and `RESOURCE_URL` (the category page searched for the
+  resource, via `?q=` in `src/js/categoryFilter.js`). The worker always sends
+  `RESOURCE_NAME` and `RESOURCE_URL`.
