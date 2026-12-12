@@ -13,3 +13,13 @@ Brevo is the live copy: paste a file into Brevo's HTML / code editor to update i
 - `{{ doubleoptin }}` is Brevo's confirmation link (on the button and the backup
   link). Keep both, and don't add comments containing curly-brace tags:
   Brevo parses them even inside HTML comments.
+
+## brevo-submission-thank-you.html
+
+- Sent by: the tfp-admin-api worker (`BREVO_THANKYOU_TEMPLATE_ID`, Brevo
+  transactional) when someone submits a resource and leaves their email.
+- Subject: Thank you for sharing {{ params.RESOURCE_NAME | default : "a resource" }} 💛
+- Preview text: Your suggestion is with our team. Here's what happens next.
+- Params from the worker: `FIRSTNAME` (first word of the name they gave) and
+  `RESOURCE_NAME`. Both have fallbacks ("there", "a resource") so the email
+  reads fine when they're missing.
