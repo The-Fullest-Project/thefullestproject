@@ -1,26 +1,5 @@
 [
   {
-    "id": "sty-20261004-912170c9",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689098+00:00"
-    },
-    "payload": {
-      "title": "SOCIETY URGED TO PROMOTE INCLUSION OF PERSONS WITH DISABILITIES - Eswatini Positive News",
-      "sourceName": "Eswatini Positive News",
-      "sourceUrl": "https://eswatinipositivenews.online/society-urged-to-promote-inclusion-of-persons-with-disabilities/",
-      "excerpt": "Lwandle Simelane of the Eswatini National Commission for UNESCO links inclusion to literacy, saying society should ensure people with disabilities can learn, access information and take part in community and economic life.",
-      "category": "Inclusion",
-      "date": "2026-10-01",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Maybe relevant: Disability inclusion, but Eswatini-specific"
-  },
-  {
     "id": "sty-20261004-44d1c270",
     "type": "story",
     "status": "pending",
