@@ -1,30 +1,5 @@
 [
   {
-    "name": "The Arc of Kansas",
-    "category": [
-      "nonprofit"
-    ],
-    "location": "Kansas",
-    "area": "",
-    "description": "State chapter of The Arc advocating for people with intellectual and developmental disabilities across Kansas.",
-    "phone": "",
-    "website": "https://www.arckansas.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "nonprofit"
-    ],
-    "source": "https://www.arckansas.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Kansas Infant-Toddler Services (tiny-k)",
     "category": [
       "early-intervention"

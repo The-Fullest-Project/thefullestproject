@@ -18,25 +18,6 @@
     }
   },
   {
-    "name": "Francesco's Closet at Wheatland Farm",
-    "category": [
-      "equipment"
-    ],
-    "location": "Northern Virginia",
-    "description": "Equipment closet providing gently used adaptive equipment for children with special needs.",
-    "website": "https://www.wheatlandfarm.org/francesco-s-closet",
-    "tags": [
-      "equipment-loaner",
-      "adaptive"
-    ],
-    "area": "Loudoun County",
-    "dateAdded": "2026-06-13",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Equip for Children",
     "category": [
       "equipment"
@@ -331,26 +312,6 @@
       "inclusive"
     ],
     "area": "Burke",
-    "dateAdded": "2026-06-13",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "Centreville Baptist Church - Embrace",
-    "category": [
-      "faith"
-    ],
-    "location": "Northern Virginia",
-    "description": "Embrace special needs ministry at Centreville Baptist Church.",
-    "website": "https://centrevillebaptist.org/embrace",
-    "tags": [
-      "church",
-      "ministry",
-      "special-needs"
-    ],
-    "area": "Centreville",
     "dateAdded": "2026-06-13",
     "origin": {
       "type": "scraper",

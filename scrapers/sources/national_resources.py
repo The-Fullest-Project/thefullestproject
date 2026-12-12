@@ -95,13 +95,6 @@ NATIONAL_SOURCES = {
             "description": "Federal resources on housing rights for people with disabilities, reasonable accommodations, and accessibility requirements.",
         },
     ],
-    "medical": [
-        {
-            "url": "https://palfreyassociates.com/disability-friendly-doctor/",
-            "name": "Finding Disability-Friendly Doctors",
-            "description": "Guide to finding medical providers who are experienced with and accessible to patients with disabilities.",
-        },
-    ],
     "camps": [
         {
             "url": "https://www.acacamps.org/campers-families/find-a-camp",

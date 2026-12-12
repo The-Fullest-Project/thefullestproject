@@ -2023,26 +2023,6 @@
     }
   },
   {
-    "name": "Finding Disability-Friendly Doctors",
-    "category": [
-      "medical"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Guide to finding medical providers who are experienced with and accessible to patients with disabilities.",
-    "phone": "",
-    "website": "https://palfreyassociates.com/disability-friendly-doctor/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "medical"
-    ],
-    "source": "https://palfreyassociates.com/disability-friendly-doctor/",
-    "lastScraped": "2026-12-08"
-  },
-  {
     "name": "Firefly by Leckey",
     "category": [
       "equipment"
@@ -10069,33 +10049,6 @@
     ],
     "source": "https://www.nami.org/",
     "lastScraped": "2026-12-08"
-  },
-  {
-    "name": "Medically Complex Caregiver",
-    "category": [
-      "caregiver-support"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Comprehensive resource hub for caregivers of medically complex children. Provides condition-specific resource directories, caregiver guides, and community support.",
-    "phone": "",
-    "website": "https://www.medicallycomplexcaregiver.com",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "resource-guide",
-      "caregiver",
-      "medically-complex"
-    ],
-    "source": "https://www.medicallycomplexcaregiver.com",
-    "lastScraped": "2026-06-07",
-    "dateAdded": "2026-06-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
   },
   {
     "name": "Courtney Bed",

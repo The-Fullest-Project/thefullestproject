@@ -150,31 +150,6 @@
     }
   },
   {
-    "name": "Camp KYSOC (Kentucky Sheriffs' Boys and Girls Ranch)",
-    "category": [
-      "camps"
-    ],
-    "location": "Kentucky",
-    "area": "Gilbertsville",
-    "description": "Summer camp program for children with disabilities and special needs in a supportive outdoor environment.",
-    "phone": "",
-    "website": "https://www.kysoc.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "camps"
-    ],
-    "source": "https://www.kysoc.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Kentucky Assistive Technology Service (KATS) Network",
     "category": [
       "assistive-tech"

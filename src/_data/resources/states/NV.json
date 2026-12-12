@@ -240,9 +240,9 @@
     ],
     "location": "Nevada",
     "area": "",
-    "description": "Dedicated to the inclusion of people with disabilities in the Las Vegas community through physical activities including wheelchair basketball, sledge hockey, and other adaptive recreation. Also partners with VDSA and High Rollers for wheelchair rugby and basketball programs.",
+    "description": "Adaptive sports for people with disabilities in Southern Nevada, currently boxing and basketball. Also offers caregiver support groups and community outreach, including Medicare and Medicaid workshops and resources for people who are newly injured.",
     "phone": "",
-    "website": "https://www.snasf.org/",
+    "website": "https://www.snadaptive.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [
@@ -250,10 +250,12 @@
     ],
     "cost": "",
     "tags": [
-      "sports"
+      "sports",
+      "adaptive-sports",
+      "caregiver-support"
     ],
-    "source": "https://www.snasf.org/",
-    "lastScraped": "2026-03-06",
+    "source": "https://www.snadaptive.org/",
+    "lastScraped": "2026-12-12",
     "dateAdded": "2026-03-06",
     "origin": {
       "type": "scraper",

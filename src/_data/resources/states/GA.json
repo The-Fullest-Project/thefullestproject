@@ -125,24 +125,27 @@
     }
   },
   {
-    "name": "Camp Dream (Disability Resource, Education, and Advocacy Movement)",
+    "name": "Camp Dream",
     "category": [
       "camps"
     ],
     "location": "Georgia",
-    "area": "",
-    "description": "Camp and recreation programs for children and adults with disabilities providing inclusive outdoor experiences and social engagement.",
-    "phone": "",
-    "website": "https://www.dreamga.org",
-    "address": "",
+    "area": "Atlanta",
+    "description": "Traditional summer camp, running since 1996, for children and young adults with moderate to severe physical and developmental disabilities. Activities include swimming, boating, horseback riding, arts and crafts, sports and games, with a 1:1 camper-to-counselor ratio.",
+    "phone": "678-367-0040",
+    "website": "https://www.campdreamga.org/",
+    "address": "5456 Peachtree Industrial Blvd, Suite 122, Atlanta, GA 30341",
     "ageRange": "",
-    "disabilityTypes": [],
+    "disabilityTypes": [
+      "physical",
+      "developmental"
+    ],
     "cost": "",
     "tags": [
       "camps"
     ],
-    "source": "https://www.dreamga.org",
-    "lastScraped": "2026-03-06",
+    "source": "https://www.campdreamga.org/",
+    "lastScraped": "2026-12-12",
     "dateAdded": "2026-03-06",
     "origin": {
       "type": "scraper",

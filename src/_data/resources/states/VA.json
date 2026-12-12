@@ -548,33 +548,6 @@
     }
   },
   {
-    "name": "Centreville Baptist Church - Embrace",
-    "category": [
-      "faith"
-    ],
-    "location": "Virginia",
-    "area": "Centreville",
-    "description": "Embrace special needs ministry at Centreville Baptist Church.",
-    "phone": "",
-    "website": "https://centrevillebaptist.org/embrace",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "church",
-      "ministry",
-      "special-needs"
-    ],
-    "source": "https://centrevillebaptist.org/embrace",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Chairs for Stairs / Lorton Builders",
     "category": [
       "home-modifications"
@@ -2102,32 +2075,6 @@
     "source": "https://formedfamiliesforward.org/",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "Francesco's Closet at Wheatland Farm",
-    "category": [
-      "equipment"
-    ],
-    "location": "Virginia",
-    "area": "Northern Virginia",
-    "description": "Equipment closet providing gently used adaptive equipment for children with special needs.",
-    "phone": "",
-    "website": "https://www.wheatlandfarm.org/francesco-s-closet",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "equipment-loaner",
-      "adaptive"
-    ],
-    "source": "https://www.wheatlandfarm.org/francesco-s-closet",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
     "origin": {
       "type": "scraper",
       "detail": "legacy-backfill"
@@ -4078,27 +4025,27 @@
     }
   },
   {
-    "name": "Wheatland Farm - Hippotherapy & Therapeutic Riding",
+    "name": "Wheatland Equestrian - Therapeutic Riding",
     "category": [
       "therapy",
       "therapy-equine"
     ],
     "location": "Virginia",
     "area": "Purcellville",
-    "description": "Hippotherapy and therapeutic horseback riding programs for individuals with disabilities. Uses equine movement as a treatment tool to improve balance, coordination, strength, and sensory processing. Part of Wheatland Farm's comprehensive disability services.",
-    "phone": "",
-    "website": "https://www.wheatlandfarm.org",
+    "description": "Therapeutic riding through adapted riding lessons for children, teens and adults with developmental delays, physical impairments, learning disabilities and anxiety disorders. Some riders go on to para-dressage. Free riding assessments for prospective students.",
+    "phone": "(703) 574-0511",
+    "website": "https://www.wheatlandequestrian.org/therapeuticriding",
     "address": "Purcellville, VA",
     "ageRange": "",
     "disabilityTypes": [],
     "cost": "",
     "tags": [
-      "hippotherapy",
       "therapeutic-riding",
-      "equine-therapy"
+      "adaptive-riding",
+      "para-dressage"
     ],
-    "source": "https://www.wheatlandfarm.org",
-    "lastScraped": "2026-03-09",
+    "source": "https://www.wheatlandequestrian.org/therapeuticriding",
+    "lastScraped": "2026-12-12",
     "dateAdded": "2026-03-09",
     "origin": {
       "type": "scraper",
@@ -4155,37 +4102,6 @@
       "hospital"
     ],
     "source": "https://www.chrichmond.org/",
-    "lastScraped": "2026-03-09",
-    "dateAdded": "2026-03-09",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "Richmond Arc",
-    "category": [
-      "nonprofit",
-      "community"
-    ],
-    "location": "Virginia",
-    "area": "Richmond",
-    "description": "Local chapter of The Arc providing advocacy, community programs, and support services for individuals with intellectual and developmental disabilities in the greater Richmond area.",
-    "phone": "(804) 649-8481",
-    "website": "https://www.soar365.org/",
-    "address": "2 N 2nd Street, Suite 100, Richmond, VA 23219",
-    "ageRange": "",
-    "disabilityTypes": [
-      "intellectual",
-      "developmental"
-    ],
-    "cost": "Varies",
-    "tags": [
-      "advocacy",
-      "community",
-      "intellectual disability"
-    ],
-    "source": "https://www.soar365.org/",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {
@@ -4530,37 +4446,32 @@
     }
   },
   {
-    "name": "Charlottesville Therapeutic Riding Program",
+    "name": "Charlottesville Area Riding Therapy (CART)",
     "category": [
       "therapy",
       "therapy-equine",
       "recreation"
     ],
     "location": "Virginia",
-    "area": "Charlottesville",
-    "description": "Equine-assisted therapy and adaptive riding programs for individuals with physical, cognitive, and emotional disabilities in the central Virginia area.",
-    "phone": "",
-    "website": "https://www.ridectrp.org/",
-    "address": "",
+    "area": "Crozet",
+    "description": "Nonprofit offering therapeutic recreational horseback riding for children and adults with special needs in Charlottesville and the surrounding area. Visits are by appointment only.",
+    "phone": "(434) 823-1178",
+    "website": "https://www.cartcrozet.org/",
+    "address": "5928 Fried Farm Road, Crozet, VA 22932",
     "ageRange": "",
-    "disabilityTypes": [
-      "physical",
-      "cognitive",
-      "emotional"
-    ],
-    "cost": "Varies, scholarships available",
+    "disabilityTypes": [],
+    "cost": "",
     "tags": [
-      "hippotherapy",
-      "equine therapy",
       "therapeutic riding",
-      "adaptive riding"
+      "adaptive riding",
+      "equine therapy"
     ],
-    "source": "https://www.ridectrp.org/",
-    "lastScraped": "2026-03-09",
-    "dateAdded": "2026-03-09",
+    "source": "https://www.cartcrozet.org/",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
     "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
+      "type": "curated",
+      "detail": "link-audit-2026-12"
     }
   },
   {
