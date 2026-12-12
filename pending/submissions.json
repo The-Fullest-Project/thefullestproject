@@ -1448,41 +1448,5 @@
       "source": "https://www.bestbuddies.org/vadc/",
       "lastScraped": "2026-12-12"
     }
-  },
-  {
-    "id": "sub-20261212-959091a4",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "submission",
-      "detail": "submit-resource-form",
-      "submittedAt": "2026-12-12T02:48:35.528Z"
-    },
-    "targetFile": "src/_data/resources/states/MD.json",
-    "payload": {
-      "name": "Kranzler Autism Programs and Services",
-      "category": [
-        "therapy"
-      ],
-      "location": "Maryland",
-      "area": "North Bethesda and McLean",
-      "description": "Kranzler Autism Programs and Services (KAPS) offers individual and group sessions that build social skills, mood regulation, anxiety management, executive functioning, flexibility, interoception, and confidence. The page describes its services as serving autistic individuals and says it offers virtual services in Maryland, Virginia, Vermont and Florida.",
-      "phone": "786-4177561",
-      "email": "",
-      "website": "https://www.kapscommunity.com/",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [
-        "autism",
-        "social skills",
-        "anxiety",
-        "executive functioning",
-        "virtual"
-      ],
-      "source": "https://www.kapscommunity.com/",
-      "lastScraped": "2026-12-12"
-    }
   }
 ]
