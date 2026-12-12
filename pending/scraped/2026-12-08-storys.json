@@ -140,26 +140,6 @@
     "reviewNote": "Relevant: CRPD 20th anniversary; exact un.org page not located (article not found; excerpt not written)"
   },
   {
-    "id": "sty-20261208-efdd0ccb",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-12-08T05:12:30.322178+00:00"
-    },
-    "payload": {
-      "title": "Pakistan Farmworkers at Risk - Human Rights Watch",
-      "sourceName": "Human Rights Watch",
-      "sourceUrl": "https://www.hrw.org/the-week-in-rights/2026/12/04",
-      "excerpt": "Human Rights Watch reports that Pakistani farmworkers face withheld wages, pesticide exposure and weak legal protection, with women and religious minorities hit hardest.",
-      "category": "News",
-      "date": "2026-12-04",
-      "addedDate": "2026-12-08"
-    },
-    "reviewNote": "Probably not relevant: Labor rights in Pakistan; no disability angle"
-  },
-  {
     "id": "sty-20261208-234cbf62",
     "type": "story",
     "status": "pending",
