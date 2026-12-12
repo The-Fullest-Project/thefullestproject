@@ -8,6 +8,13 @@ module.exports = function(eleventyConfig) {
   // Rewrite all URLs to include pathPrefix (for GitHub Pages subpath hosting)
   eleventyConfig.addPlugin(HtmlBasePlugin);
 
+  // Spotlights on/off (site.json spotlightsOpen). Off: the page and the
+  // write-ups aren't built at all, and nav/footer drop their links.
+  if (!siteData.spotlightsOpen) {
+    eleventyConfig.ignores.add("src/pages/spotlights.njk");
+    eleventyConfig.ignores.add("src/spotlights/**");
+  }
+
   // Pass through static assets
   eleventyConfig.addPassthroughCopy("src/images");
   eleventyConfig.addPassthroughCopy("src/js");

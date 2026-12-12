@@ -18,7 +18,9 @@
         <li role="none"><a href="/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">Home</a></li>
         <li role="none"><a href="/about/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">About</a></li>
         <li role="none"><a href="/resources/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">Resources</a></li>
+        {%- if site.spotlightsOpen %}
         <li role="none"><a href="/spotlights/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">Spotlights</a></li>
+        {%- endif %}
         <li role="none"><a href="/events/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">Events</a></li>
         <li role="none"><a href="/blog/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">Stories & News</a></li>
         <li role="none"><a href="/our-blog/" role="menuitem" class="no-underline hover:underline" style="color: var(--color-text);">Blog</a></li>
@@ -33,7 +35,9 @@
         <li><a href="/" class="block py-2 no-underline" style="color: var(--color-text);">Home</a></li>
         <li><a href="/about/" class="block py-2 no-underline" style="color: var(--color-text);">About</a></li>
         <li><a href="/resources/" class="block py-2 no-underline" style="color: var(--color-text);">Resources</a></li>
+        {%- if site.spotlightsOpen %}
         <li><a href="/spotlights/" class="block py-2 no-underline" style="color: var(--color-text);">Spotlights</a></li>
+        {%- endif %}
         <li><a href="/events/" class="block py-2 no-underline" style="color: var(--color-text);">Events</a></li>
         <li><a href="/blog/" class="block py-2 no-underline" style="color: var(--color-text);">Stories & News</a></li>
         <li><a href="/our-blog/" class="block py-2 no-underline" style="color: var(--color-text);">Blog</a></li>
