@@ -12718,5 +12718,35 @@
       "type": "curated",
       "detail": "added by Nicole with the gift guide post, 4 Dec 2026"
     }
+  },
+  {
+    "name": "Simple Advocate",
+    "category": [
+      "apps"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "Simple Advocate is a beta app that helps parents of children with disabilities such as autism or ADHD keep IEPs, school emails, appointment notes, and goals in one place. It helps families prepare for school meetings and appointments and track follow-up items, and it does not provide legal, medical, or educational advice.",
+    "phone": "",
+    "email": "",
+    "website": "https://www.simpleadvocate.com/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "iep",
+      "autism",
+      "adhd",
+      "school meetings",
+      "caregiver app"
+    ],
+    "source": "https://www.simpleadvocate.com/",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
