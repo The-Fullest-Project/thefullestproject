@@ -1,0 +1,14 @@
+{
+  "6560e84f5c26": {
+    "decision": "fixed",
+    "by": "Nicole",
+    "at": "2026-12-12T19:40:52.453Z",
+    "url": "https://www.coastaladaptivesports.org",
+    "kind": "resource",
+    "newUrl": "https://www.coastaladaptive.org/",
+    "applied": "updated",
+    "name": "Coastal Adaptive Sports",
+    "file": "src/_data/resources/states/SC.json",
+    "field": "website"
+  }
+}
