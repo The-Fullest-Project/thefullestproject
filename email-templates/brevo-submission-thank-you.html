@@ -75,7 +75,7 @@
         </tr>
         <tr>
           <td style="padding:20px 40px 32px 40px; border-top:1px solid #F6EFDC; font-family:'Open Sans', Arial, sans-serif; font-size:13px; line-height:1.5; color:#777777;">
-            <p style="margin:0;">You're getting this email because you submitted a resource at thefullestproject.org. {% if params.OPTED_IN != "yes" %}We won't add you to any mailing list unless you join it yourself.{% endif %}</p>
+            <p style="margin:0;">You're getting this email because you submitted a resource at thefullestproject.org. {% if params.OPTED_IN == "yes" %}{% else %}We won't add you to any mailing list unless you join it yourself.{% endif %}</p>
           </td>
         </tr>
       </table>
