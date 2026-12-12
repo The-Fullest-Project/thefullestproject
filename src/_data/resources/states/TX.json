@@ -263,5 +263,59 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Frisco",
+    "category": [
+      "employment"
+    ],
+    "location": "Texas",
+    "area": "Frisco",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Frisco, Texas.",
+    "phone": "(214) 872-6003",
+    "website": "https://www.bittyandbeauscoffee.com/location/frisco/",
+    "address": "6560 John Hickman Parkway, Frisco, TX",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Houston",
+    "category": [
+      "employment"
+    ],
+    "location": "Texas",
+    "area": "Houston",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Houston, Texas.",
+    "phone": "(713) 205-6137",
+    "website": "https://www.bittyandbeauscoffee.com/location/houston/",
+    "address": "2367 Rice Blvd, Houston, TX",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

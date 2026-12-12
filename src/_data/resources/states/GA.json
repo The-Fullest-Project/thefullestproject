@@ -438,5 +438,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Savannah",
+    "category": [
+      "employment"
+    ],
+    "location": "Georgia",
+    "area": "Savannah",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Savannah, Georgia.",
+    "phone": "(912) 358-7180",
+    "website": "https://www.bittyandbeauscoffee.com/location/savannah/",
+    "address": "319 W. Congress St., Savannah, GA",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

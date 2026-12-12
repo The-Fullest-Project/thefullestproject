@@ -413,62 +413,6 @@
     }
   },
   {
-    "name": "Bitty and Beau's Coffee - Annapolis",
-    "category": [
-      "employment"
-    ],
-    "location": "Virginia",
-    "area": "Northern Virginia",
-    "description": "Coffee shop that employs people with intellectual and developmental disabilities. Location in Annapolis, MD.",
-    "phone": "",
-    "website": "https://www.bittyandbeauscoffee.com/location/annapolis/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "employment",
-      "inclusive",
-      "coffee",
-      "maryland"
-    ],
-    "source": "https://www.bittyandbeauscoffee.com/location/annapolis/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "Bitty and Beau's Coffee - Washington DC",
-    "category": [
-      "employment"
-    ],
-    "location": "Virginia",
-    "area": "Northern Virginia",
-    "description": "Coffee shop that employs people with intellectual and developmental disabilities. Location in Washington, DC.",
-    "phone": "",
-    "website": "https://www.bittyandbeauscoffee.com/location/washington/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "employment",
-      "inclusive",
-      "coffee",
-      "dc"
-    ],
-    "source": "https://www.bittyandbeauscoffee.com/location/washington/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Burke Community Church - Special Needs",
     "category": [
       "faith"

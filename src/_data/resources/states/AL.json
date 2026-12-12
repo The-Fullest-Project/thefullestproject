@@ -495,5 +495,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Auburn",
+    "category": [
+      "employment"
+    ],
+    "location": "Alabama",
+    "area": "Auburn",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Auburn, Alabama.",
+    "phone": "(334) 591-0291",
+    "website": "https://www.bittyandbeauscoffee.com/location/auburn/",
+    "address": "100 North Gay St., Auburn, AL",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

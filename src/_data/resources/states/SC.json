@@ -248,5 +248,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Charleston",
+    "category": [
+      "employment"
+    ],
+    "location": "South Carolina",
+    "area": "Charleston",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Charleston, South Carolina.",
+    "phone": "(843) 609-0455",
+    "website": "https://www.bittyandbeauscoffee.com/location/charleston/",
+    "address": "159 Church Street, Charleston, SC",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

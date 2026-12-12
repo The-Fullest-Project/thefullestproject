@@ -438,5 +438,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Wilmington",
+    "category": [
+      "employment"
+    ],
+    "location": "North Carolina",
+    "area": "Wilmington",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Wilmington, North Carolina.",
+    "phone": "(910) 444-1944",
+    "website": "https://www.bittyandbeauscoffee.com/location/wilmington/",
+    "address": "4949 New Centre Dr, Wilmington, NC",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

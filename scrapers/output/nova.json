@@ -278,48 +278,6 @@
     }
   },
   {
-    "name": "Bitty and Beau's Coffee - Washington DC",
-    "category": [
-      "employment"
-    ],
-    "location": "Northern Virginia",
-    "description": "Coffee shop that employs people with intellectual and developmental disabilities. Location in Washington, DC.",
-    "website": "https://www.bittyandbeauscoffee.com/location/washington/",
-    "tags": [
-      "employment",
-      "inclusive",
-      "coffee",
-      "dc"
-    ],
-    "area": "Washington, DC",
-    "dateAdded": "2026-06-13",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "Bitty and Beau's Coffee - Annapolis",
-    "category": [
-      "employment"
-    ],
-    "location": "Northern Virginia",
-    "description": "Coffee shop that employs people with intellectual and developmental disabilities. Location in Annapolis, MD.",
-    "website": "https://www.bittyandbeauscoffee.com/location/annapolis/",
-    "tags": [
-      "employment",
-      "inclusive",
-      "coffee",
-      "maryland"
-    ],
-    "area": "Annapolis, MD",
-    "dateAdded": "2026-06-13",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Disability Inclusion DC Metro",
     "category": [
       "community"

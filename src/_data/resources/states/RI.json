@@ -246,5 +246,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Providence",
+    "category": [
+      "employment"
+    ],
+    "location": "Rhode Island",
+    "area": "Providence",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Providence, Rhode Island.",
+    "phone": "(401) 537-4314",
+    "website": "https://www.bittyandbeauscoffee.com/location/providence/",
+    "address": "100 N. Main St, Providence, RI",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

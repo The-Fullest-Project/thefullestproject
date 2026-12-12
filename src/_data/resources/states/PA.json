@@ -275,5 +275,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Bethlehem",
+    "category": [
+      "employment"
+    ],
+    "location": "Pennsylvania",
+    "area": "Bethlehem",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Bethlehem, Pennsylvania.",
+    "phone": "(484) 225-8358",
+    "website": "https://www.bittyandbeauscoffee.com/location/bethlehem/",
+    "address": "74 West Broad Street, Bethlehem, PA",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

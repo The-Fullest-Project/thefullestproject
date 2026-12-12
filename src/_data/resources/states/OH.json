@@ -248,5 +248,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Columbus",
+    "category": [
+      "employment"
+    ],
+    "location": "Ohio",
+    "area": "Columbus",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Columbus, Ohio.",
+    "phone": "(614) 372-5276",
+    "website": "https://www.bittyandbeauscoffee.com/location/columbus/",
+    "address": "3110 Kingsdale Center, Columbus, OH",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

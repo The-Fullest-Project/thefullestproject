@@ -496,5 +496,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Jacksonville",
+    "category": [
+      "employment"
+    ],
+    "location": "Florida",
+    "area": "Jacksonville",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Jacksonville, Florida.",
+    "phone": "(904) 683-6083",
+    "website": "https://www.bittyandbeauscoffee.com/location/jacksonville/",
+    "address": "1965 San Marco Blvd, Jacksonville, FL",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]

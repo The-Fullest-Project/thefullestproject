@@ -304,5 +304,32 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Bitty and Beau's Coffee - Cambridge",
+    "category": [
+      "employment"
+    ],
+    "location": "Massachusetts",
+    "area": "Cambridge",
+    "description": "Coffee shop staffed by people with intellectual and developmental disabilities, creating inclusive jobs and a welcoming place for everyone. Location in Cambridge, Massachusetts.",
+    "phone": "",
+    "website": "https://www.bittyandbeauscoffee.com/location/cambridge/",
+    "address": "350 Water St, Cambridge, MA",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "employment",
+      "inclusive",
+      "coffee"
+    ],
+    "source": "https://www.bittyandbeauscoffee.com/locations",
+    "lastScraped": "2026-12-12",
+    "dateAdded": "2026-12-12",
+    "origin": {
+      "type": "curated",
+      "detail": "bitty-and-beaus-locations"
+    }
   }
 ]
