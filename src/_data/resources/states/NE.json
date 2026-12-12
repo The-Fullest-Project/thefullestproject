@@ -83,7 +83,7 @@
     "area": "Omaha",
     "description": "Comprehensive developmental and behavioral pediatric evaluations and treatment at Nebraska's only dedicated children's hospital.",
     "phone": "402-955-5400",
-    "website": "https://www.childrensomaha.org",
+    "website": "https://www.childrensnebraska.org/",
     "address": "8200 Dodge St., Omaha, NE 68114",
     "ageRange": "0-18",
     "disabilityTypes": [],
@@ -91,7 +91,7 @@
     "tags": [
       "medical"
     ],
-    "source": "https://www.childrensomaha.org",
+    "source": "https://www.childrensnebraska.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

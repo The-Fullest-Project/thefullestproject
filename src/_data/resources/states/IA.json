@@ -83,7 +83,7 @@
     "area": "Iowa City",
     "description": "Comprehensive developmental and behavioral pediatric services at Iowa's premier children's hospital.",
     "phone": "319-356-1616",
-    "website": "https://uichildrens.org",
+    "website": "https://uihc.org/childrens",
     "address": "200 Hawkins Dr., Iowa City, IA 52242",
     "ageRange": "0-18",
     "disabilityTypes": [],
@@ -91,7 +91,7 @@
     "tags": [
       "medical"
     ],
-    "source": "https://uichildrens.org",
+    "source": "https://uihc.org/childrens",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

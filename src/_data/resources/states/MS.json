@@ -334,7 +334,7 @@
     "area": "Jackson",
     "description": "Pediatric rehabilitation and therapy services including physical, occupational, and speech therapy for children with disabilities.",
     "phone": "601-981-2611",
-    "website": "https://www.methodistonline.org",
+    "website": "https://methodistrehab.org/",
     "address": "",
     "ageRange": "0-18",
     "disabilityTypes": [],
@@ -342,7 +342,7 @@
     "tags": [
       "therapy"
     ],
-    "source": "https://www.methodistonline.org",
+    "source": "https://methodistrehab.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

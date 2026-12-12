@@ -2031,7 +2031,7 @@
     "area": "",
     "description": "Innovative wheelchair accessories including the Upsee (standing mobility device for children) and GoTo Seat (postural support). Helps children with disabilities participate in everyday activities.",
     "phone": "",
-    "website": "https://www.fireflyfriends.com/",
+    "website": "https://firefly.sunrisemedical.com/us/en/",
     "instagram": "https://www.instagram.com/fireflyfriends/",
     "address": "",
     "ageRange": "Children",
@@ -2047,7 +2047,7 @@
       "postural-support",
       "seating-positioning"
     ],
-    "source": "https://www.fireflyfriends.com/",
+    "source": "https://firefly.sunrisemedical.com/us/en/",
     "lastScraped": "2026-03-08",
     "dateAdded": "2026-03-08",
     "origin": {
@@ -4386,7 +4386,7 @@
     "area": "",
     "description": "Comprehensive AAC software for communication, environmental control, and computer access. Supports symbol and text communication with eye gaze, switch, and touch access.",
     "phone": "",
-    "website": "https://thinksmartbox.com",
+    "website": "https://smartboxaac.com/us",
     "address": "",
     "ageRange": "All ages",
     "disabilityTypes": [
@@ -4401,7 +4401,7 @@
       "switch-access",
       "environmental-control"
     ],
-    "source": "https://thinksmartbox.com",
+    "source": "https://smartboxaac.com/us",
     "lastScraped": "2026-03-08",
     "dateAdded": "2026-03-08",
     "origin": {
@@ -7362,7 +7362,7 @@
     "area": "",
     "description": "Dedicated to finding a cure for tuberous sclerosis complex (TSC) while improving the lives of those affected through research, education, advocacy, and support services.",
     "phone": "(800) 225-6872",
-    "website": "https://www.tsalliance.org/",
+    "website": "https://www.tscalliance.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [
@@ -7376,7 +7376,7 @@
       "genetic",
       "research"
     ],
-    "source": "https://www.tsalliance.org/",
+    "source": "https://www.tscalliance.org/",
     "lastScraped": "2026-03-10",
     "dateAdded": "2026-03-10",
     "origin": {
@@ -7620,7 +7620,7 @@
     "area": "",
     "description": "Leading provider of AAC (augmentative and alternative communication) devices, software, and symbol-based communication tools including Boardmaker and the PCS symbol library used worldwide.",
     "phone": "(800) 344-1778",
-    "website": "https://goboardmaker.com/",
+    "website": "https://us.tobiidynavox.com/pages/boardmaker",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [
@@ -7634,7 +7634,7 @@
       "Boardmaker",
       "PCS symbols"
     ],
-    "source": "https://goboardmaker.com/",
+    "source": "https://us.tobiidynavox.com/pages/boardmaker",
     "lastScraped": "2026-03-10",
     "dateAdded": "2026-03-10",
     "origin": {
@@ -9210,33 +9210,6 @@
     "source": "https://www.abilities.com/exhibitors",
     "lastScraped": "2026-06-07",
     "dateAdded": "2026-06-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
-    "name": "https://nymacgenetics.org/contact/",
-    "category": [
-      "medical",
-      "caregiver-support"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Resource from Medically Complex Caregiver resource guide. Visit their website for condition-specific information and support.",
-    "phone": "",
-    "website": "https://nymacgenetics.org/contact/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "caregiver-resource",
-      "medically-complex"
-    ],
-    "source": "https://www.medicallycomplexcaregiver.com/resourcebycondition",
-    "lastScraped": "2026-05-10",
-    "dateAdded": "2026-05-10",
     "origin": {
       "type": "scraper",
       "detail": "legacy-backfill"

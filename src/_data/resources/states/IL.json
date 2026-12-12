@@ -33,7 +33,7 @@
     "area": "",
     "description": "Statewide early intervention services for infants and toddlers from birth to age 3 with developmental delays or disabilities.",
     "phone": "800-323-4769",
-    "website": "https://www.dhs.state.il.us/page.aspx?item=31183",
+    "website": "https://idec.illinois.gov/forparents/early-intervention.html",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.dhs.state.il.us/page.aspx?item=31183",
+    "source": "https://idec.illinois.gov/forparents/early-intervention.html",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

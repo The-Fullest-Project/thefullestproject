@@ -83,7 +83,7 @@
     "area": "",
     "description": "Federally designated protection and advocacy organization providing legal advocacy for South Carolinians with disabilities.",
     "phone": "866-275-7273",
-    "website": "https://www.pandasc.org",
+    "website": "https://www.disabilityrightssc.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -91,7 +91,7 @@
     "tags": [
       "legal"
     ],
-    "source": "https://www.pandasc.org",
+    "source": "https://www.disabilityrightssc.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -208,7 +208,7 @@
     "area": "Charleston",
     "description": "Developmental and behavioral pediatrics at the Medical University of South Carolina providing comprehensive evaluations and treatment for children with developmental concerns.",
     "phone": "843-792-1234",
-    "website": "https://musckids.org",
+    "website": "https://children.muschealth.org/",
     "address": "",
     "ageRange": "0-21",
     "disabilityTypes": [],
@@ -216,7 +216,7 @@
     "tags": [
       "medical"
     ],
-    "source": "https://musckids.org",
+    "source": "https://children.muschealth.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

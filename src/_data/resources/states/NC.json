@@ -33,7 +33,7 @@
     "area": "",
     "description": "Part C early intervention program providing developmental services for infants and toddlers birth to age 3 with developmental delays or disabilities.",
     "phone": "800-507-9739",
-    "website": "https://www.beearly.nc.gov",
+    "website": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/north-carolina-infant-toddler-program-nc-itp",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.beearly.nc.gov",
+    "source": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/north-carolina-infant-toddler-program-nc-itp",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -208,7 +208,7 @@
     "area": "",
     "description": "Tax-advantaged savings accounts for North Carolinians with disabilities to save without impacting eligibility for public benefits.",
     "phone": "",
-    "website": "https://www.ncable.org",
+    "website": "https://ncable.nc.gov/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -216,7 +216,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://www.ncable.org",
+    "source": "https://ncable.nc.gov/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -334,7 +334,7 @@
     "area": "",
     "description": "Pediatric therapy services including physical, occupational, and speech therapy for children with disabilities throughout North Carolina.",
     "phone": "919-783-8898",
-    "website": "https://www.eastersealsucp.com",
+    "website": "https://eastersealsport.com/child-development-services/",
     "address": "",
     "ageRange": "0-18",
     "disabilityTypes": [],
@@ -342,7 +342,7 @@
     "tags": [
       "therapy"
     ],
-    "source": "https://www.eastersealsucp.com",
+    "source": "https://eastersealsport.com/child-development-services/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

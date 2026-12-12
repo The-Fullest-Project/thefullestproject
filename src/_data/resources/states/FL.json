@@ -33,7 +33,7 @@
     "area": "",
     "description": "Part C early intervention program for infants and toddlers birth to 36 months with developmental delays or established conditions.",
     "phone": "800-218-0001",
-    "website": "https://www.floridahealth.gov/programs-and-services/childrens-health/early-steps/",
+    "website": "https://floridaearlysteps.com/",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.floridahealth.gov/programs-and-services/childrens-health/early-steps/",
+    "source": "https://floridaearlysteps.com/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -158,7 +158,7 @@
     "area": "Eustis",
     "description": "Year-round camp for children with serious illnesses and disabilities, providing free medically supervised camp experiences.",
     "phone": "352-483-4200",
-    "website": "https://www.campboggycreek.org",
+    "website": "https://www.boggycreek.org/",
     "address": "30500 Brantley Branch Rd, Eustis, FL 32736",
     "ageRange": "7-16",
     "disabilityTypes": [],
@@ -166,7 +166,7 @@
     "tags": [
       "camps"
     ],
-    "source": "https://www.campboggycreek.org",
+    "source": "https://www.boggycreek.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
