@@ -21,27 +21,6 @@
     "reviewNote": "Maybe relevant: Social program for young adults with disabilities; Israel-based"
   },
   {
-    "id": "sty-20261004-80210f24",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689120+00:00"
-    },
-    "payload": {
-      "title": "Bucks wheelchair basketball youngsters celebrate podium finish - Yahoo",
-      "sourceName": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbndQek1tbEpyM1BEbmU3cHloaDFTNFY3aDUzbXdIQ2pYU2t4MGxxejJIaUtZb2NzVHdCczZDYWhYckNBZXdVSW1MS3dBNFk5TzFjUVhrUENUX25ERlpUekhGejhESkR1a1RLU2xSc2p6ejh6WGI0WHVTLVg2c1hqNG9RMWY2aHhuWGo3U2xxd2V2UFJQSDhBUUxDZ2I?oc=5",
-      "excerpt": "Read this inspiring story about adaptive sports achievement.",
-      "category": "Achievement",
-      "date": "2026-09-29",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Maybe relevant: Headline suggests youth wheelchair basketball, likely UK; article not located (article not found; excerpt not written)"
-  },
-  {
     "id": "sty-20261004-0a27ed06",
     "type": "story",
     "status": "pending",
