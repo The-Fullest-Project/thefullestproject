@@ -3136,35 +3136,6 @@
     }
   },
   {
-    "name": "Dr. Patricia Seo-Mayer - Pediatric Nephrology",
-    "category": [
-      "medical"
-    ],
-    "location": "Northern Virginia",
-    "area": "fairfax",
-    "description": "Pediatric Nephrology at PSV. Medical Director of Nephrology & Hypertension. Specializes in acute kidney injury, chronic kidney disease, congenital anomalies, nephrotic syndrome, and hypertension.",
-    "phone": "703-876-2788",
-    "website": "https://psvcare.org/physicians/patricia-seo-mayer-md",
-    "address": "3023 Hamaker Court, Fairfax, VA 22031",
-    "ageRange": "Pediatric",
-    "disabilityTypes": [
-      "kidney-disease"
-    ],
-    "cost": "",
-    "tags": [
-      "pediatric",
-      "nephrology",
-      "psv"
-    ],
-    "source": "https://psvcare.org/physicians/patricia-seo-mayer-md",
-    "lastScraped": "2026-03-07",
-    "dateAdded": "2026-03-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Dr. Rasheda Amin - Pediatric Nephrology",
     "category": [
       "medical"

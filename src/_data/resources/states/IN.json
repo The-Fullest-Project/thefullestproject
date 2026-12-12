@@ -125,31 +125,6 @@
     }
   },
   {
-    "name": "Indiana ATTAIN Project - Assistive Technology",
-    "category": [
-      "assistive-tech"
-    ],
-    "location": "Indiana",
-    "area": "",
-    "description": "Indiana's assistive technology act program offering device demonstrations, short-term loans, and training across the state.",
-    "phone": "800-528-8246",
-    "website": "https://www.eastersealsci.com/attain",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "assistive-tech"
-    ],
-    "source": "https://www.eastersealsci.com/attain",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Indiana ABLE Account (INvestABLE)",
     "category": [
       "financial"

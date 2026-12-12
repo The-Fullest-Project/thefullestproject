@@ -1969,32 +1969,6 @@
     }
   },
   {
-    "name": "Feeding Tube Awareness - Adaptive Clothing Guide",
-    "category": [
-      "clothing"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Curated list of adaptive clothing options for individuals with feeding tubes.",
-    "phone": "",
-    "website": "https://www.feedingtubeawareness.org/adaptive-clothing/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "adaptive-clothing",
-      "feeding-tube"
-    ],
-    "source": "https://www.feedingtubeawareness.org/adaptive-clothing/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Feeding Tube Awareness Foundation",
     "category": [
       "nutrition",
