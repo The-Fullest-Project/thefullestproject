@@ -33,7 +33,7 @@
     "area": "",
     "description": "Part C early intervention program providing developmental services for infants and toddlers birth to age 3 with developmental delays or disabilities.",
     "phone": "877-417-8377",
-    "website": "https://chfs.ky.gov/agencies/dph/dmch/ecdb/Pages/firststeps.aspx",
+    "website": "https://www.chfs.ky.gov/agencies/dph/dmch/ecdb/Pages/keis.aspx",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://chfs.ky.gov/agencies/dph/dmch/ecdb/Pages/firststeps.aspx",
+    "source": "https://www.chfs.ky.gov/agencies/dph/dmch/ecdb/Pages/keis.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -108,7 +108,7 @@
     "area": "",
     "description": "Federally designated protection and advocacy organization providing legal advocacy for Kentuckians with disabilities.",
     "phone": "502-564-2967",
-    "website": "https://www.disabilityrightsky.org",
+    "website": "https://kypa.net/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -116,7 +116,7 @@
     "tags": [
       "legal"
     ],
-    "source": "https://www.disabilityrightsky.org",
+    "source": "https://kypa.net/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

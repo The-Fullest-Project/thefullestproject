@@ -33,7 +33,7 @@
     "area": "",
     "description": "Michigan's early intervention program providing services for infants and toddlers from birth to age 3 with developmental delays.",
     "phone": "800-327-5966",
-    "website": "https://www.1702earlyon.org",
+    "website": "https://www.1800earlyon.org/",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.1702earlyon.org",
+    "source": "https://www.1800earlyon.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -133,7 +133,7 @@
     "area": "",
     "description": "Statewide program providing assistive technology device demonstrations, loans, and information for Michiganders with disabilities.",
     "phone": "800-274-7426",
-    "website": "https://www.cenmi.org/matp",
+    "website": "https://mi-at.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -141,7 +141,7 @@
     "tags": [
       "assistive-tech"
     ],
-    "source": "https://www.cenmi.org/matp",
+    "source": "https://mi-at.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -283,7 +283,7 @@
     "area": "",
     "description": "Medicaid waiver programs funding home and community-based services for Michiganders with disabilities.",
     "phone": "",
-    "website": "https://www.michigan.gov/mdhhs/keep-mi-healthy/medicaidpolicywaivers",
+    "website": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/medicaid-providers/resources/medicaid-waivers",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -291,7 +291,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://www.michigan.gov/mdhhs/keep-mi-healthy/medicaidpolicywaivers",
+    "source": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/portalhome/medicaid-providers/resources/medicaid-waivers",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

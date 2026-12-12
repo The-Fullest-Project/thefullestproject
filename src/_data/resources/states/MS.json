@@ -33,7 +33,7 @@
     "area": "",
     "description": "Part C early intervention program for infants and toddlers birth to age 3 with developmental delays or disabilities.",
     "phone": "800-451-3903",
-    "website": "https://www.msdh.ms.gov/page/44,0,100.html",
+    "website": "https://msdh.ms.gov/programs-services/infant-and-child-health/early-intervention",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -250,7 +250,7 @@
     }
   },
   {
-    "name": "JATRAN Paratransit (Jackson)",
+    "name": "JTRAN Paratransit (Jackson)",
     "category": [
       "transportation"
     ],
@@ -258,7 +258,7 @@
     "area": "Jackson",
     "description": "Paratransit transportation service for individuals with disabilities in the Jackson metropolitan area.",
     "phone": "601-948-3840",
-    "website": "https://www.jacksonms.gov/jatran/",
+    "website": "https://ridejtran.com/paratransit/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -266,7 +266,7 @@
     "tags": [
       "transportation"
     ],
-    "source": "https://www.jacksonms.gov/jatran/",
+    "source": "https://ridejtran.com/paratransit/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -308,7 +308,7 @@
     "area": "Jackson",
     "description": "Developmental and behavioral pediatrics at the University of Mississippi Medical Center providing comprehensive evaluations and care for children with developmental concerns.",
     "phone": "601-984-5205",
-    "website": "https://www.umc.edu/Healthcare/Pediatrics/",
+    "website": "https://www.umc.edu/Childrens/Childrens-Home-Page.html",
     "address": "",
     "ageRange": "0-21",
     "disabilityTypes": [],

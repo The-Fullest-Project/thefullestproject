@@ -166,14 +166,14 @@ def seed_locations():
     """Seed data for key MobilityWorks locations if web fetch fails."""
     return [
         make_resource(
-            name="MobilityWorks - Fairfax",
+            name="MobilityWorks - Alexandria",
             category=["vehicle-mods"],
             location="Virginia",
-            area="fairfax",
+            area="alexandria",
             description="MobilityWorks wheelchair accessible vehicle dealer. Sales, service, and rentals of wheelchair vans and adaptive driving equipment.",
-            website="https://www.mobilityworks.com/virginia/fairfax/",
+            website="https://www.mobilityworks.com/locations/wheelchair-vans-for-sale-in-alexandria-virginia/",
             phone="",
-            address="Fairfax, VA",
+            address="5751 General Washington Dr, Alexandria, VA",
             tags=["wheelchair-van", "accessible-vehicle", "dealer", "mobility"],
             source="https://www.mobilityworks.com/locations/"
         ),

@@ -75,7 +75,7 @@
     "area": "",
     "description": "Children's book series celebrating disability and inclusion through engaging stories. Teaches kids about different abilities and the value of diversity in an age-appropriate way.",
     "phone": "",
-    "website": "https://www.ablefables.org/",
+    "website": "https://theablefables.com/",
     "instagram": "",
     "address": "",
     "ageRange": "",
@@ -88,7 +88,7 @@
       "diversity",
       "stories"
     ],
-    "source": "https://www.ablefables.org/",
+    "source": "https://theablefables.com/",
     "lastScraped": "2026-03-08",
     "dateAdded": "2026-03-08",
     "origin": {
@@ -960,7 +960,7 @@
     "area": "",
     "description": "Powered rotating and lowering car seat that swivels out of the vehicle and lowers to a comfortable transfer height. Compatible with many vehicle models.",
     "phone": "1-800-488-0359",
-    "website": "https://www.braunability.com/us/en/product-category/turning-seats.html",
+    "website": "https://www.braunability.com/us/en/mobility-products/vehicle-seating/turny-evo.html",
     "instagram": "",
     "address": "",
     "ageRange": "All ages",
@@ -2478,7 +2478,7 @@
     "area": "",
     "description": "Federal resources on housing rights for people with disabilities, reasonable accommodations, and accessibility requirements.",
     "phone": "",
-    "website": "https://www.hud.gov/program_offices/fair_housing_equal_opp/disability_overview",
+    "website": "https://www.justice.gov/crt/fair-housing-act-1",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -2486,7 +2486,7 @@
     "tags": [
       "housing"
     ],
-    "source": "https://www.hud.gov/program_offices/fair_housing_equal_opp/disability_overview",
+    "source": "https://www.justice.gov/crt/fair-housing-act-1",
     "lastScraped": "2026-12-08"
   },
   {
@@ -2690,7 +2690,7 @@
     "area": "",
     "description": "Supports families using ketogenic diet therapy for seizure management. Provides education, resources, and community for families navigating dietary treatments for epilepsy.",
     "phone": "",
-    "website": "https://www.ketohopefoundation.org/",
+    "website": "https://ketohope.org/",
     "instagram": "",
     "address": "",
     "ageRange": "All ages",
@@ -2705,7 +2705,7 @@
       "nutrition",
       "foundation"
     ],
-    "source": "https://www.ketohopefoundation.org/",
+    "source": "https://ketohope.org/",
     "lastScraped": "2026-03-08",
     "dateAdded": "2026-03-08",
     "origin": {
@@ -4828,7 +4828,7 @@
     "area": "",
     "description": "Wheelchair-compatible backpacks and adaptive gear designed for individuals who use mobility devices.",
     "phone": "",
-    "website": "https://www.target.com/c/adaptive-clothing/-/N-ad2ik",
+    "website": "https://www.target.com/s/adaptive+clothing",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -4856,7 +4856,7 @@
     "area": "",
     "description": "Adaptive clothing line for kids featuring sensory-friendly options, seated-wear designs, abdominal access for feeding tubes, and easy-on/off shoes.",
     "phone": "",
-    "website": "https://www.target.com/c/adaptive-clothing/-/N-ad2ik",
+    "website": "https://www.target.com/s/adaptive+clothing",
     "address": "",
     "ageRange": "Children",
     "disabilityTypes": [],
@@ -9092,16 +9092,16 @@
     }
   },
   {
-    "name": "MobilityWorks - Fairfax",
+    "name": "MobilityWorks - Alexandria",
     "category": [
       "vehicle-mods"
     ],
     "location": "Virginia",
-    "area": "fairfax",
+    "area": "alexandria",
     "description": "MobilityWorks wheelchair accessible vehicle dealer. Sales, service, and rentals of wheelchair vans and adaptive driving equipment.",
     "phone": "",
-    "website": "https://www.mobilityworks.com/virginia/fairfax/",
-    "address": "Fairfax, VA",
+    "website": "https://www.mobilityworks.com/locations/wheelchair-vans-for-sale-in-alexandria-virginia/",
+    "address": "5751 General Washington Dr, Alexandria, VA",
     "ageRange": "",
     "disabilityTypes": [],
     "cost": "",
@@ -10051,7 +10051,7 @@
     "area": "",
     "description": "Virginia-based resource navigation platform connecting individuals and families with local recreation, community, and support services.",
     "phone": "",
-    "website": "https://virginiannavigator.org",
+    "website": "https://virginianavigator.org/",
     "address": "",
     "ageRange": "All ages",
     "disabilityTypes": [],
@@ -10062,7 +10062,7 @@
       "recreation",
       "community"
     ],
-    "source": "https://virginiannavigator.org",
+    "source": "https://virginianavigator.org/",
     "lastScraped": "2026-04-21",
     "dateAdded": "2026-04-21",
     "origin": {
@@ -10751,7 +10751,7 @@
     "area": "",
     "description": "Non-profit helping people with disabilities achieve employment, independence, and integration through vocational training and job placement.",
     "phone": "",
-    "website": "https://www.servicesfource.org/",
+    "website": "https://www.servicesource.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -10759,7 +10759,7 @@
     "tags": [
       "transition"
     ],
-    "source": "https://www.servicesfource.org/",
+    "source": "https://www.servicesource.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -11075,7 +11075,7 @@
     "area": "",
     "description": "Hosted by Andrew Gurza. Shining a bright light on what it's like to live with a disability, covering everything from relationships and parenting to travel and advocacy.",
     "phone": "",
-    "website": "https://www.disabilityafterdark.com",
+    "website": "https://podcasts.apple.com/us/podcast/disability-after-dark/id1151890990",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -11083,7 +11083,7 @@
     "tags": [
       "podcast"
     ],
-    "source": "https://www.disabilityafterdark.com",
+    "source": "https://podcasts.apple.com/us/podcast/disability-after-dark/id1151890990",
     "lastScraped": "2026-11-09",
     "dateAdded": "2026-11-09",
     "origin": {
@@ -11127,7 +11127,7 @@
     "area": "",
     "description": "Hosted by Annette Dygert-Gearheart & Jason Gearheart. Honest, real conversations about the chaos and beauty of raising kids with disabilities — covering therapies, IEPs, marriage, self-care, and everything in between.",
     "phone": "",
-    "website": "https://parentingimpossiblepodcast.com",
+    "website": "https://annettehines.com/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -11699,7 +11699,7 @@
     "area": "",
     "description": "Hosted by Kim. The LOMAH Podcast is an award winning show that runs topical series deep diving into an issue for 10-12 episodes with interviews from expert guests, including self advocates. Your host, Kim, has a teenage daughter with level 3 non speaking autism who will require 24/7 support the rest of her life.",
     "phone": "",
-    "website": "https://lomah.org/",
+    "website": "https://podcasts.apple.com/us/podcast/lomah-disability-podcast/id1238352496",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -11803,7 +11803,7 @@
     "area": "",
     "description": "Hosted by Shannon Korza, Brittney Crabtree, Jean Mayer, Natasha Hayes-Dillmon. The Moms Talk Autism Podcast is for parents raising children with special needs. We are four moms, all with autistic children and other neurodivergence. Teaching a special needs child to navigate the world around them comes with challenges and struggles.",
     "phone": "",
-    "website": "https://momstalkautismpodcast.libsyn.com/",
+    "website": "https://www.momstalkautism.com/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -12245,7 +12245,7 @@
     "area": "",
     "description": "Hosted by Lisa Candera. Do you sometimes feel like your life has been hijacked by Autism? If so, this is the podcast for you. The Autism Mom Coach is a podcast for moms who feel overwhelmed, afraid, and sometimes powerless as they raise their child with Autism.",
     "phone": "",
-    "website": "https://www.theautismmomcoach.com/podcasts",
+    "website": "https://theautismmomcoach.com/category/podcast/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -12349,7 +12349,7 @@
     "area": "",
     "description": "Hosted by Madeline Cheney. This is the real, raw, and all the feels of loving a child with disabilities. Episodes feature parent-guests, professionals, and solo episodes with host Madeline Cheney. Their authentic conversations don’t shy away from the strong and mixed emotions that often accompany medically-complex parenting.",
     "phone": "",
-    "website": "https://www.therarelifepodcast.com/",
+    "website": "https://therarelife.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],

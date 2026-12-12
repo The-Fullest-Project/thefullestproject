@@ -1,6 +1,6 @@
 [
   {
-    "name": "Louisiana Office for Citizens with Developmental Disabilities (OCDD)",
+    "name": "Louisiana Office of Intellectual and Developmental Disability Supports (OIDD)",
     "category": [
       "government"
     ],
@@ -8,7 +8,7 @@
     "area": "",
     "description": "State agency administering services for individuals with developmental disabilities including waiver programs, support coordination, and community-based services.",
     "phone": "225-342-0095",
-    "website": "https://ldh.la.gov/page/ocdd",
+    "website": "https://ldh.la.gov/office-of-intellectual-and-developmental-disability-supports",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -16,7 +16,7 @@
     "tags": [
       "government"
     ],
-    "source": "https://ldh.la.gov/page/ocdd",
+    "source": "https://ldh.la.gov/office-of-intellectual-and-developmental-disability-supports",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -33,7 +33,7 @@
     "area": "",
     "description": "Part C early intervention program providing developmental services for infants and toddlers birth to age 3 with developmental delays or disabilities.",
     "phone": "866-327-5978",
-    "website": "https://ldh.la.gov/page/earlysteps",
+    "website": "https://ldh.la.gov/page/139",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://ldh.la.gov/page/earlysteps",
+    "source": "https://ldh.la.gov/page/139",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -233,7 +233,7 @@
     "area": "",
     "description": "Home and community-based Medicaid waiver programs (Residential Options Waiver and New Opportunities Waiver) for individuals with developmental disabilities.",
     "phone": "",
-    "website": "https://ldh.la.gov/page/ocdd",
+    "website": "https://ldh.la.gov/office-of-intellectual-and-developmental-disability-supports",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -241,7 +241,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://ldh.la.gov/page/ocdd",
+    "source": "https://ldh.la.gov/office-of-intellectual-and-developmental-disability-supports",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

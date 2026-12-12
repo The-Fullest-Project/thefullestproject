@@ -90,7 +90,7 @@ NATIONAL_SOURCES = {
     ],
     "housing": [
         {
-            "url": "https://www.hud.gov/program_offices/fair_housing_equal_opp/disability_overview",
+            "url": "https://www.justice.gov/crt/fair-housing-act-1",
             "name": "HUD - Fair Housing & Disability",
             "description": "Federal resources on housing rights for people with disabilities, reasonable accommodations, and accessibility requirements.",
         },

@@ -33,7 +33,7 @@
     "area": "",
     "description": "Nebraska's early intervention program providing services for infants and toddlers from birth to age 3 with developmental delays.",
     "phone": "888-806-6287",
-    "website": "https://www.education.ne.gov/sped/edn/",
+    "website": "https://edn.ne.gov/cms/",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.education.ne.gov/sped/edn/",
+    "source": "https://edn.ne.gov/cms/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -183,7 +183,7 @@
     "area": "",
     "description": "State agency providing developmental disability services, Medicaid waivers, and supports for Nebraskans with disabilities.",
     "phone": "402-471-3121",
-    "website": "https://dhhs.ne.gov/Pages/Developmental-Disabilities.aspx",
+    "website": "https://dhhs.ne.gov/Pages/Disability-Aging.aspx",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -191,7 +191,7 @@
     "tags": [
       "government"
     ],
-    "source": "https://dhhs.ne.gov/Pages/Developmental-Disabilities.aspx",
+    "source": "https://dhhs.ne.gov/Pages/Disability-Aging.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -283,7 +283,7 @@
     "area": "",
     "description": "Medicaid waiver programs funding home and community-based services for Nebraskans with disabilities.",
     "phone": "",
-    "website": "https://dhhs.ne.gov/Pages/Medicaid-Home-and-Community-Based-Services.aspx",
+    "website": "https://dhhs.ne.gov/Pages/Medicaid-Home-and-Community-Based-Programs.aspx",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -291,7 +291,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://dhhs.ne.gov/Pages/Medicaid-Home-and-Community-Based-Services.aspx",
+    "source": "https://dhhs.ne.gov/Pages/Medicaid-Home-and-Community-Based-Programs.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

@@ -301,7 +301,7 @@
     "area": "Copper Mountain",
     "description": "Trains adaptive athletes for the US Snowboarding Team while providing recreational skiing, snowboarding, skateboarding, and mountain biking programs year-round.",
     "phone": "(360) 820-9268",
-    "website": "https://www.adacs.org/",
+    "website": "https://adacs.org/",
     "address": "509 Copper Rd, Suite VS105, Copper Mountain, CO 80443",
     "ageRange": "",
     "disabilityTypes": [
@@ -314,7 +314,7 @@
       "skateboarding",
       "competitive"
     ],
-    "source": "https://www.adacs.org/",
+    "source": "https://adacs.org/",
     "lastScraped": "2026-03-10",
     "dateAdded": "2026-03-10",
     "origin": {

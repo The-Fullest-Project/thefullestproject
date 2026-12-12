@@ -33,7 +33,7 @@
     "area": "",
     "description": "Part C early intervention program for infants and toddlers birth to age 3 with developmental delays, providing family-centered services and supports.",
     "phone": "800-643-8258",
-    "website": "https://humanservices.arkansas.gov/divisions/developmental-disabilities/first-connections/",
+    "website": "https://firstconnectionsar.org/",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://humanservices.arkansas.gov/divisions/developmental-disabilities/first-connections/",
+    "source": "https://firstconnectionsar.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -208,7 +208,7 @@
     "area": "",
     "description": "Tax-advantaged savings accounts allowing individuals with disabilities to save without losing eligibility for public benefits.",
     "phone": "",
-    "website": "https://www.arkansasable.org",
+    "website": "https://www.arkansasable.com/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -216,7 +216,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://www.arkansasable.org",
+    "source": "https://www.arkansasable.com/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -283,7 +283,7 @@
     "area": "",
     "description": "State housing finance agency providing accessible and affordable housing resources for individuals with disabilities.",
     "phone": "501-682-5900",
-    "website": "https://www.adfa.arkansas.gov",
+    "website": "https://adfa.arkansas.gov/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -291,7 +291,7 @@
     "tags": [
       "housing"
     ],
-    "source": "https://www.adfa.arkansas.gov",
+    "source": "https://adfa.arkansas.gov/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -359,7 +359,7 @@
     "area": "",
     "description": "Vocational rehabilitation and employment services for individuals with disabilities seeking competitive integrated employment.",
     "phone": "501-296-1600",
-    "website": "https://humanservices.arkansas.gov/divisions/services-for-the-blind/arkansas-rehabilitation-services/",
+    "website": "https://dws.arkansas.gov/ar-rehabilitation-services/",
     "address": "",
     "ageRange": "16+",
     "disabilityTypes": [],
@@ -367,7 +367,7 @@
     "tags": [
       "employment"
     ],
-    "source": "https://humanservices.arkansas.gov/divisions/services-for-the-blind/arkansas-rehabilitation-services/",
+    "source": "https://dws.arkansas.gov/ar-rehabilitation-services/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

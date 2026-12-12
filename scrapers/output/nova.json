@@ -6,7 +6,7 @@
     ],
     "location": "Northern Virginia",
     "description": "Assistive technology device lending library for children with disabilities.",
-    "website": "https://rva.atdevicesforkids.org",
+    "website": "https://atdevicesforkids.org/product-category/richmond-area-only/",
     "tags": [
       "assistive-technology",
       "loaner"
@@ -446,7 +446,7 @@
     ],
     "location": "Northern Virginia",
     "description": "Special needs ministry at Waterfront Church in Washington, DC.",
-    "website": "https://waterfrontchurchdc.com/special-needs-ministry/",
+    "website": "https://www.waterfrontchurchdc.com/special-needs",
     "tags": [
       "church",
       "ministry",
@@ -671,7 +671,7 @@
     ],
     "location": "Northern Virginia",
     "description": "Child care financial assistance and referral services for eligible Fairfax County families.",
-    "website": "https://www.fairfaxcounty.gov/office-for-children/child-care-assistance-and-referral",
+    "website": "https://www.fairfaxcounty.gov/office-for-children/ccar",
     "tags": [
       "childcare",
       "financial-assistance",
@@ -756,7 +756,7 @@
     "area": "",
     "description": "Early intervention services for children birth to 3 in Fairfax County through the Infant & Toddler Connection.",
     "phone": "",
-    "website": "https://www.fairfaxcounty.gov/office-for-children/early-intervention",
+    "website": "https://www.fairfaxcounty.gov/office-for-children/infant-and-toddler-connection",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -764,7 +764,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.fairfaxcounty.gov/office-for-children/early-intervention",
+    "source": "https://www.fairfaxcounty.gov/office-for-children/infant-and-toddler-connection",
     "lastScraped": "2026-07-05"
   },
   {
@@ -1086,7 +1086,7 @@
     "area": "",
     "description": "Pediatric services including developmental pediatrics, neurology, and rehabilitation for children with disabilities in Northern Virginia.",
     "phone": "",
-    "website": "https://www.inova.org/our-services/pediatrics",
+    "website": "https://www.inovachildrens.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -1094,7 +1094,7 @@
     "tags": [
       "medical"
     ],
-    "source": "https://www.inova.org/our-services/pediatrics",
+    "source": "https://www.inovachildrens.org/",
     "lastScraped": "2026-07-05"
   },
   {
@@ -1106,7 +1106,7 @@
     "area": "",
     "description": "Summer and seasonal camps for children and teens with disabilities through Fairfax County Therapeutic Recreation.",
     "phone": "",
-    "website": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation/camps",
+    "website": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation-camp",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -1114,7 +1114,7 @@
     "tags": [
       "camps"
     ],
-    "source": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation/camps",
+    "source": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation-camp",
     "lastScraped": "2026-07-05"
   },
   {
@@ -3215,7 +3215,7 @@
     "area": "fairfax",
     "description": "Pediatric Nephrology at PSV. Fellowship trained at Children's National/George Washington University.",
     "phone": "703-876-2788",
-    "website": "https://psvcare.org/physicians/rasheda-amin-md",
+    "website": "https://www.inova.org/doctors/rasheda-z-amin-md",
     "address": "3023 Hamaker Court, Fairfax, VA 22031",
     "ageRange": "Pediatric",
     "disabilityTypes": [
@@ -3227,7 +3227,7 @@
       "nephrology",
       "psv"
     ],
-    "source": "https://psvcare.org/physicians/rasheda-amin-md",
+    "source": "https://www.inova.org/doctors/rasheda-z-amin-md",
     "lastScraped": "2026-03-07",
     "dateAdded": "2026-03-07",
     "origin": {
@@ -4046,7 +4046,7 @@
     "area": "Statewide",
     "description": "Organization of Virginia Homeschoolers providing a guide on homeschooling children with special needs in Virginia. Includes local support group listings and email discussion lists for parents homeschooling children with physical, developmental, medical, communication, or learning challenges.",
     "phone": "",
-    "website": "https://vahomeschoolers.org/guide/homeschooling-special-needs",
+    "website": "https://www.vahomeschoolers.org/homeschoolingguide",
     "address": "",
     "ageRange": "All ages",
     "disabilityTypes": [],
@@ -4058,7 +4058,7 @@
       "support-groups",
       "guide"
     ],
-    "source": "https://vahomeschoolers.org/guide/homeschooling-special-needs",
+    "source": "https://www.vahomeschoolers.org/homeschoolingguide",
     "lastScraped": "2026-03-08",
     "dateAdded": "2026-03-08",
     "origin": {

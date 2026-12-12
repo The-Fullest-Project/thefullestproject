@@ -258,7 +258,7 @@
     "area": "",
     "description": "State vocational rehabilitation services helping individuals with disabilities prepare for, find, and maintain employment.",
     "phone": "800-545-7763",
-    "website": "https://www.in.gov/fssa/ddrs/rehabilitation-services/",
+    "website": "https://www.in.gov/fssa/ddars/brs",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -266,7 +266,7 @@
     "tags": [
       "employment"
     ],
-    "source": "https://www.in.gov/fssa/ddrs/rehabilitation-services/",
+    "source": "https://www.in.gov/fssa/ddars/brs",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -275,7 +275,7 @@
     }
   },
   {
-    "name": "IndyGo Open Door Paratransit",
+    "name": "IndyGo Access Paratransit",
     "category": [
       "transportation"
     ],
@@ -283,7 +283,7 @@
     "area": "Indianapolis",
     "description": "ADA complementary paratransit service providing door-to-door transportation for eligible riders with disabilities in the Indianapolis area.",
     "phone": "317-917-8747",
-    "website": "https://www.indygo.net/open-door/",
+    "website": "https://www.indygo.net/access/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -291,7 +291,7 @@
     "tags": [
       "transportation"
     ],
-    "source": "https://www.indygo.net/open-door/",
+    "source": "https://www.indygo.net/access/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -308,7 +308,7 @@
     "area": "",
     "description": "Medicaid waiver programs providing home and community-based services for Hoosiers with disabilities as alternatives to institutional care.",
     "phone": "",
-    "website": "https://www.in.gov/fssa/ddrs/disability-services/",
+    "website": "https://www.in.gov/fssa/ddars/bds/index",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -316,7 +316,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://www.in.gov/fssa/ddrs/disability-services/",
+    "source": "https://www.in.gov/fssa/ddars/bds/index",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -334,7 +334,7 @@
     "area": "Indianapolis",
     "description": "Provides occupational, physical, and speech therapy services for children and adults with disabilities.",
     "phone": "317-466-1000",
-    "website": "https://www.eastersealsci.com",
+    "website": "https://www.eastersealscrossroads.org/",
     "address": "4740 Kingsway Dr., Indianapolis, IN 46205",
     "ageRange": "",
     "disabilityTypes": [],
@@ -342,7 +342,7 @@
     "tags": [
       "therapy"
     ],
-    "source": "https://www.eastersealsci.com",
+    "source": "https://www.eastersealscrossroads.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

@@ -97,7 +97,7 @@
     "area": "Beaverton",
     "description": "Fully accessible and inclusive playground with adaptive equipment, sensory play areas, and wheelchair-accessible surfaces in Beaverton.",
     "phone": "",
-    "website": "https://www.beavertonoregon.gov/Facilities/Facility/Details/Howard-M-Terpenning-Recreation-Complex-11",
+    "website": "https://www.tualatinhillsparks.org/",
     "address": "15707 SW Walker Rd, Beaverton, OR 97006",
     "ageRange": "",
     "disabilityTypes": [],
@@ -107,7 +107,7 @@
       "inclusive",
       "accessible"
     ],
-    "source": "https://www.beavertonoregon.gov/Facilities/Facility/Details/Howard-M-Terpenning-Recreation-Complex-11",
+    "source": "https://www.tualatinhillsparks.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -499,7 +499,7 @@
     "area": "Statewide",
     "description": "State agency providing services for individuals with intellectual and developmental disabilities, including case management, residential supports, employment services, and community living programs.",
     "phone": "503-945-5811",
-    "website": "https://www.oregon.gov/odhs/developmental-disabilities/",
+    "website": "https://www.oregon.gov/odhs/idd/pages/default.aspx",
     "address": "500 Summer St NE, Salem, OR 97301",
     "ageRange": "",
     "disabilityTypes": [
@@ -512,7 +512,7 @@
       "developmental-disabilities",
       "case-management"
     ],
-    "source": "https://www.oregon.gov/odhs/developmental-disabilities/",
+    "source": "https://www.oregon.gov/odhs/idd/pages/default.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -530,7 +530,7 @@
     "area": "Statewide",
     "description": "Information on applying for disability parking permits through the Oregon DMV for individuals with qualifying disabilities.",
     "phone": "",
-    "website": "https://www.oregon.gov/odot/DMV/Pages/driverid/disability_parking.aspx",
+    "website": "https://www.oregon.gov/odot/DMV/Pages/DriverID/disparking.aspx",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -540,7 +540,7 @@
       "dmv",
       "accessibility"
     ],
-    "source": "https://www.oregon.gov/odot/DMV/Pages/driverid/disability_parking.aspx",
+    "source": "https://www.oregon.gov/odot/DMV/Pages/DriverID/disparking.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -668,7 +668,7 @@
     "area": "Statewide",
     "description": "Family-led center providing information, education, and support to families of children and youth with special health care needs and disabilities.",
     "phone": "",
-    "website": "https://oregonfamily2family.org/",
+    "website": "https://www.ohsu.edu/oregon-family-to-family-health-information-center",
     "address": "",
     "ageRange": "Birth to 26",
     "disabilityTypes": [],
@@ -678,7 +678,7 @@
       "health-information",
       "parent-training"
     ],
-    "source": "https://oregonfamily2family.org/",
+    "source": "https://www.ohsu.edu/oregon-family-to-family-health-information-center",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -696,7 +696,7 @@
     "area": "Portland",
     "description": "Comprehensive center providing diagnosis, treatment, and therapy for children with developmental disabilities, autism, cerebral palsy, and other conditions. Offers multidisciplinary evaluations.",
     "phone": "503-494-8095",
-    "website": "https://www.ohsu.edu/child-development-rehabilitation-center",
+    "website": "https://www.ohsu.edu/doernbecher/child-development-and-rehabilitation-center",
     "address": "707 SW Gaines St, Portland, OR 97239",
     "ageRange": "Birth to 21",
     "disabilityTypes": [
@@ -710,7 +710,7 @@
       "developmental-evaluation",
       "multidisciplinary"
     ],
-    "source": "https://www.ohsu.edu/child-development-rehabilitation-center",
+    "source": "https://www.ohsu.edu/doernbecher/child-development-and-rehabilitation-center",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -844,7 +844,7 @@
     "area": "Statewide",
     "description": "Federally funded parent training center providing information and support for families of children with disabilities on special education rights, IEPs, and school advocacy.",
     "phone": "",
-    "website": "https://www.orpti.org/",
+    "website": "https://factoregon.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -854,7 +854,7 @@
       "iep",
       "special-education"
     ],
-    "source": "https://www.orpti.org/",
+    "source": "https://factoregon.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -872,7 +872,7 @@
     "area": "Statewide",
     "description": "Oregon Department of Education resources for transition planning from school to adult life for students with disabilities ages 16 to 21.",
     "phone": "",
-    "website": "https://www.oregon.gov/ode/students-and-family/specialeducation/transitions/",
+    "website": "https://www.oregon.gov/ode/students-and-family/SpecialEducation/SecondaryTransition/Pages/default.aspx",
     "address": "",
     "ageRange": "16 to 21",
     "disabilityTypes": [],
@@ -882,7 +882,7 @@
       "post-secondary",
       "iep"
     ],
-    "source": "https://www.oregon.gov/ode/students-and-family/specialeducation/transitions/",
+    "source": "https://www.oregon.gov/ode/students-and-family/SpecialEducation/SecondaryTransition/Pages/default.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -899,7 +899,7 @@
     "area": "Statewide",
     "description": "Oregon's respite care program providing temporary relief for family caregivers of individuals with disabilities and special health care needs.",
     "phone": "",
-    "website": "https://www.oregon.gov/odhs/providers-partners/idd/pages/respite.aspx",
+    "website": "https://www.oregon.gov/odhs/idd/Pages/in-home-supports.aspx",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -909,7 +909,7 @@
       "caregiver-support",
       "temporary-care"
     ],
-    "source": "https://www.oregon.gov/odhs/providers-partners/idd/pages/respite.aspx",
+    "source": "https://www.oregon.gov/odhs/idd/Pages/in-home-supports.aspx",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -1040,7 +1040,7 @@
     "area": "Portland",
     "description": "Inclusive recreation programs for people of all abilities through Portland Parks & Recreation, including adaptive sports, social clubs, day camps, and community events.",
     "phone": "503-823-2525",
-    "website": "https://www.portland.gov/parks/adaptive-inclusive-recreation",
+    "website": "https://www.portland.gov/parks/recreation/adaptive",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -1050,7 +1050,7 @@
       "inclusive",
       "parks"
     ],
-    "source": "https://www.portland.gov/parks/adaptive-inclusive-recreation",
+    "source": "https://www.portland.gov/parks/recreation/adaptive",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

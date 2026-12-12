@@ -33,7 +33,7 @@
     "area": "",
     "description": "North Dakota's early intervention services for infants and toddlers from birth to age 3 with developmental delays or disabilities.",
     "phone": "800-755-8529",
-    "website": "https://www.nd.gov/dhs/services/disabilities/earlyintervention/",
+    "website": "https://www.hhs.nd.gov/early-childhood-services/early-intervention",
     "address": "",
     "ageRange": "0-3",
     "disabilityTypes": [],
@@ -41,7 +41,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.nd.gov/dhs/services/disabilities/earlyintervention/",
+    "source": "https://www.hhs.nd.gov/early-childhood-services/early-intervention",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -183,7 +183,7 @@
     "area": "",
     "description": "State agency providing developmental disability services, Medicaid waivers, and supports for North Dakotans with disabilities.",
     "phone": "701-328-8930",
-    "website": "https://www.nd.gov/dhs/services/disabilities/",
+    "website": "https://www.hhs.nd.gov/individuals-disabilities",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -191,7 +191,7 @@
     "tags": [
       "government"
     ],
-    "source": "https://www.nd.gov/dhs/services/disabilities/",
+    "source": "https://www.hhs.nd.gov/individuals-disabilities",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -208,7 +208,7 @@
     "area": "Dawson",
     "description": "Residential summer camp for children and adults with disabilities in North Dakota providing outdoor activities and recreation.",
     "phone": "701-327-4251",
-    "website": "https://www.campgrassick.com",
+    "website": "http://www.elkscampgrassick.com",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -216,7 +216,7 @@
     "tags": [
       "camps"
     ],
-    "source": "https://www.campgrassick.com",
+    "source": "http://www.elkscampgrassick.com",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -283,7 +283,7 @@
     "area": "",
     "description": "Medicaid waiver programs providing home and community-based services for North Dakotans with disabilities.",
     "phone": "",
-    "website": "https://www.nd.gov/dhs/services/disabilities/hcbs.html",
+    "website": "https://www.hhs.nd.gov/waivers",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -291,7 +291,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://www.nd.gov/dhs/services/disabilities/hcbs.html",
+    "source": "https://www.hhs.nd.gov/waivers",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -308,7 +308,7 @@
     "area": "Fargo-Moorhead",
     "description": "ADA paratransit service providing demand-responsive transportation for eligible riders with disabilities in the Fargo-Moorhead area.",
     "phone": "701-232-7500",
-    "website": "https://www.matbus.com/rider-info/mat-paratransit",
+    "website": "https://www.matbus.com/paratransit",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -316,7 +316,7 @@
     "tags": [
       "transportation"
     ],
-    "source": "https://www.matbus.com/rider-info/mat-paratransit",
+    "source": "https://www.matbus.com/paratransit",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

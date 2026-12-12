@@ -183,7 +183,7 @@
     "area": "",
     "description": "State agency administering services and supports for Missourians with developmental disabilities.",
     "phone": "573-751-4054",
-    "website": "https://dmh.mo.gov/developmental-disabilities",
+    "website": "https://dmh.mo.gov/dev-disabilities",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -191,7 +191,7 @@
     "tags": [
       "government"
     ],
-    "source": "https://dmh.mo.gov/developmental-disabilities",
+    "source": "https://dmh.mo.gov/dev-disabilities",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -283,7 +283,7 @@
     "area": "",
     "description": "Medicaid waiver programs funding home and community-based services for Missourians with disabilities.",
     "phone": "",
-    "website": "https://dmh.mo.gov/developmental-disabilities/programs/waiver-services",
+    "website": "https://dmh.mo.gov/dev-disabilities/programs/waiver/medicaid-hcb",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -291,7 +291,7 @@
     "tags": [
       "financial"
     ],
-    "source": "https://dmh.mo.gov/developmental-disabilities/programs/waiver-services",
+    "source": "https://dmh.mo.gov/dev-disabilities/programs/waiver/medicaid-hcb",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

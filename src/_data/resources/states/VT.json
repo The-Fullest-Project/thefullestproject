@@ -226,7 +226,7 @@
     "area": "",
     "description": "Golisano Children's Hospital at UVM Health provides developmental evaluations specializing in diagnosis of global developmental delay, intellectual disability, and autism spectrum disorder. Clinics in Burlington serve children up to age 8 and autism assessments up to age 18.",
     "phone": "(802) 847-2007",
-    "website": "https://www.uvmhealth.org/childrens-hospital/pediatric-specialties/developmental-pediatrics",
+    "website": "https://www.uvmhealth.org/locations/vermont-center-for-children-youth-and-families-golisano-childrens-hospital-at-university-of-vermont",
     "address": "",
     "ageRange": "Birth to 18",
     "disabilityTypes": [
@@ -238,7 +238,7 @@
     "tags": [
       "medical"
     ],
-    "source": "https://www.uvmhealth.org/childrens-hospital/pediatric-specialties/developmental-pediatrics",
+    "source": "https://www.uvmhealth.org/locations/vermont-center-for-children-youth-and-families-golisano-childrens-hospital-at-university-of-vermont",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

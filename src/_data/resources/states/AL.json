@@ -108,7 +108,7 @@
     "area": "",
     "description": "Federally mandated protection and advocacy system providing legal advocacy for Alabamians with disabilities.",
     "phone": "205-348-4928",
-    "website": "https://www.adap.ua.edu",
+    "website": "https://sites.ua.edu/adap/",
     "address": "Box 870395, Tuscaloosa, AL 35487",
     "ageRange": "",
     "disabilityTypes": [],
@@ -116,7 +116,7 @@
     "tags": [
       "legal"
     ],
-    "source": "https://www.adap.ua.edu",
+    "source": "https://sites.ua.edu/adap/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -183,7 +183,7 @@
     "area": "",
     "description": "Assistive technology program providing device demonstrations, short-term loans, and assistance accessing assistive technology for Alabamians with disabilities.",
     "phone": "334-293-7154",
-    "website": "https://www.rehab.alabama.gov/services/vrs/at",
+    "website": "https://rehab.alabama.gov/services/vr/aptat",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -191,7 +191,7 @@
     "tags": [
       "assistive-tech"
     ],
-    "source": "https://www.rehab.alabama.gov/services/vrs/at",
+    "source": "https://rehab.alabama.gov/services/vr/aptat",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -334,7 +334,7 @@
     "area": "",
     "description": "Pediatric therapy services including physical, occupational, and speech therapy for children with disabilities.",
     "phone": "334-288-0240",
-    "website": "https://www.easterseals.com/central-alabama/",
+    "website": "https://eastersealsca.org/",
     "address": "",
     "ageRange": "0-18",
     "disabilityTypes": [],
@@ -342,7 +342,7 @@
     "tags": [
       "therapy"
     ],
-    "source": "https://www.easterseals.com/central-alabama/",
+    "source": "https://eastersealsca.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -359,7 +359,7 @@
     "area": "",
     "description": "Employment services including job training, placement, and support for individuals with disabilities seeking competitive integrated employment.",
     "phone": "334-293-7500",
-    "website": "https://www.rehab.alabama.gov/services/vrs",
+    "website": "https://rehab.alabama.gov/services/vr/vr",
     "address": "",
     "ageRange": "16+",
     "disabilityTypes": [],
@@ -367,7 +367,7 @@
     "tags": [
       "employment"
     ],
-    "source": "https://www.rehab.alabama.gov/services/vrs",
+    "source": "https://rehab.alabama.gov/services/vr/vr",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {

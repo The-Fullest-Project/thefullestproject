@@ -241,7 +241,7 @@
     "area": "Northern Virginia",
     "description": "Assistive technology device lending library for children with disabilities.",
     "phone": "",
-    "website": "https://rva.atdevicesforkids.org",
+    "website": "https://atdevicesforkids.org/product-category/richmond-area-only/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -251,7 +251,7 @@
       "loaner",
       "technology"
     ],
-    "source": "https://rva.atdevicesforkids.org",
+    "source": "https://atdevicesforkids.org/product-category/richmond-area-only/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -1381,7 +1381,7 @@
     "area": "fairfax",
     "description": "Pediatric Nephrology at PSV. Fellowship trained at Children's National/George Washington University.",
     "phone": "703-876-2788",
-    "website": "https://psvcare.org/physicians/rasheda-amin-md",
+    "website": "https://www.inova.org/doctors/rasheda-z-amin-md",
     "address": "3023 Hamaker Court, Fairfax, VA 22031",
     "ageRange": "Pediatric",
     "disabilityTypes": [
@@ -1393,7 +1393,7 @@
       "nephrology",
       "psv"
     ],
-    "source": "https://psvcare.org/physicians/rasheda-amin-md",
+    "source": "https://www.inova.org/doctors/rasheda-z-amin-md",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {
@@ -1846,7 +1846,7 @@
     "area": "Fairfax County",
     "description": "Child care financial assistance and referral services for eligible Fairfax County families.",
     "phone": "",
-    "website": "https://www.fairfaxcounty.gov/office-for-children/child-care-assistance-and-referral",
+    "website": "https://www.fairfaxcounty.gov/office-for-children/ccar",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -1856,7 +1856,7 @@
       "financial-assistance",
       "county-program"
     ],
-    "source": "https://www.fairfaxcounty.gov/office-for-children/child-care-assistance-and-referral",
+    "source": "https://www.fairfaxcounty.gov/office-for-children/ccar",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -1873,7 +1873,7 @@
     "area": "Fairfax County",
     "description": "Early intervention services for children birth to 3 in Fairfax County through the Infant & Toddler Connection.",
     "phone": "",
-    "website": "https://www.fairfaxcounty.gov/office-for-children/early-intervention",
+    "website": "https://www.fairfaxcounty.gov/office-for-children/infant-and-toddler-connection",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -1881,7 +1881,7 @@
     "tags": [
       "early-intervention"
     ],
-    "source": "https://www.fairfaxcounty.gov/office-for-children/early-intervention",
+    "source": "https://www.fairfaxcounty.gov/office-for-children/infant-and-toddler-connection",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -2030,7 +2030,7 @@
     "area": "Fairfax County",
     "description": "Summer and seasonal camps for children and teens with disabilities through Fairfax County Therapeutic Recreation.",
     "phone": "",
-    "website": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation/camps",
+    "website": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation-camp",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -2038,7 +2038,7 @@
     "tags": [
       "camps"
     ],
-    "source": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation/camps",
+    "source": "https://www.fairfaxcounty.gov/neighborhood-community-services/therapeutic-recreation-camp",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -2463,7 +2463,7 @@
     "area": "Northern Virginia",
     "description": "Pediatric services including developmental pediatrics, neurology, and rehabilitation for children with disabilities in Northern Virginia.",
     "phone": "",
-    "website": "https://www.inova.org/our-services/pediatrics",
+    "website": "https://www.inovachildrens.org/",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -2471,7 +2471,7 @@
     "tags": [
       "medical"
     ],
-    "source": "https://www.inova.org/our-services/pediatrics",
+    "source": "https://www.inovachildrens.org/",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -3873,7 +3873,7 @@
     "area": "Statewide",
     "description": "Organization of Virginia Homeschoolers providing a guide on homeschooling children with special needs in Virginia. Includes local support group listings and email discussion lists for parents homeschooling children with physical, developmental, medical, communication, or learning challenges.",
     "phone": "",
-    "website": "https://vahomeschoolers.org/guide/homeschooling-special-needs",
+    "website": "https://www.vahomeschoolers.org/homeschoolingguide",
     "address": "",
     "ageRange": "All ages",
     "disabilityTypes": [],
@@ -3885,7 +3885,7 @@
       "support-groups",
       "guide"
     ],
-    "source": "https://vahomeschoolers.org/guide/homeschooling-special-needs",
+    "source": "https://www.vahomeschoolers.org/homeschoolingguide",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {
@@ -4115,7 +4115,7 @@
     "area": "Northern Virginia",
     "description": "Special needs ministry at Waterfront Church in Washington, DC.",
     "phone": "",
-    "website": "https://waterfrontchurchdc.com/special-needs-ministry/",
+    "website": "https://www.waterfrontchurchdc.com/special-needs",
     "address": "",
     "ageRange": "",
     "disabilityTypes": [],
@@ -4125,7 +4125,7 @@
       "ministry",
       "dc"
     ],
-    "source": "https://waterfrontchurchdc.com/special-needs-ministry/",
+    "source": "https://www.waterfrontchurchdc.com/special-needs",
     "lastScraped": "2026-03-06",
     "dateAdded": "2026-03-06",
     "origin": {
@@ -4257,7 +4257,7 @@
     "area": "Richmond",
     "description": "Local chapter of The Arc providing advocacy, community programs, and support services for individuals with intellectual and developmental disabilities in the greater Richmond area.",
     "phone": "(804) 649-8481",
-    "website": "https://www.richmondarc.org/",
+    "website": "https://www.soar365.org/",
     "address": "2 N 2nd Street, Suite 100, Richmond, VA 23219",
     "ageRange": "",
     "disabilityTypes": [
@@ -4270,7 +4270,7 @@
       "community",
       "intellectual disability"
     ],
-    "source": "https://www.richmondarc.org/",
+    "source": "https://www.soar365.org/",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {
@@ -4560,7 +4560,7 @@
     "area": "Charlottesville",
     "description": "University of Virginia comprehensive developmental pediatrics program offering diagnosis, treatment, and therapy services for children with developmental disabilities, autism, and genetic conditions.",
     "phone": "(434) 924-2275",
-    "website": "https://uvahealth.com/services/childrens",
+    "website": "https://childrens.uvahealth.com/",
     "address": "1204 West Main Street, Charlottesville, VA 22903",
     "ageRange": "0-18",
     "disabilityTypes": [
@@ -4575,7 +4575,7 @@
       "autism",
       "genetics"
     ],
-    "source": "https://uvahealth.com/services/childrens",
+    "source": "https://childrens.uvahealth.com/",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {
@@ -4593,7 +4593,7 @@
     "area": "Charlottesville",
     "description": "Serves individuals with intellectual and developmental disabilities in the Charlottesville and central Virginia area through community programs, advocacy, and family support.",
     "phone": "(434) 977-4002",
-    "website": "https://www.arcpiedmont.org/",
+    "website": "https://arcpva.org/",
     "address": "200 Garrett Street, Suite T, Charlottesville, VA 22902",
     "ageRange": "",
     "disabilityTypes": [
@@ -4606,7 +4606,7 @@
       "community programs",
       "family support"
     ],
-    "source": "https://www.arcpiedmont.org/",
+    "source": "https://arcpva.org/",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {
@@ -4968,7 +4968,7 @@
     "area": "Statewide",
     "description": "State department overseeing special education services, IEP compliance, dispute resolution, and resources for families navigating the special education system in Virginia public schools.",
     "phone": "(804) 225-2075",
-    "website": "https://www.doe.virginia.gov/teaching-learning-assessment/specialized-instruction/special-education",
+    "website": "https://www.doe.virginia.gov/programs-services/special-education",
     "address": "101 N 14th Street, Richmond, VA 23219",
     "ageRange": "2-22",
     "disabilityTypes": [],
