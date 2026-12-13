@@ -1,0 +1,58 @@
+[
+  {
+    "id": "spt-20261213-39258fd7",
+    "type": "spotlight",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "spotlight_scraper",
+      "submittedAt": "2026-12-13T12:20:09.768084+00:00"
+    },
+    "payload": {
+      "name": "UNESCO selects ten community-led projects to advance disability inclusion in Chi",
+      "description": "UNESCO selects ten community-led projects to advance disability inclusion in China and Mongolia - UNESCO",
+      "category": "Community",
+      "website": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDFBaDdxT1pCb1RsVG12SU5lUWVhMlZDRFVrMmFmTkRqM3ZheDlfU2otVDBFb3U1ZkhTdzd6YzNxd3lmY09PalZrdExFR3J6UlBrZW9HcUFtakhoSnVHUEdRazVva3pQbjJ4OURFVmM3TnpvTVV6S2dYTjc1MzZKcDZPeGI4Y2VxWU5lZHpHaG5uSDZoYXhHai15ZFRHdHJnbXNWemZGVUU0Rjdld1MzN2oyaEFjZEVnQ00zOFBGMG91d2RQ?oc=5",
+      "socialLinks": {
+        "instagram": "",
+        "facebook": ""
+      },
+      "thumbnail": "/images/spotlights/community.svg",
+      "location": "National",
+      "tags": [
+        "community",
+        "auto-discovered"
+      ],
+      "featured": false,
+      "date": "2026-12-13"
+    }
+  },
+  {
+    "id": "spt-20261213-f1cdb70d",
+    "type": "spotlight",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "spotlight_scraper",
+      "submittedAt": "2026-12-13T12:20:09.768108+00:00"
+    },
+    "payload": {
+      "name": "Uruguay moves towards accessible learning assessments",
+      "description": "Uruguay moves towards accessible learning assessments - Unicef",
+      "category": "Education",
+      "website": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTZ5RzNkZ3A4dlBsZFF6RC0yYmh1cGhuX2FyU2w2THZJTUFNMVQyRmFWR2dnWGFPSVhwVUViNW4tc0M3UEw3STRqUFkxV2ZQZWx4UGs5d09CVUl0RUVaOGxXcG9EaU1UY3Rtal9mUjhQU0tiV1c3dkpTY3NWVzRRR3dmYjZQNUdLVDZKZ3BmVlVPcXJlTGVzUTBR?oc=5",
+      "socialLinks": {
+        "instagram": "",
+        "facebook": ""
+      },
+      "thumbnail": "/images/spotlights/education.svg",
+      "location": "National",
+      "tags": [
+        "education",
+        "auto-discovered"
+      ],
+      "featured": false,
+      "date": "2026-12-13"
+    }
+  }
+]

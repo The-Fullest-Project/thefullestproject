@@ -1,0 +1,56 @@
+[
+  {
+    "id": "blg-20261213-10076dfa",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-13T12:20:11.615425+00:00"
+    },
+    "payload": {
+      "title": "Building inclusive policy for women ageing with disabilities in Canada - Open Access Government",
+      "source": "Open Access Government",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1hV2tKVHpKb2x6TnNsVUx2bXNVNVMxT3B2MTVtZ1NlMHFYZ0xHOHZlYkRVUzBRcXpKS2RBRTJJM3p1X3QyMnhodmZXYUphTTRzZnB1cXpOT21vbXFnQzY3c2NkYmVGQVdkV2V2ZHFFZVF1LXNqYVR4UEVIYkx6ZTNUbkVWV3ZYTXQxaDVuQ0VxVWVHaEl4d3RMZTJqSW5KeF9UT0xRMUJOTXh0aDFhRlpMM2Rqc3d3UVdNc2JHa2Y?oc=5",
+      "date": "2026-12-11",
+      "category": "Caregiver Tips",
+      "slug": "building-inclusive-policy-for-women-ageing-with-disabilities"
+    }
+  },
+  {
+    "id": "blg-20261213-0b8ed304",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-13T12:20:11.615446+00:00"
+    },
+    "payload": {
+      "title": "Disabled veterans' vehicle sales tax break savings fall 77% - Seattle Red",
+      "source": "Seattle Red",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFJld05Cb2NiZDF1VndyT0Nhc3dDT054dmdjSTV6cVZxUWROWXdwUzFJSTRxX0RraFFMeUZMTERZcVA5c1p6R3JZdjViTkNLcVBQYWg0OE1FUHAtQmNpSU9lMW1odk92T0gzbnMxTzNnZWJUY0wwa1ZabUtEVWx6aUZEYUlmY3VKQWxGNldQY3dwTDlnS19rZEVpUQ?oc=5",
+      "date": "2026-12-10",
+      "category": "Adaptive Technology",
+      "slug": "disabled-veterans-vehicle-sales-tax-break-savings-fall-77-se"
+    }
+  },
+  {
+    "id": "blg-20261213-46eb3b52",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-13T12:20:11.615453+00:00"
+    },
+    "payload": {
+      "title": "Nearly 700 Missourians on a waiting list for disability services as demand surpasses funds - Missouri Independent",
+      "source": "Missouri Independent",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMXVnV1I0Wm1GQ3ZjSDU3YmJGVWM5UVpGOEt4Rmw2T0JneU1EQzd5WXFLYzZ6ZGJmdEdSMXNlWTVlc3pPYlp5Q002UE9ucTN3REczc1pYUVUtejRUV2RsM1NJVUpKMzE1eUw1aFZDUDVMY2E5ZVN1NUVqVm80czgzUExLeGtlT0hsWlRlcmhMcWpnVnJzaER5cVRHQ1ZJalE2Z1BsR3VyQUxqU3VNTDRHc253WHdZdDFITi1VXzZNcmxLNG5BVWktaUFLalNIeFk?oc=5",
+      "date": "2026-12-08",
+      "category": "Resources",
+      "slug": "nearly-700-missourians-on-a-waiting-list-for-disability-serv"
+    }
+  }
+]

@@ -1,32 +1,31 @@
-Weekly Scrape Digest — 2026-12-08
+Weekly Scrape Digest — 2026-12-13
 ==================================================
 
 !! SOURCE HEALTH ALERTS — a scraper may be broken:
   - osm_overpass: FAILED (0/3 targets ok, 0 parsed)
 
 AWAITING REVIEW — approve or reject at https://thefullestproject.org/admin/review/
-  blog: 3 pending (3 new this run)
-  spotlight: 3 pending (3 new this run)
-  story: 12 pending (12 new this run)
-  submission: 39 pending (2 new this run)
+  blog: 10 pending (3 new this run)
+  spotlight: 4 pending (2 new this run)
+  story: 51 pending (14 new this run)
+  submission: 43 pending
 
 Scraper: osm_overpass
   Entries processed: 0
-  - [error] WY: HTTP Error 502: Bad Gateway
-  - [error] AL: The read operation timed out
-  - [error] AK: HTTP Error 502: Bad Gateway
+  - [error] WY: <urlopen error [Errno 101] Network is unreachable>
+  - [error] AL: <urlopen error [Errno 101] Network is unreachable>
+  - [error] AK: <urlopen error [Errno 101] Network is unreachable>
 
 Scraper: spotlight_scraper
-  Entries processed: 3
-  - [queued] How Colorado Became the Epicenter for Adaptive Sports
-  - [queued] AccesSurf Marks 20 Years of Adaptive Ocean Recreation
-  - [queued] 20 Years On
+  Entries processed: 2
+  - [queued] UNESCO selects ten community-led projects to advance disability inclusion in Chi
+  - [queued] Uruguay moves towards accessible learning assessments
 
 Scraper: blog_content
   Entries processed: 3
-  - [queued] ESCWA Wins 2027 Global Award for Disability Inclusion - Mirage News
-  - [queued] Jeopardising success: policy, practice and culture create barriers for disabled pre-service teachers - EducationHQ
-  - [queued] How Cross-Movement Collaboration Can Advance Disabled People’s Reproductive Equity - Center for American Progress
+  - [queued] Building inclusive policy for women ageing with disabilities in Canada - Open Access Government
+  - [queued] Disabled veterans' vehicle sales tax break savings fall 77% - Seattle Red
+  - [queued] Nearly 700 Missourians on a waiting list for disability services as demand surpasses funds - Missouri Independent
 
 —
 The Fullest Project | thefullestproject.org
