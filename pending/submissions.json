@@ -1377,5 +1377,35 @@
       "source": "https://www.medicalmissionaries.org/donate-supplies/",
       "lastScraped": "2026-12-11"
     }
+  },
+  {
+    "id": "sub-20261215-8404abfe",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-15T18:11:49.038Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "DearDeadline",
+      "category": [
+        "financial"
+      ],
+      "location": "National",
+      "area": "Online nationwide for federal benefits; state tools Florida and selected Pennsylvania topics",
+      "description": "Free independent educational web tools to help individuals with disabilities and their family helpers understand public-benefits notices, identify deadlines, check entered figures, and prepare paperwork they file themselves. Federal Social Security, SSI and Medicare tools are available nationwide. State-specific tools are Florida-first with selected Pennsylvania coverage only. No account or fees. Created by Shirshak Jung Thapa as an unincorporated personal noncommercial project in November 2026. Not a government agency or registered nonprofit; no legal advice, representation, case management or direct financial assistance. Details: https://deardeadline.org/about and https://deardeadline.org/helpers.",
+      "phone": "",
+      "email": "",
+      "website": "https://deardeadline.org/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://deardeadline.org/",
+      "lastScraped": "2026-12-15"
+    }
   }
 ]
