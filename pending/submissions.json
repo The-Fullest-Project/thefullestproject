@@ -1407,5 +1407,35 @@
       "source": "https://deardeadline.org/",
       "lastScraped": "2026-12-15"
     }
+  },
+  {
+    "id": "sub-20261217-37f7dd84",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-17T23:21:56.732Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Anywell",
+      "category": [
+        "equipment"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Anywell is an online store for electric wheelchairs and mobility scooters, with folding, long-range and wide-seat models, plus batteries and parts. Collection: https://anywellshop.com/collections/electric-wheelchairs",
+      "phone": "",
+      "email": "",
+      "website": "https://anywellshop.com/collections/electric-wheelchairs",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://anywellshop.com/collections/electric-wheelchairs",
+      "lastScraped": "2026-12-17"
+    }
   }
 ]
