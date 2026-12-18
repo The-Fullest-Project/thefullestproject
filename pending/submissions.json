@@ -1473,5 +1473,40 @@
       "source": "https://iknowautismfundraising.com/share-educational-resources/",
       "lastScraped": "2026-12-18"
     }
+  },
+  {
+    "id": "sub-20261218-9cc191fc",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-18T22:31:27.812Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "ParentEase",
+      "category": [
+        "apps"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "ParentEase is a planned app for parents and caregivers of children with special needs, and the page is currently taking waitlist sign-ups. It describes short guided calm sessions, an anonymous space to vent to other parents, and support built around additional needs.",
+      "phone": "",
+      "email": "",
+      "website": "https://parenteasenow.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "caregiver app",
+        "special needs",
+        "anonymous",
+        "guided calm"
+      ],
+      "source": "https://parenteasenow.com/",
+      "lastScraped": "2026-12-18"
+    }
   }
 ]
