@@ -1437,5 +1437,41 @@
       "source": "https://anywellshop.com/collections/electric-wheelchairs",
       "lastScraped": "2026-12-17"
     }
+  },
+  {
+    "id": "sub-20261218-63e91bee",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-18T02:56:03.157Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "I Know Autism Fundraising",
+      "category": [
+        "education"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "I Know Autism Fundraising offers seven free discussion starters for families, educators and self-advocates. Read online or print the guide to discuss how to ask for support, include people in group activities and respond to bullying. No registration is needed. Courses and workshops are separate paid options.",
+      "phone": "",
+      "email": "",
+      "website": "https://iknowautismfundraising.com/share-educational-resources/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "autism",
+        "disability inclusion",
+        "discussion guide",
+        "disability education",
+        "free resources"
+      ],
+      "source": "https://iknowautismfundraising.com/share-educational-resources/",
+      "lastScraped": "2026-12-18"
+    }
   }
 ]
