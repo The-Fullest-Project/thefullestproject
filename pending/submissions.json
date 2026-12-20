@@ -1573,5 +1573,35 @@
       "source": "https://agingsteady.com/free-printable-caregiver-forms",
       "lastScraped": "2026-12-20"
     }
+  },
+  {
+    "id": "sub-20261220-e6ddf7fb",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-20T14:59:54.907Z"
+    },
+    "targetFile": "src/_data/resources/states/NY.json",
+    "payload": {
+      "name": "ADAhelp",
+      "category": [
+        "legal"
+      ],
+      "location": "New York",
+      "area": "",
+      "description": "ADAhelp provides general accessibility information and New York-focused case management and support for people who encounter disability access barriers at businesses open to the public. Its website helps readers understand and document access issues and consider next steps. ADAhelp is a support service. Independent attorneys provide any legal representation. Outcomes are not guaranteed.",
+      "phone": "",
+      "email": "",
+      "website": "https://ada-help.org/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://ada-help.org/",
+      "lastScraped": "2026-12-20"
+    }
   }
 ]
