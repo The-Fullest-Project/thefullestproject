@@ -1,31 +1,31 @@
-Weekly Scrape Digest — 2026-12-13
+Weekly Scrape Digest — 2026-12-20
 ==================================================
 
 !! SOURCE HEALTH ALERTS — a scraper may be broken:
   - osm_overpass: FAILED (0/3 targets ok, 0 parsed)
 
 AWAITING REVIEW — approve or reject at https://thefullestproject.org/admin/review/
-  blog: 10 pending (3 new this run)
-  spotlight: 4 pending (2 new this run)
-  story: 51 pending (14 new this run)
-  submission: 43 pending
+  blog: 13 pending (3 new this run)
+  spotlight: 5 pending (1 new this run)
+  story: 63 pending (12 new this run)
+  submission: 49 pending (1 new this run)
 
 Scraper: osm_overpass
   Entries processed: 0
-  - [error] WY: <urlopen error [Errno 101] Network is unreachable>
   - [error] AL: <urlopen error [Errno 101] Network is unreachable>
   - [error] AK: <urlopen error [Errno 101] Network is unreachable>
+  - [error] AZ: <urlopen error [Errno 101] Network is unreachable>
 
 Scraper: spotlight_scraper
   Entries processed: 2
-  - [queued] UNESCO selects ten community-led projects to advance disability inclusion in Chi
-  - [queued] Uruguay moves towards accessible learning assessments
+  - [queued] U-M Adaptive Sports &amp; Fitness levels the playing field
+  - [queued] U-M Adaptive Sports &amp; Fitness levels the playing field
 
 Scraper: blog_content
   Entries processed: 3
-  - [queued] Building inclusive policy for women ageing with disabilities in Canada - Open Access Government
-  - [queued] Disabled veterans' vehicle sales tax break savings fall 77% - Seattle Red
-  - [queued] Nearly 700 Missourians on a waiting list for disability services as demand surpasses funds - Missouri Independent
+  - [queued] Breast Cancer Screening With a Disability: It Shouldn’t Be This Hard - Breast Cancer.org
+  - [queued] Overcoming barriers: regional children with disability to help shape more inclusive communities - EducationHQ
+  - [queued] Family Caregiving Burden Continues Across Long-Term Care Settings - Johns Hopkins Bloomberg School of Public Health
 
 —
 The Fullest Project | thefullestproject.org

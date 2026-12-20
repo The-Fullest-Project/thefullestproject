@@ -1,0 +1,56 @@
+[
+  {
+    "id": "blg-20261220-27a6c953",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-20T04:08:57.740191+00:00"
+    },
+    "payload": {
+      "title": "Breast Cancer Screening With a Disability: It Shouldn’t Be This Hard - Breast Cancer.org",
+      "source": "Breast Cancer.org",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUtMWmJvOEVGU2lOOXRhUDFMNkFyTHN3eXFFanZ4a05HWGdiS1pwb0s2azRncFMwMmlLNEdPZDRkOGM0QUdJSW94Q0VRTEVnVFRFRzNNSTdZMk5yX0dfM2pDenFXWnJIanowdGotMFVEcnEyV0c3NG5udFJMa18tNQ?oc=5",
+      "date": "2026-12-18",
+      "category": "Caregiver Tips",
+      "slug": "breast-cancer-screening-with-a-disability-it-shouldnt-be-thi"
+    }
+  },
+  {
+    "id": "blg-20261220-909e80d5",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-20T04:08:57.740213+00:00"
+    },
+    "payload": {
+      "title": "Overcoming barriers: regional children with disability to help shape more inclusive communities - EducationHQ",
+      "source": "EducationHQ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmpGbXdSclllVUllMUJkYTAxWnNBOEtLbFFMRjR5WXQ3Nm5Wc1FPOWFjaWFrOGlZOWpteHVHRkl4STA2VktLUjFVRXJ1bXMwdkd2dWdQX08zQi1hNG5EcEZfSnlMcjljbTlMYWh4TFJFMGllaEw3c2xhYzk4aEN5RExaTlBmYzZjSlFwdGVtXzVzR0ZORnk5M2xURUwtUlhFNE1BdE9B?oc=5",
+      "date": "2026-12-18",
+      "category": "Expert Insights",
+      "slug": "overcoming-barriers-regional-children-with-disability-to-hel"
+    }
+  },
+  {
+    "id": "blg-20261220-6e79e5b4",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-20T04:08:57.740219+00:00"
+    },
+    "payload": {
+      "title": "Family Caregiving Burden Continues Across Long-Term Care Settings - Johns Hopkins Bloomberg School of Public Health",
+      "source": "Johns Hopkins Bloomberg School of Public Health",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPelZPV25GNmEtYThab0pQUkF4Z1g3UEVaOW9NSjBvVXlRUTdXT0I3cU9kSGRqSmxwYjRTcUJmWE84MVBLc3B4anJGVVlwX0ZJRUxmWS0zNGFSVjNPeTNRWDh3M0ZvVlF3UGN3N2tuTlpCY3FGZHh2UkVtdGtWOHpkYTdnMjRfRE1ub2gwOGZlaWlTdw?oc=5",
+      "date": "2026-12-15",
+      "category": "Resources",
+      "slug": "family-caregiving-burden-continues-across-long-term-care-set"
+    }
+  }
+]

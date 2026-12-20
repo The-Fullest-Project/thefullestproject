@@ -1,0 +1,30 @@
+[
+  {
+    "id": "spt-20261220-055cf3ee",
+    "type": "spotlight",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "spotlight_scraper",
+      "submittedAt": "2026-12-20T04:08:56.042389+00:00"
+    },
+    "payload": {
+      "name": "U-M Adaptive Sports &amp; Fitness levels the playing field",
+      "description": "U-M Adaptive Sports &amp; Fitness levels the playing field - The University Record",
+      "category": "Adventures",
+      "website": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMW9vMVhXQXp1b3k1Vm9UZjBQVkphMG9FQlRNanlfMDdCNG1lMEZMQlNVcjFzVTBIdFQwU2tvN3ZZYV8yQnlBQ3Nkd2RsZ3paRVpNUmtzOVRKb2NkUHVMMU9oN3pQQll2NDZmeXo3alR1TjJMc0JHcmNsNEJDZUFrV0pvejlQQUtRTHFkYnN6X3E?oc=5",
+      "socialLinks": {
+        "instagram": "",
+        "facebook": ""
+      },
+      "thumbnail": "/images/spotlights/adventures.svg",
+      "location": "National",
+      "tags": [
+        "adventures",
+        "auto-discovered"
+      ],
+      "featured": false,
+      "date": "2026-12-20"
+    }
+  }
+]
