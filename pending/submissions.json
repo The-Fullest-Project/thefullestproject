@@ -1603,5 +1603,39 @@
       "source": "https://ada-help.org/",
       "lastScraped": "2026-12-20"
     }
+  },
+  {
+    "id": "sub-20261222-52603596",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-22T06:16:16.924Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Your Service Dog Inc. – Full Potential Service Dog School",
+      "category": [
+        "nonprofit"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Your Service Dog Inc., an Alaska nonprofit, helps people with disabilities train their own dogs to perform tasks that make daily life easier. Through Full Potential Service Dog School, students practice at home and share videos with a trainer who gives one-on-one feedback. The school page explains tuition, payment options and how to apply.",
+      "phone": "",
+      "email": "",
+      "website": "https://fullpotentialservicedogs.com/school/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "service dog",
+        "disability",
+        "training"
+      ],
+      "source": "https://fullpotentialservicedogs.com/school/",
+      "lastScraped": "2026-12-22"
+    }
   }
 ]
