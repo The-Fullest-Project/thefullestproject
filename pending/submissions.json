@@ -1672,5 +1672,40 @@
       "source": "https://kynthai.app",
       "lastScraped": "2026-12-22"
     }
+  },
+  {
+    "id": "sub-20261222-0f2ead6c",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-22T23:50:46.607Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "CareTabs",
+      "category": [
+        "apps"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "CareTabs helps caregivers organize, store and share important documents and coordinate care with family. It offers a free plan and paid plans.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.caretabs.com",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "caregiver app",
+        "medications",
+        "emergency info",
+        "document vault"
+      ],
+      "source": "https://www.caretabs.com",
+      "lastScraped": "2026-12-22"
+    }
   }
 ]
