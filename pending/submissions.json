@@ -1637,5 +1637,40 @@
       "source": "https://fullpotentialservicedogs.com/school/",
       "lastScraped": "2026-12-22"
     }
+  },
+  {
+    "id": "sub-20261222-185bbedc",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-22T08:58:07.226Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Kynthai (pre-launch waitlist)",
+      "category": [
+        "apps"
+      ],
+      "location": "National",
+      "area": "United States (online web app); Kynthai LLC, Missouri",
+      "description": "Kynthai is a PRE-LAUNCH US medication-reminder and family-caregiver web app (https://kynthai.app), currently opening a founding-family waitlist for the first 100 US families: priority access plus 3 months of Family Pro free at launch, with nothing charged today. Honest status: pre-launch and pre-revenue ($0 revenue, 0 qualified waitlist sign-ups yet, sign-in paused). Planned pricing after launch: Plus $9.99/month or $79/year; Family Pro $19.99/month or $149/year. Category: caregiving / AgeTech / health. Founder Chirag Kosti (Ahmedabad, India); company Kynthai LLC, Missouri, USA, formed August 2026. Contact: rajkoshti1342@gmail.com. Please label as pre-launch/waitlist so caregivers are not misled.",
+      "phone": "",
+      "email": "rajkoshti1342@gmail.com",
+      "website": "https://kynthai.app",
+      "address": "Online only — Kynthai LLC, Missouri, USA; founder in Ahmedabad, India",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "medication-reminders",
+        "family-caregivers",
+        "agetech",
+        "pre-launch"
+      ],
+      "source": "https://kynthai.app",
+      "lastScraped": "2026-12-22"
+    }
   }
 ]
