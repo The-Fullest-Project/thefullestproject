@@ -1707,5 +1707,39 @@
       "source": "https://www.caretabs.com",
       "lastScraped": "2026-12-22"
     }
+  },
+  {
+    "id": "sub-20261223-5ca6605b",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-23T02:18:53.083Z"
+    },
+    "targetFile": "src/_data/resources/states/MD.json",
+    "payload": {
+      "name": "Washington Insight Solutions",
+      "category": [
+        "mental-health"
+      ],
+      "location": "Maryland",
+      "area": "Rockville, Montgomery County",
+      "description": "Washington Insight Solutions provides psychological evaluations in Rockville, Maryland, including autism testing for children, adolescents and adults. Its official website describes the practice’s assessment services and contact options. Suggested by Marketania, the authorized marketing representative, for independent editorial review.",
+      "phone": "",
+      "email": "",
+      "website": "https://washingtoninsightsolutions.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "autism",
+        "adhd",
+        "psychological testing"
+      ],
+      "source": "https://washingtoninsightsolutions.com/",
+      "lastScraped": "2026-12-23"
+    }
   }
 ]
