@@ -1741,5 +1741,35 @@
       "source": "https://washingtoninsightsolutions.com/",
       "lastScraped": "2026-12-23"
     }
+  },
+  {
+    "id": "sub-20261223-623d2ade",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-23T02:19:59.976Z"
+    },
+    "targetFile": "src/_data/resources/states/MD.json",
+    "payload": {
+      "name": "Washington Psychological Wellness",
+      "category": [
+        "mental-health"
+      ],
+      "location": "Maryland",
+      "area": "Gaithersburg, Montgomery County",
+      "description": "Washington Psychological Wellness offers neurodiversity-affirming autism support and counseling in Gaithersburg, Maryland. The official autism support page explains its individualized approach and contact options. Suggested by Marketania, the authorized marketing representative, for independent editorial review.",
+      "phone": "",
+      "email": "",
+      "website": "https://washington-psychwellness.com/concerns-we-treat/adhd-autism-executive-functioning/autism/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://washington-psychwellness.com/concerns-we-treat/adhd-autism-executive-functioning/autism/",
+      "lastScraped": "2026-12-23"
+    }
   }
 ]
