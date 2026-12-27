@@ -1,81 +1,5 @@
 [
   {
-    "scraper": "osm_overpass",
-    "timestamp": "2026-08-09T02:14:37.441473",
-    "status": "PARTIAL",
-    "targets_attempted": 51,
-    "targets_succeeded": 42,
-    "entries_found": 853,
-    "entries_queued": 2,
-    "entries": [
-      {
-        "action": "error",
-        "name": "SC: HTTP Error 504: Gateway Timeout"
-      },
-      {
-        "action": "error",
-        "name": "VT: HTTP Error 504: Gateway Timeout"
-      },
-      {
-        "action": "error",
-        "name": "VA: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "AK: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "CO: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "FL: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "IL: HTTP Error 429: Too Many Requests"
-      },
-      {
-        "action": "error",
-        "name": "MA: HTTP Error 504: Gateway Timeout"
-      },
-      {
-        "action": "error",
-        "name": "NJ: HTTP Error 429: Too Many Requests"
-      }
-    ]
-  },
-  {
-    "scraper": "cms_providers",
-    "timestamp": "2026-08-09T02:14:39.653861",
-    "status": "OK",
-    "targets_attempted": 2,
-    "targets_succeeded": 2,
-    "entries_found": 78,
-    "entries_queued": 0,
-    "entries": []
-  },
-  {
-    "scraper": "spotlight_scraper",
-    "timestamp": "2026-08-09T02:14:44.629900",
-    "entries_found": 2,
-    "entries": [
-      {
-        "action": "queued",
-        "name": "Valley Stream 13 School District awarded $25,000 Bridgestone grant for adaptive",
-        "category": "Adventures",
-        "website": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOanExQWo5c1ZXMWFfMzZfb3ZmSjN6UUZ3SjJpdUFTZUFCV1NReWZOUmtxOVFvdTZqbVl6MFV5ZzZwaXlHRWFLX1ZOTGZvSFRkQkhXczRQbUk5SmV6Y19ia2pCMXUxcGxqejZGLWI2R184Q21KNFJjU3VoeWhCVXlxZVdyRXpQNkRlQnUtTlRFQU5rVXUtZjRKOGVyQlBIUl96Yi14SWxqbm5jZ2RBWHduWFBTRE1hQQ?oc=5"
-      },
-      {
-        "action": "queued",
-        "name": "Valley Stream 13 School District awarded $25,000 Bridgestone grant for adaptive",
-        "category": "Sports",
-        "website": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOanExQWo5c1ZXMWFfMzZfb3ZmSjN6UUZ3SjJpdUFTZUFCV1NReWZOUmtxOVFvdTZqbVl6MFV5ZzZwaXlHRWFLX1ZOTGZvSFRkQkhXczRQbUk5SmV6Y19ia2pCMXUxcGxqejZGLWI2R184Q21KNFJjU3VoeWhCVXlxZVdyRXpQNkRlQnUtTlRFQU5rVXUtZjRKOGVyQlBIUl96Yi14SWxqbm5jZ2RBWHduWFBTRE1hQQ?oc=5"
-      }
-    ]
-  },
-  {
     "scraper": "blog_content",
     "timestamp": "2026-08-09T02:14:46.679737",
     "entries_found": 1,
@@ -1074,6 +998,39 @@
         "title": "Family Caregiving Burden Continues Across Long-Term Care Settings - Johns Hopkins Bloomberg School of Public Health",
         "source": "Johns Hopkins Bloomberg School of Public Health",
         "slug": "family-caregiving-burden-continues-across-long-term-care-set"
+      }
+    ]
+  },
+  {
+    "scraper": "osm_overpass",
+    "timestamp": "2026-12-27T04:54:05.446775",
+    "status": "OK",
+    "targets_attempted": 23,
+    "targets_succeeded": 23,
+    "entries_found": 322,
+    "entries_queued": 264,
+    "entries": []
+  },
+  {
+    "scraper": "spotlight_scraper",
+    "timestamp": "2026-12-27T05:03:20.289868",
+    "entries_found": 1,
+    "entries": [
+      {
+        "action": "no_new_found"
+      }
+    ]
+  },
+  {
+    "scraper": "blog_content",
+    "timestamp": "2026-12-27T05:03:22.056393",
+    "entries_found": 1,
+    "entries": [
+      {
+        "action": "queued",
+        "title": "'It's a privilege to help': Kesher org. provides support to families of disabled children - The Jerusalem Post",
+        "source": "The Jerusalem Post",
+        "slug": "its-a-privilege-to-help-kesher-org-provides-support-to-famil"
       }
     ]
   }

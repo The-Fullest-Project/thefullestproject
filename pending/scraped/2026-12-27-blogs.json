@@ -1,0 +1,20 @@
+[
+  {
+    "id": "blg-20261227-ca4a390a",
+    "type": "blog",
+    "status": "pending",
+    "origin": {
+      "type": "scraper",
+      "detail": "blog_content",
+      "submittedAt": "2026-12-27T05:03:22.055697+00:00"
+    },
+    "payload": {
+      "title": "'It's a privilege to help': Kesher org. provides support to families of disabled children - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52T2k2cWxPcXFwTGRIalA3bFU5cGtoeVJ3RDFKblJGU0hoNFBMM083dWVjRzk2d0hxdkxGZ2o1ZGNNN1hUNENjSVBSR2tBMTVhRmEtbFB0QmNJZGhQMXc0VGhteVlyY2dCbDQwNDZJMndid1hN?oc=5",
+      "date": "2026-12-20",
+      "category": "Caregiver Tips",
+      "slug": "its-a-privilege-to-help-kesher-org-provides-support-to-famil"
+    }
+  }
+]

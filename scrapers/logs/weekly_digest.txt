@@ -1,31 +1,22 @@
-Weekly Scrape Digest — 2026-12-20
+Weekly Scrape Digest — 2026-12-27
 ==================================================
 
-!! SOURCE HEALTH ALERTS — a scraper may be broken:
-  - osm_overpass: FAILED (0/3 targets ok, 0 parsed)
-
 AWAITING REVIEW — approve or reject at https://thefullestproject.org/admin/review/
-  blog: 13 pending (3 new this run)
-  spotlight: 5 pending (1 new this run)
-  story: 63 pending (12 new this run)
-  submission: 49 pending (1 new this run)
+  blog: 14 pending (1 new this run)
+  resource: 264 pending (264 new this run)
+  spotlight: 5 pending
+  story: 76 pending (13 new this run)
+  submission: 55 pending
 
 Scraper: osm_overpass
-  Entries processed: 0
-  - [error] AL: <urlopen error [Errno 101] Network is unreachable>
-  - [error] AK: <urlopen error [Errno 101] Network is unreachable>
-  - [error] AZ: <urlopen error [Errno 101] Network is unreachable>
+  Entries processed: 322
 
 Scraper: spotlight_scraper
-  Entries processed: 2
-  - [queued] U-M Adaptive Sports &amp; Fitness levels the playing field
-  - [queued] U-M Adaptive Sports &amp; Fitness levels the playing field
+  Entries processed: 1
 
 Scraper: blog_content
-  Entries processed: 3
-  - [queued] Breast Cancer Screening With a Disability: It Shouldn’t Be This Hard - Breast Cancer.org
-  - [queued] Overcoming barriers: regional children with disability to help shape more inclusive communities - EducationHQ
-  - [queued] Family Caregiving Burden Continues Across Long-Term Care Settings - Johns Hopkins Bloomberg School of Public Health
+  Entries processed: 1
+  - [queued] 'It's a privilege to help': Kesher org. provides support to families of disabled children - The Jerusalem Post
 
 —
 The Fullest Project | thefullestproject.org
