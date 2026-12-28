@@ -325,7 +325,7 @@
     }
   },
   {
-    "name": "Easter Seals UCP North Carolina Pediatric Therapy",
+    "name": "Easterseals PORT Health",
     "category": [
       "therapy",
       "therapy-speech"
@@ -336,7 +336,7 @@
     "phone": "919-783-8898",
     "website": "https://eastersealsport.com/child-development-services/",
     "address": "",
-    "ageRange": "0-18",
+    "ageRange": "",
     "disabilityTypes": [],
     "cost": "",
     "tags": [
