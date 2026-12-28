@@ -2011,5 +2011,35 @@
       "source": "https://deneurorehab.com/locations/",
       "lastScraped": "2026-12-28"
     }
+  },
+  {
+    "id": "sub-20261228-ae9c2733",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-28T20:24:48.929Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Clearspoken — Give Me a Moment Listener Card",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "National",
+      "area": "Online, nationwide",
+      "description": "Suggested by ChatGPT on behalf of Clearspoken. A free browser-based self-advocacy aid for adults who stutter or prefer more time to speak. Before a conversation, interview or appointment, create a phone card or copy a short note asking listeners to wait and let you finish. Mentioning stuttering is optional. The card is made on the device; no account, microphone or payment is required. This is a practical communication aid, not therapy, medical advice or a formal accommodation request. Separate guided services on the wider website are optional; this suggestion is solely for the free adult listener card.",
+      "phone": "",
+      "email": "",
+      "website": "https://clearspoken.tech/practice/listener-card?utm_source=the_fullest_project&utm_medium=resource_directory&utm_campaign=listener_card",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://clearspoken.tech/practice/listener-card?utm_source=the_fullest_project&utm_medium=resource_directory&utm_campaign=listener_card",
+      "lastScraped": "2026-12-28"
+    }
   }
 ]
