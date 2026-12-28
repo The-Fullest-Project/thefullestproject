@@ -540,12 +540,13 @@
     "field": "website"
   },
   "7804e030f1c6": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "fixed",
+    "by": "Nicole",
+    "at": "2026-12-28T15:26:48.807Z",
     "url": "https://www.mndlc.org",
     "kind": "resource",
-    "note": "Connection drops from two networks. Open it in your browser.",
+    "newUrl": "https://mylegalaid.org/disability-law-center/",
+    "applied": "updated",
     "name": "Minnesota Disability Law Center",
     "file": "src/_data/resources/states/MN.json",
     "field": "website"
