@@ -535,15 +535,8 @@
     if (item.type === 'spotlight') {
       return [['Description', p.description], ['Category', p.category], ['Website', p.website], ['Location', p.location]];
     }
-    var rows = [['Description', p.description], ['Category', (p.category || []).join(', ')], ['Location', p.location],
+    return [['Description', p.description], ['Category', (p.category || []).join(', ')], ['Location', p.location],
             ['Website', p.website], ['Phone', p.phone], ['Goes to', item.targetFile || '']];
-    if (item.type === 'submission') {
-      var s = item.submitter;
-      rows.push(['Submitted by', s && s.email
-        ? (s.firstName ? s.firstName + ' — ' : '') + s.email + (s.optedIn ? ' (joined the email list)' : '')
-        : 'No email on file']);
-    }
-    return rows;
   }
 
   function renderCard(item) {
@@ -557,6 +550,13 @@
     var meta = el('div', 'flex items-center gap-2 mt-1 flex-wrap');
     meta.appendChild(originBadge(item.origin));
     meta.appendChild(el('span', 'text-xs', 'Submitted ' + fmtDate(item.origin && item.origin.submittedAt)));
+    // Who sent it (admin-only, from the worker's private store; never in the repo).
+    if (item.type === 'submission') {
+      var s = item.submitter;
+      meta.appendChild(el('span', 'text-xs', s && s.email
+        ? 'by ' + (s.firstName ? s.firstName + ' · ' : '') + s.email + (s.optedIn ? ' (joined the email list)' : '')
+        : '· No email on file'));
+    }
     titleWrap.appendChild(meta);
     // A note written while preparing the item for review (e.g. "Probably not
     // relevant: general climate news"). Lives on the envelope, not the payload,
