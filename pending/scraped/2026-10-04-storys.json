@@ -63,27 +63,6 @@
     "reviewNote": "Relevant: US recreation program for children with disabilities"
   },
   {
-    "id": "sty-20261004-0fe14709",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689150+00:00"
-    },
-    "payload": {
-      "title": "New Bemus Point boat launch ramp complete - observertoday.com",
-      "sourceName": "observertoday.com",
-      "sourceUrl": "https://www.observertoday.com/news/local-region/2026/09/new-bemus-point-boat-launch-ramp-complete/",
-      "excerpt": "New York's DEC has finished a $685,000 rebuild of the Bemus Point State Boat Launch on Chautauqua Lake, adding new docks, an ADA-accessible kayak launch, accessible parking and improved sidewalks.",
-      "category": "Story",
-      "date": "2026-09-30",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Maybe relevant: Local NY infrastructure; accessibility features are a minor part"
-  },
-  {
     "id": "sty-20261004-394111ef",
     "type": "story",
     "status": "pending",
