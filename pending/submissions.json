@@ -1981,5 +1981,35 @@
       "lastScraped": "2026-12-28"
     },
     "reviewNote": "Relevant: replaces the Camp Red Leaf listing, which mixed up two organizations. Keshet's overnight camp page. Check ages, camp locations and cost on the page before approving."
+  },
+  {
+    "id": "sub-20261228-272adc87",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-28T17:57:27.513Z"
+    },
+    "targetFile": "src/_data/resources/states/DE.json",
+    "payload": {
+      "name": "Delaware NeuroRehab",
+      "category": [
+        "therapy"
+      ],
+      "location": "Delaware",
+      "area": "Dover, Newark and Lewes",
+      "description": "Delaware NeuroRehab offers outpatient rehabilitation after a stroke or brain injury in Dover, Newark and Lewes, Delaware. Services include physical therapy, occupational therapy and speech therapy.",
+      "phone": "",
+      "email": "",
+      "website": "https://deneurorehab.com/locations/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://deneurorehab.com/locations/",
+      "lastScraped": "2026-12-28"
+    }
   }
 ]
