@@ -100,31 +100,6 @@
     }
   },
   {
-    "name": "Disability Rights Louisiana (The Advocacy Center)",
-    "category": [
-      "legal"
-    ],
-    "location": "Louisiana",
-    "area": "",
-    "description": "Federally designated protection and advocacy organization providing legal advocacy and rights protection for Louisianans with disabilities.",
-    "phone": "800-960-7705",
-    "website": "https://www.advocacyla.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "legal"
-    ],
-    "source": "https://www.advocacyla.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Louisiana Lifespan Respite Care Program",
     "category": [
       "respite"

@@ -441,12 +441,12 @@
     "field": "website"
   },
   "a0b19f9cecaf": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:14:45.534Z",
     "url": "https://www.advocacyla.org",
     "kind": "resource",
-    "note": "Refuses connections from two networks. Open it in your browser; the organization may have a newer address.",
+    "applied": "removed",
     "name": "Disability Rights Louisiana (The Advocacy Center)",
     "file": "src/_data/resources/states/LA.json",
     "field": "website"
