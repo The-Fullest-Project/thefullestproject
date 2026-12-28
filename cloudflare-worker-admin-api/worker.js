@@ -174,7 +174,7 @@ export default {
       }
 
       if (request.method === "GET" && path === "/pending") {
-        return cors(env, await handlePending(env));
+        return cors(env, await handlePending(env, { withSubmitters: true }));
       }
       if (request.method === "POST" && path === "/approve") {
         return cors(env, await handleApprove(await request.json(), env, auth, ctx));
@@ -455,7 +455,7 @@ async function handleNewsletter(request, env, ctx) {
 
 // ─── Admin: pending queue ────────────────────────────────────────────────────
 
-async function handlePending(env) {
+async function handlePending(env, opts = {}) {
   const items = [];
   const counts = {};
 
@@ -478,6 +478,20 @@ async function handlePending(env) {
 
   for (const item of items) {
     counts[item.type] = (counts[item.type] || 0) + 1;
+  }
+
+  // Admin portal only: attach the submitter's email from the private KV store
+  // so reviewers can see who sent it. Never written to the repo.
+  if (opts.withSubmitters && env.SUBMITTER_EMAILS) {
+    await Promise.all(items.filter(i => i.type === "submission").map(async item => {
+      try {
+        const stored = await env.SUBMITTER_EMAILS.get(item.id);
+        if (!stored) return;
+        let email = stored, firstName = "", optedIn = false;
+        if (stored.startsWith("{")) ({ email = "", firstName = "", optedIn = false } = JSON.parse(stored));
+        if (email) item.submitter = { email, firstName, optedIn: !!optedIn };
+      } catch (_) { /* leave it off */ }
+    }));
   }
 
   return json({ items, counts });

@@ -205,6 +205,7 @@
         { id: 'sub-20260613-cccc3333', type: 'submission', status: 'pending', file: 'pending/submissions.json',
           origin: { type: 'submission', detail: 'submit-resource-form', submittedAt: '2026-06-13T09:00:00Z' },
           targetFile: 'src/_data/resources/states/VA.json',
+          submitter: { email: 'parent@example.org', firstName: 'Pat', optedIn: true },
           payload: { name: 'Example Family Camp', category: ['camps'], location: 'Virginia', description: 'Summer camp suggested by a parent.', website: 'https://camp.example.org', phone: '', source: 'https://camp.example.org', lastScraped: '2026-06-13' } },
         { id: 'res-20260612-bbbb2222', type: 'resource', status: 'pending', file: 'pending/scraped/2026-06-12-resources.json',
           origin: { type: 'scraper', detail: 'national_resources', submittedAt: '2026-06-12T00:01:00Z' },
@@ -534,8 +535,15 @@
     if (item.type === 'spotlight') {
       return [['Description', p.description], ['Category', p.category], ['Website', p.website], ['Location', p.location]];
     }
-    return [['Description', p.description], ['Category', (p.category || []).join(', ')], ['Location', p.location],
+    var rows = [['Description', p.description], ['Category', (p.category || []).join(', ')], ['Location', p.location],
             ['Website', p.website], ['Phone', p.phone], ['Goes to', item.targetFile || '']];
+    if (item.type === 'submission') {
+      var s = item.submitter;
+      rows.push(['Submitted by', s && s.email
+        ? (s.firstName ? s.firstName + ' — ' : '') + s.email + (s.optedIn ? ' (joined the email list)' : '')
+        : 'No email on file']);
+    }
+    return rows;
   }
 
   function renderCard(item) {

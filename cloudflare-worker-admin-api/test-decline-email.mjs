@@ -117,5 +117,30 @@ await test("reason is capped at 800 characters", async () => {
   assert.equal(emails[0].params.REASON.length, 800);
 });
 
+await test("GET /pending shows each submission's stored email to admins", async () => {
+  repo.set("pending/scraped/.keep.json", "[]");
+  const fetchDir = globalThis.fetch;
+  globalThis.fetch = async (input, init) => {
+    const url = typeof input === "string" ? input : input.url;
+    if (url.endsWith("/contents/pending/scraped")) return res([]);
+    return fetchDir(input, init);
+  };
+  kv.delete("sub-2");
+  try {
+    const r = await worker.fetch(new Request("https://w.example/pending", { headers: { "X-Admin-Key": "k" } }), baseEnv(), { waitUntil() {} });
+    const data = await r.json();
+    const by = Object.fromEntries(data.items.map(i => [i.id, i.submitter]));
+    assert.deepEqual(by["sub-1"], { email: "a@example.org", firstName: "Ann", optedIn: false });
+    assert.equal(by["sub-2"], undefined, "no stored email, no submitter");
+    assert.equal(by["sub-3"].optedIn, true);
+    assert.ok(!repo.get(F).includes("@"), "emails never written to the repo");
+  } finally { globalThis.fetch = fetchDir; }
+});
+
+await test("GET /pending without a key is refused", async () => {
+  const r = await worker.fetch(new Request("https://w.example/pending"), baseEnv(), { waitUntil() {} });
+  assert.equal(r.status, 401);
+});
+
 console.log(`${passed} passed, ${failures.length} failed`);
 if (failures.length) { console.log(failures.join("\n\n")); process.exit(1); }

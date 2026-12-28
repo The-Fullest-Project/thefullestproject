@@ -10,7 +10,7 @@ worker in `../cloudflare-worker/`.
 |-------|------|---------|
 | `POST /submit` | public | Resource form intake → `pending/submissions.json` + Formspree forward + Brevo thank-you (new emails only) |
 | `POST /newsletter` | public | Newsletter signup → Brevo double-opt-in + Formspree forward |
-| `GET /pending` | admin | All pending envelopes across `pending/` |
+| `GET /pending` | admin | All pending envelopes across `pending/`. Submissions carry `submitter {email, firstName, optedIn}` from the private `SUBMITTER_EMAILS` KV when one is stored (response only, never the repo) |
 | `POST /approve` | admin | `{items:[{id, file, payload?}]}` or `{all:true, type?}` — moves payloads into live data in ONE atomic commit |
 | `POST /reject` | admin | `{items:[{id, file, notify?, reason?}], block?:true}` — removes envelopes; blocklists scraper-origin items. For a submission with `notify:true`, emails the submitter the "we couldn't add it" Brevo template (`BREVO_DECLINED_TEMPLATE_ID`) with `reason` as `REASON`. The stored submitter email is deleted for every rejected submission. Test: `node test-decline-email.mjs` |
 | `POST /bulk-import` | admin | `{items:[resource fields], detail?, publish?:false}` — queue (default) or direct-publish |
