@@ -584,12 +584,12 @@
     "field": "website"
   },
   "5c9954549d31": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "handled",
+    "by": "Nicole",
+    "at": "2026-12-28T15:23:07.945Z",
     "url": "https://www.ksso.org",
     "kind": "resource",
-    "note": "Refuses connections from two networks. Open it in your browser.",
+    "note": "Listing edited in full; link is now https://soks.org",
     "name": "Special Olympics Kansas",
     "file": "src/_data/resources/states/KS.json",
     "field": "website"
