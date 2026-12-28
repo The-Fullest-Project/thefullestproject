@@ -6458,5 +6458,36 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "Community Engagement Services in Virginia | Gloria Care Haven",
+    "category": [
+      "community"
+    ],
+    "location": "Virginia",
+    "area": "Northern Virginia",
+    "description": "Gloria Care Haven provides person-centered Community Engagement services that help individuals with developmental disabilities build independence, meaningful relationships, and stronger connections within their communities.",
+    "phone": "",
+    "email": "",
+    "website": "https://gloriacarehaven.com/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "transportation",
+      "community participation",
+      "recreation and leisure",
+      "social development",
+      "independent-living",
+      "community exploration"
+    ],
+    "source": "https://gloriacarehaven.com/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-28",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet"
+    }
   }
 ]
