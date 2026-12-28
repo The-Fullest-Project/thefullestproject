@@ -671,5 +671,16 @@
     "name": "Rebuilding Together Portland",
     "file": "src/_data/resources/states/OR.json",
     "field": "website"
+  },
+  "4b7104667a47": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:10:54.648Z",
+    "url": "https://arcdc.net/",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "The Arc of the District of Columbia",
+    "file": "src/_data/resources/states/DC.json",
+    "field": "website"
   }
 }

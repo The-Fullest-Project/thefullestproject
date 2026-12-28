@@ -28,34 +28,6 @@
     }
   },
   {
-    "name": "The Arc of the District of Columbia",
-    "category": [
-      "nonprofit"
-    ],
-    "location": "District of Columbia",
-    "area": "",
-    "description": "Serving persons with intellectual disabilities in Washington DC and their families since 1950. Offers counseling, family support, supported employment, and day programs. The only community-based nonprofit working for people with I/DD throughout their lifetimes and across all diagnoses.",
-    "phone": "(202) 636-2950",
-    "website": "https://arcdc.net/",
-    "address": "1825 K Street NW, Suite 1200, Washington, DC 20006",
-    "ageRange": "All ages",
-    "disabilityTypes": [
-      "intellectual-disabilities",
-      "developmental-disabilities"
-    ],
-    "cost": "",
-    "tags": [
-      "nonprofit"
-    ],
-    "source": "https://arcdc.net/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Special Olympics District of Columbia",
     "category": [
       "sports"
