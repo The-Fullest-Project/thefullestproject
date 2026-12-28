@@ -693,5 +693,16 @@
     "name": "VA Transportation Healthcare",
     "file": "src/_data/resources/states/VA.json",
     "field": "website"
+  },
+  "7a2589386756": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:11:15.919Z",
+    "url": "https://downsdesigns.com",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "Downs Designs",
+    "file": "src/_data/resources/national.json",
+    "field": "website"
   }
 }

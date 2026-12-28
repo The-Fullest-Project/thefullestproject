@@ -1583,35 +1583,6 @@
     }
   },
   {
-    "name": "Downs Designs",
-    "category": [
-      "clothing"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Jeans and pants designed specifically for individuals with Down syndrome, accounting for body proportions and ease of dressing.",
-    "phone": "",
-    "website": "https://downsdesigns.com",
-    "address": "",
-    "ageRange": "All ages",
-    "disabilityTypes": [
-      "down-syndrome"
-    ],
-    "cost": "",
-    "tags": [
-      "adaptive-clothing",
-      "down-syndrome",
-      "jeans"
-    ],
-    "source": "https://downsdesigns.com",
-    "lastScraped": "2026-03-07",
-    "dateAdded": "2026-03-07",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Early Childhood Technical Assistance Center (ECTA)",
     "category": [
       "early-intervention"
