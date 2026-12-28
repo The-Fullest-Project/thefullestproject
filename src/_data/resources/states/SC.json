@@ -150,31 +150,6 @@
     }
   },
   {
-    "name": "South Carolina Assistive Technology Program (SCATP)",
-    "category": [
-      "assistive-tech"
-    ],
-    "location": "South Carolina",
-    "area": "",
-    "description": "South Carolina's assistive technology program providing device demonstrations, equipment loans, and AT training for individuals with disabilities.",
-    "phone": "803-935-5263",
-    "website": "https://scatp.med.sc.edu",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "assistive-tech"
-    ],
-    "source": "https://scatp.med.sc.edu",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Palmetto ABLE Savings Account",
     "category": [
       "financial"

@@ -573,12 +573,12 @@
     "field": "website"
   },
   "da4d3d25fb4f": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:22:20.951Z",
     "url": "https://scatp.med.sc.edu",
     "kind": "resource",
-    "note": "scatp.med.sc.edu shows a certificate warning. Open it in your browser.",
+    "applied": "removed",
     "name": "South Carolina Assistive Technology Program (SCATP)",
     "file": "src/_data/resources/states/SC.json",
     "field": "website"
