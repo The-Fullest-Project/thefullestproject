@@ -507,12 +507,12 @@
     "field": "website"
   },
   "30ae7ed46ace": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "handled",
+    "by": "Nicole",
+    "at": "2026-12-28T15:17:08.910Z",
     "url": "https://www.makegood.design/",
     "kind": "resource",
-    "note": "Connection drops from two networks. Open it in your browser.",
+    "note": "Listing edited in full; link is now https://makegood.design",
     "name": "MakeGood 3D Printed Wheelchair",
     "file": "src/_data/resources/national.json",
     "field": "website"
