@@ -69,8 +69,8 @@ invitation; the thank-you shows a "look out for the confirm email" line instead.
 ## brevo-resource-declined.html (Brevo template #8, live since 28 Dec 2026)
 
 - Sent by: the tfp-admin-api worker (`BREVO_DECLINED_TEMPLATE_ID`, Brevo
-  transactional) when an admin rejects a website submission in the Review
-  Queue with "Email the submitter" ticked. Only submitters who left an email
+  transactional) when an admin rejects a website or Quick Submit (bookmarklet)
+  submission in the Review Queue with "Email the submitter" ticked. Only submitters who left an email
   (stored in `SUBMITTER_EMAILS`) get it.
 - Subject: About {{ params.RESOURCE_NAME | default : "the resource you shared" }}
 - Preview text: Thank you for thinking of other families. Here's what happened with your suggestion.

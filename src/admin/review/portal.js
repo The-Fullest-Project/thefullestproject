@@ -620,8 +620,9 @@
     var declineWrap = el('div');
     rejectBtn.addEventListener('click', function() {
       var label = p.name || p.title || item.id;
-      // Website submissions: ask for a reason that can go to the submitter.
-      if (item.type === 'submission' && item.origin && item.origin.type === 'submission') {
+      // Website and bookmarklet submissions (both can leave an email): ask for a
+      // reason that can go to the submitter.
+      if (item.type === 'submission' && item.origin && (item.origin.type === 'submission' || item.origin.type === 'quick-submit')) {
         if (declineWrap.firstChild) { clear(declineWrap); return; }
         declineWrap.appendChild(buildDeclinePanel(label, function(notify, reason) {
           actOnItem(card, item, 'reject', null, false, { notify: notify, reason: reason });
