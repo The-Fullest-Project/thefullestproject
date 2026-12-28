@@ -1771,5 +1771,35 @@
       "source": "https://washington-psychwellness.com/concerns-we-treat/adhd-autism-executive-functioning/autism/",
       "lastScraped": "2026-12-23"
     }
+  },
+  {
+    "id": "sub-20261228-d09e9124",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet",
+      "submittedAt": "2026-12-28T03:54:18.718Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Santa’s workshop in reverse: Mass. tinkerers take apart and adapt toys for kids with disabilities | WBUR News",
+      "category": [
+        "other"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "News article highlighting those who adapt toys for kids with disabilities.",
+      "phone": "",
+      "email": "",
+      "website": "https://www.wbur.org/news/2026/12/21/tinkerhaus-adapted-toys-children-disabilities-play?fbclid=IwY2xjawWevHBleHRuA2FlbQIxMABwZG9mBWJyaWQRMWJtR0d4NXZoMElOTVAwY2ZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfg_RRkvzY5c9TGVncdGfTQzkMQobHURq8dpEhphlvOWQopZQogxVaquuLbv0_aem_eZAIAdgH1iFBbqDdbqOX4w&utm_campaign=mrf-facebook-wbur&utm_source=facebook&utm_medium=social&mrfcid=202612216b2924c3ddc1230a1c9a14bb",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://www.wbur.org/news/2026/12/21/tinkerhaus-adapted-toys-children-disabilities-play?fbclid=IwY2xjawWevHBleHRuA2FlbQIxMABwZG9mBWJyaWQRMWJtR0d4NXZoMElOTVAwY2ZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfg_RRkvzY5c9TGVncdGfTQzkMQobHURq8dpEhphlvOWQopZQogxVaquuLbv0_aem_eZAIAdgH1iFBbqDdbqOX4w&utm_campaign=mrf-facebook-wbur&utm_source=facebook&utm_medium=social&mrfcid=202612216b2924c3ddc1230a1c9a14bb",
+      "lastScraped": "2026-12-28"
+    }
   }
 ]
