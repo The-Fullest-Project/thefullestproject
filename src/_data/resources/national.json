@@ -6026,38 +6026,6 @@
     }
   },
   {
-    "name": "National Lekotek Center",
-    "category": [
-      "switch-adapted",
-      "assistive-tech",
-      "recreation"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Facilitates inclusion of children with disabilities through therapeutic play-based family sessions and toy lending libraries. AblePlay website provides independent ratings and reviews of toys by disability category.",
-    "phone": "",
-    "website": "https://www.lekotek.org",
-    "address": "",
-    "ageRange": "0-8",
-    "disabilityTypes": [
-      "developmental"
-    ],
-    "cost": "Free or low cost",
-    "tags": [
-      "toy library",
-      "therapeutic play",
-      "toy reviews",
-      "inclusion"
-    ],
-    "source": "https://www.lekotek.org",
-    "lastScraped": "2026-03-09",
-    "dateAdded": "2026-03-09",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "RePlay for Kids",
     "category": [
       "switch-adapted",
