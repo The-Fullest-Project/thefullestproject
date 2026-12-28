@@ -2799,39 +2799,6 @@
     }
   },
   {
-    "name": "LIFTech (Lekotek Illinois Families Touching Technology)",
-    "category": [
-      "switch-adapted",
-      "equipment"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Toy lending library and switch adaptation service. Adapts standard toys with switches so children with physical disabilities can play independently. Provides guides for DIY toy adaptation.",
-    "phone": "",
-    "website": "https://www.lekotek.org",
-    "address": "",
-    "ageRange": "Children",
-    "disabilityTypes": [
-      "physical",
-      "developmental"
-    ],
-    "cost": "Free (lending library)",
-    "tags": [
-      "switch-adapted",
-      "toys",
-      "lending-library",
-      "toy-adaptation",
-      "technology"
-    ],
-    "source": "https://www.lekotek.org",
-    "lastScraped": "2026-03-09",
-    "dateAdded": "2026-03-09",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Lingraphica",
     "category": [
       "assistive-tech",

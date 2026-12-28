@@ -485,12 +485,12 @@
     "field": "website"
   },
   "71aadbc53e68": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:25:52.854Z",
     "url": "https://www.lekotek.org",
     "kind": "resource",
-    "note": "lekotek.org resets connections from two networks. Open it in your browser.",
+    "applied": "removed",
     "name": "LIFTech (Lekotek Illinois Families Touching Technology)",
     "file": "src/_data/resources/national.json",
     "field": "website"
