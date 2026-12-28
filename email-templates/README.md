@@ -43,3 +43,25 @@ The worker sends `OPTED_IN` = "yes" when the submitter ticked "Add me to The
 Fullest Project email list" on the submit form (the form starts the double
 opt-in separately). Both emails then drop the "Join the Fullest Community"
 invitation; the thank-you shows a "look out for the confirm email" line instead.
+
+## brevo-welcome.html (live in Brevo since 28 Dec 2026)
+
+- Sent by: the Brevo automation "Welcome" (re-entry off), triggered when a
+  contact is added to the "TFP Community" list, which only happens after they
+  confirm the double opt-in. Sender: info@.
+- Subject: Welcome to the Fullest Community 💛
+- Preview text: Three good places to start, and an open invitation to write back.
+- No params: newsletter sign-ups don't give a name, so it says "Hi there".
+- `{{ unsubscribe }}` is Brevo's unsubscribe link (required in marketing email).
+
+## brevo-reinvite-2026-11.html (draft, 28 Dec 2026, one-time campaign, not yet sent)
+
+- For people whose newsletter sign-up failed between about 15 October and
+  10 November 2026, when the opt-in template was broken. They never confirmed,
+  so they are NOT in "TFP Community". Their addresses are in Formspree's
+  newsletter form submissions for those dates.
+- Send it as a one-time campaign to a separate Brevo list (for example
+  "Re-invite Nov 2026"), never to TFP Community. The button goes to the
+  website sign-up box (`/#footer-email`) so they go through the normal double opt-in.
+- Subject: Your sign-up didn't go through (our fault!)
+- Preview text: A glitch on our end. One click to finish joining, or ignore this and we won't email again.
