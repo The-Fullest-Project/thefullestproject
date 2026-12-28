@@ -452,12 +452,12 @@
     "field": "website"
   },
   "31f97e95e057": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:15:00.512Z",
     "url": "https://www.dca.ga.gov",
     "kind": "resource",
-    "note": "dca.ga.gov shows a certificate warning (certificate is for georgia.gov). Probably needs the dca.georgia.gov address.",
+    "applied": "removed",
     "name": "Georgia Department of Community Affairs - Accessible Housing",
     "file": "src/_data/resources/states/GA.json",
     "field": "website"

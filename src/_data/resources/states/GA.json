@@ -253,31 +253,6 @@
     }
   },
   {
-    "name": "Georgia Department of Community Affairs - Accessible Housing",
-    "category": [
-      "housing"
-    ],
-    "location": "Georgia",
-    "area": "",
-    "description": "State housing agency providing resources for accessible and affordable housing for individuals with disabilities throughout Georgia.",
-    "phone": "404-679-4940",
-    "website": "https://www.dca.ga.gov",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "housing"
-    ],
-    "source": "https://www.dca.ga.gov",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Emory Developmental Pediatrics",
     "category": [
       "medical"
