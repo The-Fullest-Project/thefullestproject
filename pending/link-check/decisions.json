@@ -398,12 +398,12 @@
     "field": "website"
   },
   "34b655737710": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:12:24.152Z",
     "url": "https://www.campkindle.org",
     "kind": "resource",
-    "note": "Server down (521) on 12 Dec; may be temporary. Open it in your browser.",
+    "applied": "removed",
     "name": "Camp Kindle",
     "file": "src/_data/resources/states/NE.json",
     "field": "website"

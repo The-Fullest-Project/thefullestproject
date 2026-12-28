@@ -200,31 +200,6 @@
     }
   },
   {
-    "name": "Camp Kindle",
-    "category": [
-      "camps"
-    ],
-    "location": "Nebraska",
-    "area": "",
-    "description": "Camp programs for children and families affected by various health and developmental challenges.",
-    "phone": "",
-    "website": "https://www.campkindle.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "camps"
-    ],
-    "source": "https://www.campkindle.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "PTI Nebraska (Parent Training and Information)",
     "category": [
       "community"
