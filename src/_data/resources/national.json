@@ -11448,32 +11448,6 @@
     }
   },
   {
-    "name": "LOMAH Disability Podcast",
-    "category": [
-      "podcasts",
-      "podcasts-autism"
-    ],
-    "location": "National",
-    "area": "",
-    "description": "Hosted by Kim. The LOMAH Podcast is an award winning show that runs topical series deep diving into an issue for 10-12 episodes with interviews from expert guests, including self advocates. Your host, Kim, has a teenage daughter with level 3 non speaking autism who will require 24/7 support the rest of her life.",
-    "phone": "",
-    "website": "https://podcasts.apple.com/us/podcast/lomah-disability-podcast/id1238352496",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "podcast"
-    ],
-    "source": "https://podcasts.apple.com/us/podcast/lomah-disability-podcast/id1238352496?uo=4",
-    "lastScraped": "2026-11-09",
-    "dateAdded": "2026-11-09",
-    "origin": {
-      "type": "curated",
-      "detail": "podcast-recommendations"
-    }
-  },
-  {
     "name": "Mama Marias, a Podcast for Caregivers",
     "category": [
       "podcasts",
