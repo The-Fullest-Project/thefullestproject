@@ -395,7 +395,8 @@
     "applied": "removed",
     "name": "Bright Beats Interactive Music",
     "file": "src/_data/resources/states/VA.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.brightbeats.org/ (only the address without www was broken)."
   },
   "34b655737710": {
     "decision": "remove",
@@ -406,7 +407,8 @@
     "applied": "removed",
     "name": "Camp Kindle",
     "file": "src/_data/resources/states/NE.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Keep removed. Neither site works and there's no sign of activity since about 2019."
   },
   "028a8b2977bf": {
     "decision": "remove",
@@ -417,7 +419,8 @@
     "applied": "removed",
     "name": "Camp Red Leaf",
     "file": "src/_data/resources/states/IL.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Keep removed, or replace with Keshet Overnight Camps, https://keshet.org/overnight/ (the listing mixed up Keshet with the Camp Red Leaf campground)."
   },
   "2c279f34e34f": {
     "decision": "remove",
@@ -428,7 +431,8 @@
     "applied": "removed",
     "name": "Cardinal Hill Rehabilitation Hospital Pediatric Therapy",
     "file": "src/_data/resources/states/KY.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Keep removed. The hospital is now Encompass Health and adult-only; children's therapy moved to other UK HealthCare locations."
   },
   "bf9f86b5d23e": {
     "decision": "fine",
@@ -449,7 +453,8 @@
     "applied": "removed",
     "name": "Disability Rights Louisiana (The Advocacy Center)",
     "file": "src/_data/resources/states/LA.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.disabilityrightsla.org"
   },
   "31f97e95e057": {
     "decision": "remove",
@@ -460,7 +465,8 @@
     "applied": "removed",
     "name": "Georgia Department of Community Affairs - Accessible Housing",
     "file": "src/_data/resources/states/GA.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://dca.georgia.gov/affordable-housing/special-needs-housing"
   },
   "3cf024c3ee2e": {
     "decision": "remove",
@@ -471,7 +477,8 @@
     "applied": "removed",
     "name": "Indiana Disability Rights",
     "file": "src/_data/resources/states/IN.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.in.gov/idr"
   },
   "556c260499bd": {
     "decision": "remove",
@@ -482,7 +489,8 @@
     "applied": "removed",
     "name": "Iowa Early ACCESS",
     "file": "src/_data/resources/states/IA.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://educate.iowa.gov/pk-12/early-childhood/early-access"
   },
   "71aadbc53e68": {
     "decision": "remove",
@@ -493,7 +501,8 @@
     "applied": "removed",
     "name": "LIFTech (Lekotek Illinois Families Touching Technology)",
     "file": "src/_data/resources/national.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Remove. lekotek.org was taken over by unrelated sites in Dec 2024 and no longer exists; no sign the program continues."
   },
   "e0e9bdfebfd9": {
     "decision": "remove",
@@ -504,7 +513,8 @@
     "applied": "removed",
     "name": "National Lekotek Center",
     "file": "src/_data/resources/national.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Remove. Lekotek left the Anixter Center in Jan 2020 and its sites are gone. Optional new listing: Lurie Children's Lekotek Center, https://www.luriechildrens.org/en/patients-visitors/resources-support-services-for-families/lekotek/"
   },
   "30ae7ed46ace": {
     "decision": "handled",
@@ -526,7 +536,8 @@
     "applied": "removed",
     "name": "MiABLE Account",
     "file": "src/_data/resources/states/MI.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.michigan.gov/miable"
   },
   "60c3106198d3": {
     "decision": "remove",
@@ -537,7 +548,8 @@
     "applied": "removed",
     "name": "Michigan Protection and Advocacy Service (MPAS)",
     "file": "src/_data/resources/states/MI.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating, renamed Disability Rights Michigan in 2020. Restore under the new name with website https://www.drmich.org"
   },
   "7804e030f1c6": {
     "decision": "fixed",
@@ -560,7 +572,8 @@
     "applied": "removed",
     "name": "Nevada Early Intervention Services (NEIS)",
     "file": "src/_data/resources/states/NV.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers"
   },
   "22467ba68b65": {
     "decision": "remove",
@@ -571,7 +584,8 @@
     "applied": "removed",
     "name": "Sioux Wheelers Adaptive Sports",
     "file": "src/_data/resources/states/SD.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Unclear. The site broke after Aug 2026; a state directory still lists phone 605-351-5573. Could restore with that phone and no website, or check again in a few weeks."
   },
   "da4d3d25fb4f": {
     "decision": "remove",
@@ -582,7 +596,8 @@
     "applied": "removed",
     "name": "South Carolina Assistive Technology Program (SCATP)",
     "file": "src/_data/resources/states/SC.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php"
   },
   "5c9954549d31": {
     "decision": "handled",
@@ -627,7 +642,8 @@
     "applied": "removed",
     "name": "UAMS Developmental Pediatrics",
     "file": "src/_data/resources/states/AR.json",
-    "field": "website"
+    "field": "website",
+    "note": "Recommendation (Claude, 28 Dec): Update website to https://uamshealth.com/location/dennis-developmental-center/ (Dennis Developmental Center, 1301 Wolfe St, Little Rock; 501-364-1830)."
   },
   "1d083961cd13": {
     "decision": "remove",
