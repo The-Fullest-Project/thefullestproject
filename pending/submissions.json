@@ -1836,5 +1836,328 @@
       "source": "https://abcdatasheet.com/",
       "lastScraped": "2026-12-28"
     }
+  },
+  {
+    "id": "sub-20261228-6932e5cf",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/VA.json",
+    "payload": {
+      "name": "Bright Beats Interactive Music",
+      "category": [
+        "recreation"
+      ],
+      "location": "Virginia",
+      "area": "Northern Virginia",
+      "description": "Free interactive music sessions for children of all abilities. Inclusive music programming in Northern Virginia.",
+      "phone": "",
+      "website": "https://www.brightbeats.org/",
+      "address": "",
+      "ageRange": "Children",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "music",
+        "inclusive",
+        "free",
+        "children"
+      ],
+      "source": "https://www.brightbeats.org/",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Only the address without www was broken. New address opened and confirmed 28 Dec. Originally added 2026-03-10."
+  },
+  {
+    "id": "sub-20261228-27818853",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/LA.json",
+    "payload": {
+      "name": "Disability Rights Louisiana",
+      "category": [
+        "legal"
+      ],
+      "location": "Louisiana",
+      "area": "",
+      "description": "Federally designated protection and advocacy organization providing legal advocacy and rights protection for Louisianans with disabilities.",
+      "phone": "800-960-7705",
+      "website": "https://www.disabilityrightsla.org",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "legal"
+      ],
+      "source": "https://www.disabilityrightsla.org",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Same organization, new web address. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-d1d1dbac",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/IN.json",
+    "payload": {
+      "name": "Indiana Disability Rights",
+      "category": [
+        "legal"
+      ],
+      "location": "Indiana",
+      "area": "",
+      "description": "Indiana's protection and advocacy organization providing legal services, advocacy, and information for people with disabilities.",
+      "phone": "800-622-4845",
+      "website": "https://www.in.gov/idr",
+      "address": "4701 N. Keystone Ave., Suite 222, Indianapolis, IN 46205",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "legal"
+      ],
+      "source": "https://www.in.gov/idr",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Same organization, now on the state's in.gov site. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-a3a8c2ae",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/MI.json",
+    "payload": {
+      "name": "Disability Rights Michigan",
+      "category": [
+        "legal"
+      ],
+      "location": "Michigan",
+      "area": "",
+      "description": "Michigan's designated protection and advocacy organization providing legal services and advocacy for people with disabilities.",
+      "phone": "800-288-5923",
+      "website": "https://www.drmich.org",
+      "address": "4095 Legacy Pkwy., Suite 500, Lansing, MI 48911",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "legal"
+      ],
+      "source": "https://www.drmich.org",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Renamed Disability Rights Michigan in 2020. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-472c2ce7",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/MI.json",
+    "payload": {
+      "name": "MiABLE Account",
+      "category": [
+        "financial"
+      ],
+      "location": "Michigan",
+      "area": "",
+      "description": "Tax-advantaged savings accounts for eligible Michiganders with disabilities to save without impacting public benefits.",
+      "phone": "",
+      "website": "https://www.michigan.gov/miable",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "financial"
+      ],
+      "source": "https://www.michigan.gov/miable",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Same program, now on michigan.gov. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-25f29b52",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/NV.json",
+    "payload": {
+      "name": "Nevada Early Intervention Services (NEIS)",
+      "category": [
+        "early-intervention"
+      ],
+      "location": "Nevada",
+      "area": "",
+      "description": "Provides services to children birth until age three with developmental delays or disabilities and their families. Services include developmental specialists, speech therapy, physical and occupational therapy, vision support, assistive technology, and autism screening in familiar settings across all 17 Nevada counties.",
+      "phone": "",
+      "website": "https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers",
+      "address": "",
+      "ageRange": "Birth to 3",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "early-intervention"
+      ],
+      "source": "https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Page moved to Nevada's Aging and Disability Services Division. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-857b6178",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/IA.json",
+    "payload": {
+      "name": "Iowa Early ACCESS",
+      "category": [
+        "early-intervention"
+      ],
+      "location": "Iowa",
+      "area": "",
+      "description": "Iowa's early intervention system providing services for infants and toddlers from birth to age 3 with developmental delays.",
+      "phone": "888-425-4371",
+      "website": "https://educate.iowa.gov/pk-12/early-childhood/early-access",
+      "address": "",
+      "ageRange": "0-3",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "early-intervention"
+      ],
+      "source": "https://educate.iowa.gov/pk-12/early-childhood/early-access",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Program page now on the Iowa Department of Education site. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-b51700e7",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/GA.json",
+    "payload": {
+      "name": "Georgia Department of Community Affairs - Accessible Housing",
+      "category": [
+        "housing"
+      ],
+      "location": "Georgia",
+      "area": "",
+      "description": "State housing agency providing resources for accessible and affordable housing for individuals with disabilities throughout Georgia.",
+      "phone": "404-679-4940",
+      "website": "https://dca.georgia.gov/affordable-housing/special-needs-housing",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "housing"
+      ],
+      "source": "https://dca.georgia.gov/affordable-housing/special-needs-housing",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Same agency, now on dca.georgia.gov. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-d0cc85cc",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/SC.json",
+    "payload": {
+      "name": "South Carolina Assistive Technology Program (SCATP)",
+      "category": [
+        "assistive-tech"
+      ],
+      "location": "South Carolina",
+      "area": "",
+      "description": "South Carolina's assistive technology program providing device demonstrations, equipment loans, and AT training for individuals with disabilities.",
+      "phone": "803-935-5263",
+      "website": "https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "Free",
+      "tags": [
+        "assistive-tech"
+      ],
+      "source": "https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Same program, now on the University of South Carolina site. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
+  },
+  {
+    "id": "sub-20261228-b706cdfd",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12",
+      "submittedAt": "2026-12-28T15:31:22.935350Z"
+    },
+    "targetFile": "src/_data/resources/states/AR.json",
+    "payload": {
+      "name": "UAMS Developmental Pediatrics",
+      "category": [
+        "medical"
+      ],
+      "location": "Arkansas",
+      "area": "Little Rock",
+      "description": "Developmental and behavioral pediatrics at the University of Arkansas for Medical Sciences, providing comprehensive evaluations and care for children with developmental concerns.",
+      "phone": "501-364-1100",
+      "website": "https://uamshealth.com/location/dennis-developmental-center/",
+      "address": "",
+      "ageRange": "0-21",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "medical"
+      ],
+      "source": "https://uamshealth.com/location/dennis-developmental-center/",
+      "lastScraped": "2026-12-28"
+    },
+    "reviewNote": "Relevant: removed in the link check, but still operating. Families are seen at the Dennis Developmental Center, Little Rock (501-364-1830). New address opened and confirmed 28 Dec. Originally added 2026-03-06."
   }
 ]

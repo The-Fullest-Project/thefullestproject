@@ -396,7 +396,7 @@
     "name": "Bright Beats Interactive Music",
     "file": "src/_data/resources/states/VA.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.brightbeats.org/ (only the address without www was broken)."
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.brightbeats.org/ (only the address without www was broken).\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "34b655737710": {
     "decision": "remove",
@@ -454,7 +454,7 @@
     "name": "Disability Rights Louisiana (The Advocacy Center)",
     "file": "src/_data/resources/states/LA.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.disabilityrightsla.org"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.disabilityrightsla.org\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "31f97e95e057": {
     "decision": "remove",
@@ -466,7 +466,7 @@
     "name": "Georgia Department of Community Affairs - Accessible Housing",
     "file": "src/_data/resources/states/GA.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://dca.georgia.gov/affordable-housing/special-needs-housing"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://dca.georgia.gov/affordable-housing/special-needs-housing\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "3cf024c3ee2e": {
     "decision": "remove",
@@ -478,7 +478,7 @@
     "name": "Indiana Disability Rights",
     "file": "src/_data/resources/states/IN.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.in.gov/idr"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.in.gov/idr\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "556c260499bd": {
     "decision": "remove",
@@ -490,7 +490,7 @@
     "name": "Iowa Early ACCESS",
     "file": "src/_data/resources/states/IA.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://educate.iowa.gov/pk-12/early-childhood/early-access"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://educate.iowa.gov/pk-12/early-childhood/early-access\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "71aadbc53e68": {
     "decision": "remove",
@@ -537,7 +537,7 @@
     "name": "MiABLE Account",
     "file": "src/_data/resources/states/MI.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.michigan.gov/miable"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://www.michigan.gov/miable\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "60c3106198d3": {
     "decision": "remove",
@@ -549,7 +549,7 @@
     "name": "Michigan Protection and Advocacy Service (MPAS)",
     "file": "src/_data/resources/states/MI.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating, renamed Disability Rights Michigan in 2020. Restore under the new name with website https://www.drmich.org"
+    "note": "Recommendation (Claude, 28 Dec): Still operating, renamed Disability Rights Michigan in 2020. Restore under the new name with website https://www.drmich.org\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "7804e030f1c6": {
     "decision": "fixed",
@@ -573,7 +573,7 @@
     "name": "Nevada Early Intervention Services (NEIS)",
     "file": "src/_data/resources/states/NV.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "22467ba68b65": {
     "decision": "remove",
@@ -597,7 +597,7 @@
     "name": "South Carolina Assistive Technology Program (SCATP)",
     "file": "src/_data/resources/states/SC.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php"
+    "note": "Recommendation (Claude, 28 Dec): Still operating. Restore with website https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "5c9954549d31": {
     "decision": "handled",
@@ -643,7 +643,7 @@
     "name": "UAMS Developmental Pediatrics",
     "file": "src/_data/resources/states/AR.json",
     "field": "website",
-    "note": "Recommendation (Claude, 28 Dec): Update website to https://uamshealth.com/location/dennis-developmental-center/ (Dennis Developmental Center, 1301 Wolfe St, Little Rock; 501-364-1830)."
+    "note": "Recommendation (Claude, 28 Dec): Update website to https://uamshealth.com/location/dennis-developmental-center/ (Dennis Developmental Center, 1301 Wolfe St, Little Rock; 501-364-1830).\n\nBack in the Review Queue with the new address (Claude, 28 Dec), at Nicole's request."
   },
   "1d083961cd13": {
     "decision": "remove",
