@@ -704,5 +704,16 @@
     "name": "Downs Designs",
     "file": "src/_data/resources/national.json",
     "field": "website"
+  },
+  "ba17ffff9c18": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:11:25.210Z",
+    "url": "https://arcwi.org",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "The Arc Wisconsin",
+    "file": "src/_data/resources/states/WI.json",
+    "field": "website"
   }
 }

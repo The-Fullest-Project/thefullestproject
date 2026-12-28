@@ -25,31 +25,6 @@
     }
   },
   {
-    "name": "The Arc Wisconsin",
-    "category": [
-      "nonprofit"
-    ],
-    "location": "Wisconsin",
-    "area": "",
-    "description": "State chapter of The Arc with 25 local chapters, developing programs and advocating for public policy that gives people with intellectual and developmental disabilities opportunities to learn, live, and work inclusively.",
-    "phone": "",
-    "website": "https://arcwi.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "nonprofit"
-    ],
-    "source": "https://arcwi.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Special Olympics Wisconsin",
     "category": [
       "sports"
