@@ -150,31 +150,6 @@
     }
   },
   {
-    "name": "MiABLE Account",
-    "category": [
-      "financial"
-    ],
-    "location": "Michigan",
-    "area": "",
-    "description": "Tax-advantaged savings accounts for eligible Michiganders with disabilities to save without impacting public benefits.",
-    "phone": "",
-    "website": "https://www.miable.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "financial"
-    ],
-    "source": "https://www.miable.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Michigan Department of Health and Human Services - Developmental Disabilities",
     "category": [
       "government"

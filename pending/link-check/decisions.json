@@ -518,12 +518,12 @@
     "field": "website"
   },
   "ef2ab3f5f218": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:20:19.982Z",
     "url": "https://www.miable.org",
     "kind": "resource",
-    "note": "miable.org shows a certificate warning (certificate is for michigan.gov). The program may have moved to a michigan.gov address.",
+    "applied": "removed",
     "name": "MiABLE Account",
     "file": "src/_data/resources/states/MI.json",
     "field": "website"
