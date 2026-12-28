@@ -431,12 +431,11 @@
     "field": "website"
   },
   "bf9f86b5d23e": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "fine",
+    "by": "Nicole",
+    "at": "2026-12-28T15:13:39.090Z",
     "url": "https://www.cds.udel.edu/at/dati/",
     "kind": "resource",
-    "note": "Refuses connections from two networks. Open it in your browser.",
     "name": "Delaware Assistive Technology Initiative (DATI)",
     "file": "src/_data/resources/states/DE.json",
     "field": "website"
