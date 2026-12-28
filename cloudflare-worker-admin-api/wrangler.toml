@@ -34,7 +34,7 @@ DRAFT_DAILY_LIMIT = "10"        # AI drafts per visitor per day
 DRAFT_DAILY_BUDGET_USD = "0.50" # separate from the search budget
 DRAFT_MODEL = "claude-haiku-5-5"
 BREVO_APPROVED_TEMPLATE_ID = "4" # Brevo "your resource is now live" email (email-templates/brevo-resource-live.html)
-# BREVO_DECLINED_TEMPLATE_ID = "" # Brevo "we couldn't add it" email (email-templates/brevo-resource-declined.html); set once the template exists in Brevo
+BREVO_DECLINED_TEMPLATE_ID = "8" # Brevo "we couldn't add it" email (email-templates/brevo-resource-declined.html), sent on Reject when "Email the submitter" is ticked
 
 # Daily search counts and the per-visitor counter (never what people type).
 # Created 14 Nov 2026 with: npx wrangler kv namespace create SEARCH_STATS

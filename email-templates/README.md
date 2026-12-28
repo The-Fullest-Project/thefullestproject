@@ -66,7 +66,7 @@ invitation; the thank-you shows a "look out for the confirm email" line instead.
 - Subject: Your sign-up didn't go through (our fault!)
 - Preview text: A glitch on our end. One click to finish joining, or ignore this and we won't email again.
 
-## brevo-resource-declined.html (built 28 Dec 2026, not yet in Brevo)
+## brevo-resource-declined.html (Brevo template #8, live since 28 Dec 2026)
 
 - Sent by: the tfp-admin-api worker (`BREVO_DECLINED_TEMPLATE_ID`, Brevo
   transactional) when an admin rejects a website submission in the Review
