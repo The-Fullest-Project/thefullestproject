@@ -463,12 +463,12 @@
     "field": "website"
   },
   "3cf024c3ee2e": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:15:23.424Z",
     "url": "https://www.indianadisabilityrights.org",
     "kind": "resource",
-    "note": "Connection reset from two networks. Open it in your browser.",
+    "applied": "removed",
     "name": "Indiana Disability Rights",
     "file": "src/_data/resources/states/IN.json",
     "field": "website"
