@@ -660,5 +660,16 @@
     "name": "Illinois ABLE Account",
     "file": "src/_data/resources/states/IL.json",
     "field": "website"
+  },
+  "ffc0a8f23da8": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:10:49.453Z",
+    "url": "https://www.rtpdx.org/",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "Rebuilding Together Portland",
+    "file": "src/_data/resources/states/OR.json",
+    "field": "website"
   }
 }

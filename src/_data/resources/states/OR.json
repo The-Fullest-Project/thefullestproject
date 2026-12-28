@@ -1035,33 +1035,6 @@
     }
   },
   {
-    "name": "Rebuilding Together Portland",
-    "category": [
-      "home-modifications"
-    ],
-    "location": "Oregon",
-    "area": "Portland",
-    "description": "Nonprofit providing free home repairs and accessibility modifications, including ramps, grab bars, and widened doorways for low-income homeowners with disabilities.",
-    "phone": "",
-    "website": "https://www.rtpdx.org/",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "home-modifications",
-      "accessibility",
-      "ramps"
-    ],
-    "source": "https://www.rtpdx.org/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Ride Connection",
     "category": [
       "transportation"
