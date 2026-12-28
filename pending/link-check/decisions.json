@@ -595,12 +595,12 @@
     "field": "website"
   },
   "a63fdf9b5b81": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "handled",
+    "by": "Nicole",
+    "at": "2026-12-28T15:18:14.306Z",
     "url": "https://www.laso.org",
     "kind": "resource",
-    "note": "Secure connection fails from two networks. Open it in your browser.",
+    "note": "Listing edited in full; link is now https://specialolympicsla.org",
     "name": "Special Olympics Louisiana",
     "file": "src/_data/resources/states/LA.json",
     "field": "website"
