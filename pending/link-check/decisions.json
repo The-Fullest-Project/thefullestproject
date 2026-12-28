@@ -638,5 +638,16 @@
     "name": "The Arc of Arkansas",
     "file": "src/_data/resources/states/AR.json",
     "field": "website"
+  },
+  "b0c2eda3f8cc": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:09:21.072Z",
+    "url": "https://www.beaumont.org/services/childrens/pediatric-rehabilitation",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "Beaumont Children's Therapy Services",
+    "file": "src/_data/resources/states/MI.json",
+    "field": "website"
   }
 }

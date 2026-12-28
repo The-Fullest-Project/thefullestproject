@@ -325,32 +325,6 @@
     }
   },
   {
-    "name": "Beaumont Children's Therapy Services",
-    "category": [
-      "therapy",
-      "therapy-speech"
-    ],
-    "location": "Michigan",
-    "area": "Southeast Michigan",
-    "description": "Pediatric occupational, physical, and speech therapy services for children with developmental delays and disabilities.",
-    "phone": "",
-    "website": "https://www.beaumont.org/services/childrens/pediatric-rehabilitation",
-    "address": "",
-    "ageRange": "0-18",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "therapy"
-    ],
-    "source": "https://www.beaumont.org/services/childrens/pediatric-rehabilitation",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "The Arc Detroit",
     "category": [
       "nonprofit",
