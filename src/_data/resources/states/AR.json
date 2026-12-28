@@ -275,31 +275,6 @@
     }
   },
   {
-    "name": "UAMS Developmental Pediatrics",
-    "category": [
-      "medical"
-    ],
-    "location": "Arkansas",
-    "area": "Little Rock",
-    "description": "Developmental and behavioral pediatrics at the University of Arkansas for Medical Sciences, providing comprehensive evaluations and care for children with developmental concerns.",
-    "phone": "501-364-1100",
-    "website": "https://www.uams.edu/pediatrics/",
-    "address": "",
-    "ageRange": "0-21",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "medical"
-    ],
-    "source": "https://www.uams.edu/pediatrics/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Easter Seals Arkansas Pediatric Therapy",
     "category": [
       "therapy",

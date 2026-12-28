@@ -618,12 +618,12 @@
     "field": "website"
   },
   "d74a6e733823": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:27:03.785Z",
     "url": "https://www.uams.edu/pediatrics/",
     "kind": "resource",
-    "note": "Forwards to pediatrics.uams.edu, whose certificate has expired, so browsers show a warning. Open it in your browser.",
+    "applied": "removed",
     "name": "UAMS Developmental Pediatrics",
     "file": "src/_data/resources/states/AR.json",
     "field": "website"
