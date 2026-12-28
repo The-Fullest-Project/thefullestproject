@@ -1801,5 +1801,40 @@
       "source": "https://www.wbur.org/news/2026/12/21/tinkerhaus-adapted-toys-children-disabilities-play?fbclid=IwY2xjawWevHBleHRuA2FlbQIxMABwZG9mBWJyaWQRMWJtR0d4NXZoMElOTVAwY2ZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfg_RRkvzY5c9TGVncdGfTQzkMQobHURq8dpEhphlvOWQopZQogxVaquuLbv0_aem_eZAIAdgH1iFBbqDdbqOX4w&utm_campaign=mrf-facebook-wbur&utm_source=facebook&utm_medium=social&mrfcid=202612216b2924c3ddc1230a1c9a14bb",
       "lastScraped": "2026-12-28"
     }
+  },
+  {
+    "id": "sub-20261228-7bc22c99",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-28T05:06:17.601Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "ABC Data Sheet",
+      "category": [
+        "apps"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "ABC Data Sheet is an online recording tool for parents, caregivers and special-education teachers. It helps adults log what happened before a behavior, the behavior itself and what happened afterward, so they can review patterns and share organized observations with their support team. Basic recording, printing and CSV export work without an account; optional paid reporting features are available. This is a record-keeping aid, not diagnosis or treatment advice. Suggested by the ABC Data Sheet team.",
+      "phone": "",
+      "email": "",
+      "website": "https://abcdatasheet.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "behavior chart",
+        "abc data",
+        "behavior tracking",
+        "antecedent"
+      ],
+      "source": "https://abcdatasheet.com/",
+      "lastScraped": "2026-12-28"
+    }
   }
 ]
