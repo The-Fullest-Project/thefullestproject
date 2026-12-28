@@ -46,6 +46,8 @@ import { handleDraft } from "./draft.js";
  *   BREVO_LIST_ID             — numeric id of the "TFP Community" list
  *   BREVO_THANKYOU_TEMPLATE_ID — transactional template for submitter thank-you
  *   BREVO_DOI_TEMPLATE_ID     — double-opt-in confirmation template
+ *   BREVO_DECLINED_TEMPLATE_ID — transactional "we couldn't add it" email, sent
+ *                               only when the admin ticks "Email the submitter" on Reject
  *   BREVO_APPROVED_TEMPLATE_ID — transactional template emailed to a submitter
  *                                when their submission is approved (no-op if unset)
  *
@@ -178,7 +180,7 @@ export default {
         return cors(env, await handleApprove(await request.json(), env, auth, ctx));
       }
       if (request.method === "POST" && path === "/reject") {
-        return cors(env, await handleReject(await request.json(), env, auth));
+        return cors(env, await handleReject(await request.json(), env, auth, ctx));
       }
       if (request.method === "POST" && path === "/bulk-import") {
         return cors(env, await handleBulkImport(await request.json(), env, auth));
@@ -618,15 +620,23 @@ async function handleApprove(body, env, auth, ctx) {
 
 // ─── Admin: reject ───────────────────────────────────────────────────────────
 
-async function handleReject(body, env, auth) {
+async function handleReject(body, env, auth, ctx) {
   const selection = await resolveSelection(body, env);
+  // Optional per-item email to the submitter: items[i].notify + items[i].reason.
+  const declineNotes = new Map();
+  for (const it of Array.isArray(body.items) ? body.items : []) {
+    if (it && it.id && it.notify === true) {
+      declineNotes.set(it.id, String(it.reason || "").trim().slice(0, 800));
+    }
+  }
+  const rejectedSubmissions = [];
   if (selection.error) return selection.error;
   const { byFile } = selection;
   const block = body.block !== false; // default: blocklist scraped items
 
   const rejected = [], blocked = [], failed = [];
   const result = await commitWithRetry(env, async () => {
-    rejected.length = 0; blocked.length = 0; failed.length = 0;
+    rejected.length = 0; blocked.length = 0; failed.length = 0; rejectedSubmissions.length = 0;
     const changes = new Map();
 
     const blocklistFile = await readRepoFile(env, BLOCKLIST_PATH);
@@ -642,6 +652,10 @@ async function handleReject(body, env, auth) {
         if (!wanted.has(envl.id)) { remaining.push(envl); continue; }
         wanted.delete(envl.id);
         rejected.push(envl.id);
+        if (envl.type === "submission") {
+          const p = envl.payload || {};
+          rejectedSubmissions.push({ id: envl.id, name: p.name || "", reason: declineNotes.get(envl.id), notify: declineNotes.has(envl.id) });
+        }
 
         if (block && envl.origin?.type === "scraper") {
           const p = envl.payload || {};
@@ -666,7 +680,16 @@ async function handleReject(body, env, auth) {
   }, () => `Reject ${rejected.length} item(s) via admin portal (by ${auth.actor})`);
 
   if (result.error) return result.error;
-  return json({ rejected, blocked, failed, commitSha: result.sha });
+
+  // Email submitters who were asked to be told (best-effort, off the response
+  // path). Every rejected submission's stored email is deleted either way.
+  let emailed = 0;
+  if (env.SUBMITTER_EMAILS && rejectedSubmissions.length) {
+    emailed = rejectedSubmissions.filter(r => r.notify).length;
+    const work = notifyDeclinedSubmitters(rejectedSubmissions, env);
+    if (ctx) ctx.waitUntil(work); else await work;
+  }
+  return json({ rejected, blocked, failed, emailRequested: emailed, emailTemplateSet: !!env.BREVO_DECLINED_TEMPLATE_ID, commitSha: result.sha });
 }
 
 // ─── Admin: bulk import ──────────────────────────────────────────────────────
@@ -1022,6 +1045,39 @@ function resourceUrl(category, name) {
   const slug = /^[a-z0-9-]+$/.test(category || "") ? category : "";
   if (!slug) return base;
   return `${base}${slug}/` + (name ? `?q=${encodeURIComponent(name)}` : "");
+}
+
+/** After an admin rejects website submissions: for those marked notify, email
+ *  the submitter a kind "we couldn't add it" note with the admin's reason
+ *  (template copy: email-templates/brevo-resource-declined.html). The stored
+ *  address is deleted for every rejected submission, emailed or not. */
+async function notifyDeclinedSubmitters(items, env) {
+  for (const it of items) {
+    try {
+      const stored = await env.SUBMITTER_EMAILS.get(it.id);
+      if (!stored) continue;
+      if (it.notify && brevoConfigured(env) && env.BREVO_DECLINED_TEMPLATE_ID) {
+        let email = stored, firstName = "", optedIn = false;
+        if (stored.startsWith("{")) {
+          try { ({ email = "", firstName = "", optedIn = false } = JSON.parse(stored)); } catch (_) { email = ""; }
+        }
+        if (email) {
+          const params = { RESOURCE_NAME: it.name || "your resource", OPTED_IN: optedIn ? "yes" : "no" };
+          if (it.reason) params.REASON = it.reason;
+          if (firstName) params.FIRSTNAME = firstName;
+          const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+            method: "POST",
+            headers: brevoHeaders(env),
+            body: JSON.stringify({ to: [{ email }], templateId: parseInt(env.BREVO_DECLINED_TEMPLATE_ID, 10), params })
+          });
+          if (!res.ok) console.log("decline email failed for", it.id, res.status);
+        }
+      }
+      await env.SUBMITTER_EMAILS.delete(it.id);
+    } catch (err) {
+      console.log("decline email failed for", it.id, err.message);
+    }
+  }
 }
 
 /** "Your resource is now live" email (template copy: email-templates/

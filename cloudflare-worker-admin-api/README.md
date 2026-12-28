@@ -12,7 +12,7 @@ worker in `../cloudflare-worker/`.
 | `POST /newsletter` | public | Newsletter signup → Brevo double-opt-in + Formspree forward |
 | `GET /pending` | admin | All pending envelopes across `pending/` |
 | `POST /approve` | admin | `{items:[{id, file, payload?}]}` or `{all:true, type?}` — moves payloads into live data in ONE atomic commit |
-| `POST /reject` | admin | `{items:[{id, file}], block?:true}` — removes envelopes; blocklists scraper-origin items |
+| `POST /reject` | admin | `{items:[{id, file, notify?, reason?}], block?:true}` — removes envelopes; blocklists scraper-origin items. For a submission with `notify:true`, emails the submitter the "we couldn't add it" Brevo template (`BREVO_DECLINED_TEMPLATE_ID`) with `reason` as `REASON`. The stored submitter email is deleted for every rejected submission. Test: `node test-decline-email.mjs` |
 | `POST /bulk-import` | admin | `{items:[resource fields], detail?, publish?:false}` — queue (default) or direct-publish |
 | `GET /emails` | admin | Brevo contacts proxy (read-only; API key never reaches the browser) |
 | `GET /link-check` | admin | Monthly link-check report (`pending/link-check/latest.json`) + recorded decisions + the people list |

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the resource you shared</title>
+</head>
+<body style="margin:0; padding:0; background-color:#F6EFDC;">
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all;">Thank you for thinking of other families. Here's what happened with your suggestion.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6EFDC;">
+  <tr>
+    <td align="center" style="padding:32px 16px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px; background-color:#ffffff; border-radius:16px;">
+        <tr>
+          <td align="center" style="padding:32px 32px 8px 32px;">
+            <a href="https://thefullestproject.org/"><img src="https://thefullestproject.org/images/logo.png" width="170" alt="The Fullest Project" style="display:block; border:0; width:170px; height:auto;"></a>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 40px 0 40px; font-family:'Open Sans', Arial, sans-serif; font-size:16px; line-height:1.6; color:#333333;">
+            <h1 style="margin:0 0 16px 0; font-family:'Nunito', Arial, sans-serif; font-size:26px; line-height:1.3; color:#3A668C; text-align:center;">Thank you for sharing</h1>
+            <p style="margin:0 0 16px 0;">Hi {{ params.FIRSTNAME | default : "there" }},</p>
+            <p style="margin:0 0 16px 0;">Thank you for suggesting <strong>{{ params.RESOURCE_NAME | default : "a resource" }}</strong> for The Fullest Project directory. We read every suggestion carefully, and this time we weren't able to add it.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:0 40px 0 40px; font-family:'Open Sans', Arial, sans-serif; font-size:16px; line-height:1.6; color:#333333;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FCF8EE; border-radius:12px;">
+              <tr>
+                <td style="padding:20px 24px; font-size:15px; line-height:1.6;">
+                  <p style="margin:0 0 8px 0; font-family:'Nunito', Arial, sans-serif; font-size:17px; font-weight:bold; color:#3A668C;">Why</p>
+                  <p style="margin:0; white-space:pre-line;">{{ params.REASON | default : "It didn't quite fit what our directory covers right now." }}</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:24px 40px 0 40px; font-family:'Open Sans', Arial, sans-serif; font-size:16px; line-height:1.6; color:#333333;">
+            <p style="margin:0 0 16px 0;">If we've got something wrong, or you have more details, just hit reply. We'd be glad to take another look.</p>
+            <p style="margin:0 0 16px 0;">And please don't let this stop you. The best resources on our site came from families like yours. If you know another one, <a href="https://thefullestproject.org/submit-resource/" style="color:#D77E5E; font-weight:bold;">share it here</a>.</p>
+            <p style="margin:0 0 4px 0;">With gratitude,</p>
+            <p style="margin:0 0 28px 0; font-family:'Nunito', Arial, sans-serif; font-size:18px; font-weight:bold; color:#D77E5E;">Nicole &amp; Erin</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:20px 40px 32px 40px; border-top:1px solid #F6EFDC; font-family:'Open Sans', Arial, sans-serif; font-size:13px; line-height:1.5; color:#777777;">
+            <p style="margin:0;">You're getting this email because you submitted a resource at thefullestproject.org. This is a one-time note about that suggestion.</p>
+          </td>
+        </tr>
+      </table>
+      <p style="margin:16px 0 0 0; font-family:'Open Sans', Arial, sans-serif; font-size:12px; color:#777777;">The Fullest Project · <a href="https://thefullestproject.org/" style="color:#777777;">thefullestproject.org</a></p>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

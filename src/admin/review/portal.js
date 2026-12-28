@@ -202,6 +202,10 @@
           origin: { type: 'quick-submit', detail: 'bookmarklet', submittedAt: '2026-06-11T10:00:00Z' },
           targetFile: 'src/_data/resources/states/VA.json',
           payload: { name: 'Example Respite House', category: ['respite'], location: 'Virginia', description: 'Weekend respite care for families.', website: 'https://example.org', phone: '', source: 'https://example.org', lastScraped: '2026-06-11' } },
+        { id: 'sub-20260613-cccc3333', type: 'submission', status: 'pending', file: 'pending/submissions.json',
+          origin: { type: 'submission', detail: 'submit-resource-form', submittedAt: '2026-06-13T09:00:00Z' },
+          targetFile: 'src/_data/resources/states/VA.json',
+          payload: { name: 'Example Family Camp', category: ['camps'], location: 'Virginia', description: 'Summer camp suggested by a parent.', website: 'https://camp.example.org', phone: '', source: 'https://camp.example.org', lastScraped: '2026-06-13' } },
         { id: 'res-20260612-bbbb2222', type: 'resource', status: 'pending', file: 'pending/scraped/2026-06-12-resources.json',
           origin: { type: 'scraper', detail: 'national_resources', submittedAt: '2026-06-12T00:01:00Z' },
           targetFile: 'src/_data/resources/national.json',
@@ -613,8 +617,17 @@
       actOnItem(card, item, 'approve', collectEdits(editWrap, item),
         newsletterCheck ? newsletterCheck.checked : false);
     });
+    var declineWrap = el('div');
     rejectBtn.addEventListener('click', function() {
       var label = p.name || p.title || item.id;
+      // Website submissions: ask for a reason that can go to the submitter.
+      if (item.type === 'submission' && item.origin && item.origin.type === 'submission') {
+        if (declineWrap.firstChild) { clear(declineWrap); return; }
+        declineWrap.appendChild(buildDeclinePanel(label, function(notify, reason) {
+          actOnItem(card, item, 'reject', null, false, { notify: notify, reason: reason });
+        }, function() { clear(declineWrap); }));
+        return;
+      }
       if (!confirm('Reject "' + label + '"?' + (item.origin && item.origin.type === 'scraper'
         ? '\n\nScraped items are also blocklisted so they never come back.' : ''))) return;
       actOnItem(card, item, 'reject', null, false);
@@ -633,6 +646,7 @@
     actions.appendChild(approveBtn);
     actions.appendChild(rejectBtn);
     card.appendChild(actions);
+    card.appendChild(declineWrap);
 
     // Scraped items usually arrive with no description — open the edit form
     // right away and flag the empty field so it's obvious it needs filling.
@@ -919,13 +933,89 @@
     return payload;
   }
 
-  function actOnItem(card, item, action, editedPayload, newsletterFlag) {
+  var DECLINE_REASONS = [
+    ['duplicate', 'Already in the directory', "It's already listed in our directory, so families can already find it there."],
+    ['scope', 'Outside what we list', "It's outside what our directory covers. We focus on programs and services for families caring for someone with a disability."],
+    ['details', "Couldn't confirm details", "We couldn't confirm enough details about it, such as a working website or contact information. If you can send us a link, we'd be glad to take another look."],
+    ['closed', 'No longer running', "As far as we can tell, it's no longer running."],
+    ['other', 'Other (write your own)', '']
+  ];
+
+  /** Reject panel for website submissions: pick or write a reason, and choose
+   *  whether the submitter gets the "we couldn't add it" email with it. */
+  function buildDeclinePanel(label, onReject, onCancel) {
+    var box = el('div', 'mt-3 p-4 rounded-lg border');
+    box.style.borderColor = 'var(--color-error)';
+    box.appendChild(el('p', 'font-semibold mb-2', 'Reject "' + label + '"'));
+
+    var selLabel = el('label', 'block text-sm font-semibold mb-1', 'Reason');
+    var sel = el('select', 'filter-select w-full');
+    sel.id = 'decline-reason-' + Math.random().toString(36).slice(2, 8);
+    selLabel.htmlFor = sel.id;
+    DECLINE_REASONS.forEach(function(r) {
+      var o = el('option', '', r[1]); o.value = r[0]; sel.appendChild(o);
+    });
+    box.appendChild(selLabel);
+    box.appendChild(sel);
+
+    var txtLabel = el('label', 'block text-sm font-semibold mt-3 mb-1', 'What the email will say (you can change it)');
+    var txt = el('textarea', 'form-input w-full');
+    txt.rows = 3;
+    txt.id = sel.id + '-text';
+    txtLabel.htmlFor = txt.id;
+    txt.value = DECLINE_REASONS[0][2];
+    sel.addEventListener('change', function() {
+      var r = DECLINE_REASONS.find(function(x) { return x[0] === sel.value; });
+      txt.value = r ? r[2] : '';
+      if (sel.value === 'other') txt.focus();
+    });
+    box.appendChild(txtLabel);
+    box.appendChild(txt);
+
+    var notifyWrap = el('label', 'mt-3 flex items-center gap-2 text-sm cursor-pointer');
+    var notify = el('input');
+    notify.type = 'checkbox';
+    notify.checked = true;
+    notify.style.width = '18px';
+    notify.style.height = '18px';
+    notifyWrap.appendChild(notify);
+    notifyWrap.appendChild(el('span', 'font-semibold', 'Email the submitter (if they left an email)'));
+    box.appendChild(notifyWrap);
+    var hint = el('p', 'text-xs mt-1', 'Untick for spam or test submissions.');
+    hint.style.color = 'var(--color-text-light)';
+    box.appendChild(hint);
+
+    var row = el('div', 'mt-3 flex gap-2 flex-wrap');
+    var go = el('button', 'text-sm px-4 py-2 rounded-lg font-semibold text-white', 'Reject');
+    go.style.background = 'var(--color-error)';
+    var cancel = el('button', 'text-sm px-4 py-2 rounded-lg font-semibold border', 'Cancel');
+    [go, cancel].forEach(function(b) { b.type = 'button'; b.style.minHeight = '44px'; });
+    function syncLabel() { go.textContent = notify.checked ? 'Reject and email' : 'Reject without email'; }
+    notify.addEventListener('change', syncLabel);
+    syncLabel();
+    go.addEventListener('click', function() {
+      var reason = txt.value.trim();
+      if (notify.checked && !reason) { toast('Write a reason for the email, or untick "Email the submitter".', true); txt.focus(); return; }
+      onReject(notify.checked, reason);
+    });
+    cancel.addEventListener('click', onCancel);
+    row.appendChild(go);
+    row.appendChild(cancel);
+    box.appendChild(row);
+    return box;
+  }
+
+  function actOnItem(card, item, action, editedPayload, newsletterFlag, decline) {
     card.style.opacity = '0.5';
     card.querySelectorAll('button').forEach(function(b) { b.disabled = true; });
 
     var body = { items: [{ id: item.id, file: item.file }] };
     if (editedPayload) body.items[0].payload = editedPayload;
     if (newsletterFlag && action === 'approve') body.items[0].newsletterFlag = true;
+    if (decline && action === 'reject' && decline.notify) {
+      body.items[0].notify = true;
+      body.items[0].reason = decline.reason;
+    }
 
     apiFetch('/' + action, { method: 'POST', body: JSON.stringify(body) }).then(function(data) {
       var failure = (data.failed || []).find(function(f) { return f.id === item.id; });
@@ -939,7 +1029,12 @@
         ? (newsletterFlag
             ? 'Approved and flagged for the newsletter — see the Newsletter tab.'
             : 'Approved — live on the site in a few minutes.')
-        : 'Rejected' + ((data.blocked || []).length ? ' and blocklisted.' : '.'));
+        : 'Rejected' + ((data.blocked || []).length ? ' and blocklisted.' : '.') +
+          (decline && decline.notify
+            ? (data.emailTemplateSet !== true && !data.mock
+                ? ' No email sent: the “couldn’t add it” Brevo template isn’t set up yet.'
+                : ' The submitter will get an email, if they left one.')
+            : ''));
     }).catch(function(err) {
       if (err.message === 'Signed out') return;
       card.style.opacity = '';

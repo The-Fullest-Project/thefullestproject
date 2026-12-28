@@ -65,3 +65,15 @@ invitation; the thank-you shows a "look out for the confirm email" line instead.
   website sign-up box (`/#footer-email`) so they go through the normal double opt-in.
 - Subject: Your sign-up didn't go through (our fault!)
 - Preview text: A glitch on our end. One click to finish joining, or ignore this and we won't email again.
+
+## brevo-resource-declined.html (built 28 Dec 2026, not yet in Brevo)
+
+- Sent by: the tfp-admin-api worker (`BREVO_DECLINED_TEMPLATE_ID`, Brevo
+  transactional) when an admin rejects a website submission in the Review
+  Queue with "Email the submitter" ticked. Only submitters who left an email
+  (stored in `SUBMITTER_EMAILS`) get it.
+- Subject: About {{ params.RESOURCE_NAME | default : "the resource you shared" }}
+- Preview text: Thank you for thinking of other families. Here's what happened with your suggestion.
+- Params from the worker: `RESOURCE_NAME`, `REASON` (the text the admin
+  picked or wrote in the Reject panel), `FIRSTNAME` (may be missing; falls
+  back to "there"), `OPTED_IN` (unused here). `REASON` has a fallback too.
