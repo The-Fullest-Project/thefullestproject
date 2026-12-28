@@ -50,31 +50,6 @@
     }
   },
   {
-    "name": "The Arc of Arkansas",
-    "category": [
-      "nonprofit"
-    ],
-    "location": "Arkansas",
-    "area": "",
-    "description": "Statewide nonprofit advocating for and with people with intellectual and developmental disabilities, providing resources and community support.",
-    "phone": "501-375-7770",
-    "website": "https://www.arcark.org",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "nonprofit"
-    ],
-    "source": "https://www.arcark.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Special Olympics Arkansas",
     "category": [
       "sports"

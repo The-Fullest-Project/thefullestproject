@@ -627,5 +627,16 @@
     "name": "UAMS Developmental Pediatrics",
     "file": "src/_data/resources/states/AR.json",
     "field": "website"
+  },
+  "1d083961cd13": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:08:33.021Z",
+    "url": "https://www.arcark.org",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "The Arc of Arkansas",
+    "file": "src/_data/resources/states/AR.json",
+    "field": "website"
   }
 }
