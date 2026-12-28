@@ -387,12 +387,12 @@
     "note": "Opens normally; the site only turns away our checker."
   },
   "8d5cb26bd205": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:12:07.688Z",
     "url": "https://brightbeats.org",
     "kind": "resource",
-    "note": "Connection drops from two different networks. Open it in your browser: if it works, choose Link is fine.",
+    "applied": "removed",
     "name": "Bright Beats Interactive Music",
     "file": "src/_data/resources/states/VA.json",
     "field": "website"

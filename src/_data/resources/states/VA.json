@@ -5907,34 +5907,6 @@
     }
   },
   {
-    "name": "Bright Beats Interactive Music",
-    "category": [
-      "recreation"
-    ],
-    "location": "Virginia",
-    "area": "Northern Virginia",
-    "description": "Free interactive music sessions for children of all abilities. Inclusive music programming in Northern Virginia.",
-    "phone": "",
-    "website": "https://brightbeats.org",
-    "address": "",
-    "ageRange": "Children",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "music",
-      "inclusive",
-      "free",
-      "children"
-    ],
-    "source": "https://thearcofnova.org/resources/business-directory/",
-    "lastScraped": "2026-03-10",
-    "dateAdded": "2026-03-10",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Interplay Orchestra",
     "category": [
       "recreation"
