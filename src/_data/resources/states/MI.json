@@ -100,31 +100,6 @@
     }
   },
   {
-    "name": "Michigan Protection and Advocacy Service (MPAS)",
-    "category": [
-      "legal"
-    ],
-    "location": "Michigan",
-    "area": "",
-    "description": "Michigan's designated protection and advocacy organization providing legal services and advocacy for people with disabilities.",
-    "phone": "800-288-5923",
-    "website": "https://www.mpas.org",
-    "address": "4095 Legacy Pkwy., Suite 500, Lansing, MI 48911",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "legal"
-    ],
-    "source": "https://www.mpas.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Michigan Assistive Technology Program (MATP)",
     "category": [
       "assistive-tech"
