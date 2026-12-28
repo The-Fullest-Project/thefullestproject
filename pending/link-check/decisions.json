@@ -474,12 +474,12 @@
     "field": "website"
   },
   "556c260499bd": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:16:18.610Z",
     "url": "https://www.iowafamilysupport.org/early-access",
     "kind": "resource",
-    "note": "Refuses connections from two networks. Open it in your browser.",
+    "applied": "removed",
     "name": "Iowa Early ACCESS",
     "file": "src/_data/resources/states/IA.json",
     "field": "website"

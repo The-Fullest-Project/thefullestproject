@@ -25,31 +25,6 @@
     }
   },
   {
-    "name": "Iowa Early ACCESS",
-    "category": [
-      "early-intervention"
-    ],
-    "location": "Iowa",
-    "area": "",
-    "description": "Iowa's early intervention system providing services for infants and toddlers from birth to age 3 with developmental delays.",
-    "phone": "888-425-4371",
-    "website": "https://www.iowafamilysupport.org/early-access",
-    "address": "",
-    "ageRange": "0-3",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "early-intervention"
-    ],
-    "source": "https://www.iowafamilysupport.org/early-access",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Special Olympics Iowa",
     "category": [
       "sports"
