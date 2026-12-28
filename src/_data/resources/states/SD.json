@@ -223,30 +223,5 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
-  },
-  {
-    "name": "Sioux Wheelers Adaptive Sports",
-    "category": [
-      "sports"
-    ],
-    "location": "South Dakota",
-    "area": "Sioux Falls",
-    "description": "Nonprofit providing adaptive sports opportunities for youth and adults with physical disabilities, including wheelchair basketball and other competitive and recreational sports.",
-    "phone": "605-351-5573",
-    "website": "https://www.siouxwheelers.com",
-    "address": "800 E. I-90 Lane, Sioux Falls, SD 57104",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "sports"
-    ],
-    "source": "https://www.siouxwheelers.com",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
   }
 ]

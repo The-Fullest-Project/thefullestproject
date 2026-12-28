@@ -562,12 +562,12 @@
     "field": "website"
   },
   "22467ba68b65": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:19:16.898Z",
     "url": "https://www.siouxwheelers.com",
     "kind": "resource",
-    "note": "Connection reset from two networks. Open it in your browser.",
+    "applied": "removed",
     "name": "Sioux Wheelers Adaptive Sports",
     "file": "src/_data/resources/states/SD.json",
     "field": "website"
