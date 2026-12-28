@@ -300,32 +300,6 @@
     }
   },
   {
-    "name": "Cardinal Hill Rehabilitation Hospital Pediatric Therapy",
-    "category": [
-      "therapy",
-      "therapy-speech"
-    ],
-    "location": "Kentucky",
-    "area": "Lexington",
-    "description": "Pediatric rehabilitation and therapy services including physical, occupational, and speech therapy for children with disabilities.",
-    "phone": "859-254-5701",
-    "website": "https://www.cardinalhill.org",
-    "address": "",
-    "ageRange": "0-18",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "therapy"
-    ],
-    "source": "https://www.cardinalhill.org",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Kentucky Office of Vocational Rehabilitation - Employment",
     "category": [
       "employment"

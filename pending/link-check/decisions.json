@@ -420,12 +420,12 @@
     "field": "website"
   },
   "2c279f34e34f": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:13:16.410Z",
     "url": "https://www.cardinalhill.org",
     "kind": "resource",
-    "note": "Address now serves another company's certificate (default.3fecta.co), so browsers show a warning. Hospital is now Encompass Health Cardinal Hill; probably needs a new link.",
+    "applied": "removed",
     "name": "Cardinal Hill Rehabilitation Hospital Pediatric Therapy",
     "file": "src/_data/resources/states/KY.json",
     "field": "website"
