@@ -409,12 +409,12 @@
     "field": "website"
   },
   "028a8b2977bf": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:13:00.292Z",
     "url": "https://www.keshet.org/camp-red-leaf",
     "kind": "resource",
-    "note": "Secure connection fails from two networks. Open it in your browser.",
+    "applied": "removed",
     "name": "Camp Red Leaf",
     "file": "src/_data/resources/states/IL.json",
     "field": "website"

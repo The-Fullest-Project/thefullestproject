@@ -275,31 +275,6 @@
     }
   },
   {
-    "name": "Camp Red Leaf",
-    "category": [
-      "camps"
-    ],
-    "location": "Illinois",
-    "area": "Ingleside",
-    "description": "Residential summer camp for children and adults with developmental disabilities offering outdoor recreation and social activities.",
-    "phone": "847-945-4644",
-    "website": "https://www.keshet.org/camp-red-leaf",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "",
-    "tags": [
-      "camps"
-    ],
-    "source": "https://www.keshet.org/camp-red-leaf",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "Family Resource Center on Disabilities",
     "category": [
       "community"
