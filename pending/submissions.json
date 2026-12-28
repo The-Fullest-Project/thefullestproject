@@ -1981,35 +1981,5 @@
       "lastScraped": "2026-12-28"
     },
     "reviewNote": "Relevant: replaces the Camp Red Leaf listing, which mixed up two organizations. Keshet's overnight camp page. Check ages, camp locations and cost on the page before approving."
-  },
-  {
-    "id": "sub-20261228-80e74227",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "quick-submit",
-      "detail": "bookmarklet",
-      "submittedAt": "2026-12-28T17:06:53.042Z"
-    },
-    "targetFile": "src/_data/resources/national.json",
-    "payload": {
-      "name": "Safety Beds for Special Needs | The Safety Sleeper®",
-      "category": [
-        "clothing"
-      ],
-      "location": "National",
-      "area": "",
-      "description": "test",
-      "phone": "",
-      "email": "",
-      "website": "https://safetysleeper.com/",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [],
-      "source": "https://safetysleeper.com/",
-      "lastScraped": "2026-12-28"
-    }
   }
 ]
