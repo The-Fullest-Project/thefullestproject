@@ -1,30 +1,5 @@
 [
   {
-    "name": "Nevada Early Intervention Services (NEIS)",
-    "category": [
-      "early-intervention"
-    ],
-    "location": "Nevada",
-    "area": "",
-    "description": "Provides services to children birth until age three with developmental delays or disabilities and their families. Services include developmental specialists, speech therapy, physical and occupational therapy, vision support, assistive technology, and autism screening in familiar settings across all 17 Nevada counties.",
-    "phone": "",
-    "website": "https://dhhs.nv.gov/programs/idea/early_intervention_programs/",
-    "address": "",
-    "ageRange": "Birth to 3",
-    "disabilityTypes": [],
-    "cost": "Free",
-    "tags": [
-      "early-intervention"
-    ],
-    "source": "https://dhhs.nv.gov/programs/idea/early_intervention_programs/",
-    "lastScraped": "2026-03-06",
-    "dateAdded": "2026-03-06",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "The Arc of Nevada",
     "category": [
       "nonprofit"
