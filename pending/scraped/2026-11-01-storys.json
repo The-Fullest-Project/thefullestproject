@@ -229,26 +229,5 @@
     },
     "keep": true,
     "reviewNote": "Relevant: US disability rights policy affecting community-based services"
-  },
-  {
-    "id": "sty-20261101-813b8f3d",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.288063+00:00"
-    },
-    "payload": {
-      "title": "2026 Volunteer Guide: Check out 10 organizations in Cypress, Cy-Fair-Jersey Village - Community Impact Newspaper",
-      "sourceName": "Community Impact Newspaper",
-      "sourceUrl": "https://communityimpact.com/cypress/business/2026-volunteer-guide-check-out-10-organizations-in-cypress-cy-fair-jersey-village/",
-      "excerpt": "A guide to 10 nonprofits seeking volunteers in the Cypress and Cy-Fair-Jersey Village area of Houston, including Reach Unlimited and The Living Legacy Center, which serve people with disabilities.",
-      "category": "Story",
-      "date": "2026-10-30",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Maybe relevant: Local volunteer guide; two of ten groups serve people with disabilities"
   }
 ]
