@@ -1981,5 +1981,42 @@
       "lastScraped": "2026-12-28"
     },
     "reviewNote": "Relevant: replaces the Camp Red Leaf listing, which mixed up two organizations. Keshet's overnight camp page. Check ages, camp locations and cost on the page before approving."
+  },
+  {
+    "id": "sub-20261228-29e8b260",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet",
+      "submittedAt": "2026-12-28T16:13:09.034Z"
+    },
+    "targetFile": "src/_data/resources/states/VA.json",
+    "payload": {
+      "name": "Community Engagement Services in Virginia | Gloria Care Haven",
+      "category": [
+        "community"
+      ],
+      "location": "Virginia",
+      "area": "Northern Virginia",
+      "description": "Gloria Care Haven provides person-centered Community Engagement services that help individuals with developmental disabilities build independence, meaningful relationships, and stronger connections within their communities.",
+      "phone": "",
+      "email": "",
+      "website": "https://gloriacarehaven.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "transportation",
+        "community participation",
+        "recreation and leisure",
+        "social development",
+        "independent-living",
+        "community exploration"
+      ],
+      "source": "https://gloriacarehaven.com/",
+      "lastScraped": "2026-12-28"
+    }
   }
 ]
