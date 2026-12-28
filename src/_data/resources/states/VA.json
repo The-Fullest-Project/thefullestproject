@@ -4639,7 +4639,7 @@
     "area": "Statewide",
     "description": "State agency promoting full participation of people with disabilities in Virginia through advocacy, policy development, grant-making, and public awareness initiatives.",
     "phone": "(800) 846-4464",
-    "website": "https://www.vaboard.org/",
+    "website": "https://vbpd.virginia.gov/",
     "address": "1100 Bank Street, 7th Floor, Richmond, VA 23219",
     "ageRange": "",
     "disabilityTypes": [],
@@ -4650,7 +4650,7 @@
       "policy",
       "grants"
     ],
-    "source": "https://www.vaboard.org/",
+    "source": "https://vbpd.virginia.gov/",
     "lastScraped": "2026-03-09",
     "dateAdded": "2026-03-09",
     "origin": {

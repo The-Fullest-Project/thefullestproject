@@ -607,12 +607,13 @@
     "field": "website"
   },
   "4a1d1973ece8": {
-    "decision": "research",
-    "by": "Claude",
-    "at": "2026-12-12T19:46:07Z",
+    "decision": "fixed",
+    "by": "Nicole",
+    "at": "2026-12-28T15:27:30.633Z",
     "url": "https://www.vaboard.org/",
     "kind": "resource",
-    "note": "Refuses connections from two networks. Open it in your browser.",
+    "newUrl": "https://vbpd.virginia.gov/",
+    "applied": "updated",
     "name": "Virginia Board for People with Disabilities (VBPD)",
     "file": "src/_data/resources/states/VA.json",
     "field": "website"
