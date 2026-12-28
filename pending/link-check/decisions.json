@@ -682,5 +682,16 @@
     "name": "The Arc of the District of Columbia",
     "file": "src/_data/resources/states/DC.json",
     "field": "website"
+  },
+  "db691535f685": {
+    "decision": "remove",
+    "by": "Nicole",
+    "at": "2026-12-28T15:11:04.991Z",
+    "url": "https://vatransportationhealthcare.com",
+    "kind": "resource",
+    "applied": "removed",
+    "name": "VA Transportation Healthcare",
+    "file": "src/_data/resources/states/VA.json",
+    "field": "website"
   }
 }

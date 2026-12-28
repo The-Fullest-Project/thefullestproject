@@ -6019,33 +6019,6 @@
     }
   },
   {
-    "name": "VA Transportation Healthcare",
-    "category": [
-      "transportation"
-    ],
-    "location": "Virginia",
-    "area": "Northern Virginia",
-    "description": "Non-emergency medical transportation including wheelchair-accessible, stretcher, and ambulatory transport services.",
-    "phone": "(571) 450-1300",
-    "website": "https://vatransportationhealthcare.com",
-    "address": "",
-    "ageRange": "",
-    "disabilityTypes": [],
-    "cost": "Varies",
-    "tags": [
-      "medical transportation",
-      "wheelchair",
-      "non-emergency"
-    ],
-    "source": "https://thearcofnova.org/resources/business-directory/",
-    "lastScraped": "2026-03-10",
-    "dateAdded": "2026-03-10",
-    "origin": {
-      "type": "scraper",
-      "detail": "legacy-backfill"
-    }
-  },
-  {
     "name": "PT Plus Physical Therapy & Wellness Center",
     "category": [
       "therapy"
