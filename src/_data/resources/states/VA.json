@@ -6489,5 +6489,31 @@
       "type": "quick-submit",
       "detail": "bookmarklet"
     }
+  },
+  {
+    "name": "RAE's Home - Supportive Residential Living",
+    "category": [
+      "housing"
+    ],
+    "location": "Virginia",
+    "area": "Richmond, VA",
+    "description": "RAE's Home provides personalized care and a nurturing community for individuals with intellectual and developmental disabilities — fostering independence, joy, and belonging. \n\nA safe, structured home environment with around-the-clock supervision so every resident feels secure and cared for.",
+    "phone": "",
+    "email": "",
+    "website": "https://raeshome.org/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "residential living; supervised residential support"
+    ],
+    "source": "https://raeshome.org/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-28",
+    "origin": {
+      "type": "quick-submit",
+      "detail": "bookmarklet"
+    }
   }
 ]

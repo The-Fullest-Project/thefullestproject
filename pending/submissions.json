@@ -1981,35 +1981,5 @@
       "lastScraped": "2026-12-28"
     },
     "reviewNote": "Relevant: replaces the Camp Red Leaf listing, which mixed up two organizations. Keshet's overnight camp page. Check ages, camp locations and cost on the page before approving."
-  },
-  {
-    "id": "sub-20261228-f0c4f62b",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "quick-submit",
-      "detail": "bookmarklet",
-      "submittedAt": "2026-12-28T16:19:31.422Z"
-    },
-    "targetFile": "src/_data/resources/states/VA.json",
-    "payload": {
-      "name": "RAE's Home - Supportive Residential Living",
-      "category": [
-        "housing"
-      ],
-      "location": "Virginia",
-      "area": "Richmond, VA",
-      "description": "RAE's Home provides personalized care and a nurturing community for individuals with intellectual and developmental disabilities — fostering independence, joy, and belonging. \r\n\r\nA safe, structured home environment with around-the-clock supervision so every resident feels secure and cared for.",
-      "phone": "",
-      "email": "",
-      "website": "https://raeshome.org/",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [],
-      "source": "https://raeshome.org/",
-      "lastScraped": "2026-12-28"
-    }
   }
 ]
