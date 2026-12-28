@@ -649,5 +649,16 @@
     "name": "Beaumont Children's Therapy Services",
     "file": "src/_data/resources/states/MI.json",
     "field": "website"
+  },
+  "84bc9b3e4eed": {
+    "decision": "handled",
+    "by": "Nicole",
+    "at": "2026-12-28T15:10:24.981Z",
+    "url": "https://www.illinoisable.com",
+    "kind": "resource",
+    "note": "Listing edited in full; link is now https://ableupsavings.com",
+    "name": "Illinois ABLE Account",
+    "file": "src/_data/resources/states/IL.json",
+    "field": "website"
   }
 }
