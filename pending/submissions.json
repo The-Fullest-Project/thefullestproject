@@ -2041,5 +2041,35 @@
       "source": "https://clearspoken.tech/practice/listener-card?utm_source=the_fullest_project&utm_medium=resource_directory&utm_campaign=listener_card",
       "lastScraped": "2026-12-28"
     }
+  },
+  {
+    "id": "sub-20261230-deeb3e8a",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2026-12-30T13:31:05.627Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "RUMZENO Guide to Planning a Seated Bathroom Vanity",
+      "category": [
+        "home-modifications"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "A free illustrated guide from RUMZENO, a bathroom cabinetry company, for people who prefer or need to sit at a vanity and caregivers helping them plan a bathroom. Readers can use their own chair, a familiar table and a strip of paper to see how a drawer or apron could reduce thigh clearance. The guide explains which underside measurements to request from a designer. It covers personal fit and makes no accessibility certification claims. The page includes a product link.",
+      "phone": "",
+      "email": "",
+      "website": "https://rumzeno.com/blog/bathroom-vanity-seated-station/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://rumzeno.com/blog/bathroom-vanity-seated-station/",
+      "lastScraped": "2026-12-30"
+    }
   }
 ]
