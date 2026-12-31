@@ -12827,5 +12827,35 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "I Know Autism Fundraising",
+    "category": [
+      "education"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "I Know Autism Fundraising offers seven free discussion starters for families, educators and self-advocates. Read online or print the guide to discuss how to ask for support, include people in group activities and respond to bullying. No registration is needed. Courses and workshops are separate paid options.",
+    "phone": "",
+    "email": "",
+    "website": "https://iknowautismfundraising.com/share-educational-resources/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "autism",
+      "disability inclusion",
+      "discussion guide",
+      "disability education",
+      "free resources"
+    ],
+    "source": "https://iknowautismfundraising.com/share-educational-resources/",
+    "lastScraped": "2026-12-18",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
