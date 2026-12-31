@@ -84,27 +84,6 @@
     "reviewNote": "Maybe relevant: School disability-awareness program; Australia"
   },
   {
-    "id": "sty-20261011-f94099d8",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065458+00:00"
-    },
-    "payload": {
-      "title": "Interabled Couple’s New Pregnancy Video Captures Emotional Milestone Husband Feared His Disability Could Prevent - Bored Panda",
-      "sourceName": "Bored Panda",
-      "sourceUrl": "https://www.boredpanda.com/interabled-couple-squirmy-and-grubs-emotional-pregnancy-video/",
-      "excerpt": "Shane Burcaw, who has spinal muscular atrophy, and his wife Hannah (Squirmy and Grubs) share a video of him feeling their baby kick, and discuss how he plans to take part in parenting when the baby arrives in January 2027.",
-      "category": "News",
-      "date": "2026-10-04",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Disability and parenthood"
-  },
-  {
     "id": "sty-20261011-be733478",
     "type": "story",
     "status": "pending",
