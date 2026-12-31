@@ -42,27 +42,6 @@
     "reviewNote": "Maybe relevant: Inclusive education opinion by a parent; Canadian policy"
   },
   {
-    "id": "sty-20261011-ac52d4a7",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065424+00:00"
-    },
-    "payload": {
-      "title": "Innovation Ambassadors: Daniel Stevens and Matthew Mauriello - University of Delaware",
-      "sourceName": "University of Delaware",
-      "sourceUrl": "https://www.udel.edu/udaily/2026/october/innovation-ambassador-daniel-stevens-matthew-mauriello/",
-      "excerpt": "University of Delaware professors Daniel Stevens and Matthew Mauriello developed uCue, a music device that lets children with autism add or remove sound layers to suit their sensory needs; it is in use at a library and two Delaware schools.",
-      "category": "Story",
-      "date": "2026-10-06",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Assistive music technology for autistic children"
-  },
-  {
     "id": "sty-20261011-e2952394",
     "type": "story",
     "status": "pending",
