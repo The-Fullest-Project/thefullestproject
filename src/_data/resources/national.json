@@ -13157,5 +13157,34 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "ABC Data Sheet",
+    "category": [
+      "apps"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "ABC Data Sheet is an online recording tool for parents, caregivers and special-education teachers. It helps adults log what happened before a behavior, the behavior itself and what happened afterward, so they can review patterns and share organized observations with their support team. Basic recording, printing and CSV export work without an account; optional paid reporting features are available. This is a record-keeping aid, not diagnosis or treatment advice.",
+    "phone": "",
+    "email": "",
+    "website": "https://abcdatasheet.com/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "behavior chart",
+      "abc data",
+      "behavior tracking",
+      "antecedent"
+    ],
+    "source": "https://abcdatasheet.com/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
