@@ -13078,5 +13078,32 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "Medical Missionaries",
+    "category": [
+      "donations"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "Donate supplies: \nMedical equipment – new or gently used and in working condition – such as crutches, walkers, shower chairs, commodes, hospital beds and hospital mattresses\nMedical Supplies – most medical supplies that are in unopened packages are accepted.  Please contact the office for details.",
+    "phone": "",
+    "email": "",
+    "website": "https://www.medicalmissionaries.org/donate-supplies/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "equipment donations",
+      "medical supply donations"
+    ],
+    "source": "https://www.medicalmissionaries.org/donate-supplies/",
+    "lastScraped": "2026-12-11",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
