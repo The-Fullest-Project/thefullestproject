@@ -40,26 +40,6 @@
     "reviewNote": "Maybe relevant: Local disability awards; Australia"
   },
   {
-    "id": "sty-20261208-e468c3ad",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-12-08T05:12:30.322144+00:00"
-    },
-    "payload": {
-      "title": "The Housing Model Every Special Needs Parent Should See | Casa Familia with Miami Autism Dad - Miami’s Community News",
-      "sourceName": "Miami’s Community News",
-      "sourceUrl": "https://communitynewspapers.com/cnewstv/the-housing-model-every-special-needs-parent-should-see-casa-familia-with-miami-autism-dad/",
-      "excerpt": "Miami Autism Dad Victor Antunez interviews leaders of Casa Familia, a 50-unit affordable housing community in Kendall built for adults with intellectual and developmental disabilities, about independent living options for adults who live with parents.",
-      "category": "Story",
-      "date": "2026-12-07",
-      "addedDate": "2026-12-08"
-    },
-    "reviewNote": "Relevant: Housing for adults with IDD; a key caregiver concern"
-  },
-  {
     "id": "sty-20261208-78688592",
     "type": "story",
     "status": "pending",
