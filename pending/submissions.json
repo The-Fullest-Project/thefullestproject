@@ -810,35 +810,5 @@
       "source": "https://rumzeno.com/blog/bathroom-vanity-seated-station/",
       "lastScraped": "2026-12-30"
     }
-  },
-  {
-    "id": "sub-20261231-0cf54229",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "submission",
-      "detail": "submit-resource-form",
-      "submittedAt": "2026-12-31T09:31:12.963Z"
-    },
-    "targetFile": "src/_data/resources/national.json",
-    "payload": {
-      "name": "MobilityAid — Walker and Rollator Doorway Calculator",
-      "category": [
-        "assistive-tech"
-      ],
-      "location": "National",
-      "area": "Online throughout the United States",
-      "description": "Caregivers can compare a walker or rollator with doorways at home using two measurements in millimetres. The calculator shows how an accessory changes the total width remaining. It cannot assess turning space or safety. Free online tool published by MobilityAid, a commercial supplier. No purchase required.",
-      "phone": "",
-      "email": "sales@mobilityaid.org",
-      "website": "https://mobilityaid.org/walker-doorway-width-calculator",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [],
-      "source": "https://mobilityaid.org/walker-doorway-width-calculator",
-      "lastScraped": "2026-12-31"
-    }
   }
 ]
