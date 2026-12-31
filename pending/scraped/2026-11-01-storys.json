@@ -63,27 +63,6 @@
     "reviewNote": "Maybe relevant: Disability rights and access to justice; Nigeria"
   },
   {
-    "id": "sty-20261101-952ffbe8",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.288011+00:00"
-    },
-    "payload": {
-      "title": "First look at Colin Farrell in inspiring new documentary The Slightest Touch - Irish Star",
-      "sourceName": "Irish Star",
-      "sourceUrl": "https://www.irishstar.com/culture/entertainment/gallery/colin-farrell-slightest-touch-documentary-37826765",
-      "excerpt": "First images from the HBO documentary 'The Slightest Touch,' which follows Colin Farrell's friendship with Emma Fogarty, who has epidermolysis bullosa, and includes his son James, who has Angelman syndrome.",
-      "category": "News",
-      "date": "2026-10-30",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Documentary on living with a rare condition; airs on HBO in the US"
-  },
-  {
     "id": "sty-20261101-babf7def",
     "type": "story",
     "status": "pending",
