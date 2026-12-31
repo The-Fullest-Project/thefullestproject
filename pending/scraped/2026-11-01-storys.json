@@ -63,27 +63,6 @@
     "reviewNote": "Maybe relevant: Disability rights and access to justice; Nigeria"
   },
   {
-    "id": "sty-20261101-babf7def",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.288034+00:00"
-    },
-    "payload": {
-      "title": "Breaking barriers: Disabled residents face challenges - the Southerner Online",
-      "sourceName": "the Southerner Online",
-      "sourceUrl": "https://thesoutherneronline.com/108306/news/breaking-barriers-people-with-disabilities-face-accessibility-struggles-around-midtown/",
-      "excerpt": "A student newspaper reports that despite the ADA, people with disabilities in Atlanta still face barriers in school buildings, bathrooms and sidewalks, and highlights Catalyst Adaptive Sports.",
-      "category": "Story",
-      "date": "2026-10-30",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Local US accessibility barriers"
-  },
-  {
     "id": "sty-20261101-bba0431a",
     "type": "story",
     "status": "pending",
