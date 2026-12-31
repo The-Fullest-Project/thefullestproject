@@ -13105,5 +13105,29 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "Anywell Shop",
+    "category": [
+      "equipment"
+    ],
+    "location": "National",
+    "area": "Online retail, contiguous United States",
+    "description": "Anywell Shop is an online retailer of electric wheelchairs and mobility scooters for adults in the contiguous United States. Shoppers and caregivers can compare seat dimensions and other model specifications and contact the store for help with sizing, delivery, replacement parts, and service. This is a retail purchase option, not an equipment loan or donation program.",
+    "phone": "",
+    "email": "",
+    "website": "https://anywellshop.com/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [],
+    "source": "https://anywellshop.com/",
+    "lastScraped": "2026-12-19",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
