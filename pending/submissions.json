@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-a3a8c2ae",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/MI.json",
-    "payload": {
-      "name": "Disability Rights Michigan",
-      "category": [
-        "legal"
-      ],
-      "location": "Michigan",
-      "area": "",
-      "description": "Michigan's designated protection and advocacy organization providing legal services and advocacy for people with disabilities.",
-      "phone": "800-288-5923",
-      "website": "https://www.drmich.org",
-      "address": "4095 Legacy Pkwy., Suite 500, Lansing, MI 48911",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "Free",
-      "tags": [
-        "legal"
-      ],
-      "source": "https://www.drmich.org",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Renamed Disability Rights Michigan in 2020. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-472c2ce7",
     "type": "submission",
     "status": "pending",
