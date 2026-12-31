@@ -362,5 +362,30 @@
       "type": "bulk-import",
       "detail": "link-check-restore-2026-12"
     }
+  },
+  {
+    "name": "MiABLE Account",
+    "category": [
+      "financial"
+    ],
+    "location": "Michigan",
+    "area": "",
+    "description": "Tax-advantaged savings accounts for eligible Michiganders with disabilities to save without impacting public benefits.",
+    "phone": "",
+    "website": "https://www.michigan.gov/miable",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "financial"
+    ],
+    "source": "https://www.michigan.gov/miable",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]

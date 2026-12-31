@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-472c2ce7",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/MI.json",
-    "payload": {
-      "name": "MiABLE Account",
-      "category": [
-        "financial"
-      ],
-      "location": "Michigan",
-      "area": "",
-      "description": "Tax-advantaged savings accounts for eligible Michiganders with disabilities to save without impacting public benefits.",
-      "phone": "",
-      "website": "https://www.michigan.gov/miable",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [
-        "financial"
-      ],
-      "source": "https://www.michigan.gov/miable",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Same program, now on michigan.gov. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-25f29b52",
     "type": "submission",
     "status": "pending",
