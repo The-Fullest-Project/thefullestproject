@@ -42,27 +42,6 @@
     "reviewNote": "Maybe relevant: Inclusive education opinion by a parent; Canadian policy"
   },
   {
-    "id": "sty-20261011-e2952394",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065433+00:00"
-    },
-    "payload": {
-      "title": "Check Out Hannah Arn’s Story - Nashville Voyager",
-      "sourceName": "Nashville Voyager",
-      "sourceUrl": "https://nashvillevoyager.com/interview/check-out-hannah-arns-story",
-      "excerpt": "Nashville singer-songwriter Hannah Arn talks about her music career and raising three children, including a daughter diagnosed with the rare genetic disorder ZTTK, and the benefit concert she organized for the ZTTK Foundation.",
-      "category": "Story",
-      "date": "2026-10-06",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Parent caregiver of a child with a rare disorder"
-  },
-  {
     "id": "sty-20261011-29534bc6",
     "type": "story",
     "status": "pending",
