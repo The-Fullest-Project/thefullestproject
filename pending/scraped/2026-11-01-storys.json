@@ -42,27 +42,6 @@
     "reviewNote": "Relevant: Parent caregiver story, US; written from a Catholic faith perspective"
   },
   {
-    "id": "sty-20261101-3de2887a",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.287971+00:00"
-    },
-    "payload": {
-      "title": "'DJ Blake' brings the party to special needs community - ABC7 New York",
-      "sourceName": "ABC7 New York",
-      "sourceUrl": "https://abc7ny.com/amp/videoClip/19996939/",
-      "excerpt": "Blake Rouen, a 19-year-old autistic DJ from Moorestown, New Jersey, performs at school games, parties and weddings and often DJs events for the special needs community, such as a Pennsylvania State Police camp.",
-      "category": "Story",
-      "date": "2026-10-30",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Autistic young adult; special needs community events"
-  },
-  {
     "id": "sty-20261101-90d0540a",
     "type": "story",
     "status": "pending",
