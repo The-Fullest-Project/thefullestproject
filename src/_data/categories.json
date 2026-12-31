@@ -32,6 +32,10 @@
     "label": "Community Groups"
   },
   {
+    "value": "donations",
+    "label": "Donations"
+  },
+  {
     "value": "early-intervention",
     "label": "Early Intervention (0-3)"
   },
@@ -96,12 +100,12 @@
     "label": "Non-Profits & Foundations"
   },
   {
-    "value": "podcasts",
-    "label": "Podcasts"
-  },
-  {
     "value": "other",
     "label": "Other"
+  },
+  {
+    "value": "podcasts",
+    "label": "Podcasts"
   },
   {
     "value": "recreation",
