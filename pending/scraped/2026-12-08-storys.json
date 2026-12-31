@@ -118,25 +118,5 @@
       "addedDate": "2026-12-08"
     },
     "reviewNote": "Maybe relevant: Inclusive education for learners with disabilities; Africa"
-  },
-  {
-    "id": "sty-20261208-a3f8c298",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-12-08T05:12:30.322197+00:00"
-    },
-    "payload": {
-      "title": "Grants to support nonprofits helping children with disabilities - Youth Today",
-      "sourceName": "Youth Today",
-      "sourceUrl": "https://youthtoday.org/2026/12/grants-support-nonprofits-helping-children-disabilities/",
-      "excerpt": "The Innovating Worthy Projects Foundation offers grants to 501(c)(3) nonprofits serving children with disabilities and other challenges; individuals are not eligible, and the deadline is December 31, 2026.",
-      "category": "Story",
-      "date": "2026-12-07",
-      "addedDate": "2026-12-08"
-    },
-    "reviewNote": "Relevant: Funding opportunity for US disability nonprofits"
   }
 ]
