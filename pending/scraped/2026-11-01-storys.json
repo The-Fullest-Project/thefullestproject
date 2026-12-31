@@ -103,26 +103,5 @@
     },
     "keep": true,
     "reviewNote": "Maybe relevant: Adaptive sports event; UK volunteer recruitment"
-  },
-  {
-    "id": "sty-20261101-6fc6ffb7",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.288056+00:00"
-    },
-    "payload": {
-      "title": "What’s happening with Section 504—and how are nonprofits fighting? - Nonprofit Quarterly",
-      "sourceName": "Nonprofit Quarterly",
-      "sourceUrl": "https://nonprofitquarterly.org/whats-happening-with-section-504-and-how-are-nonprofits-fighting/",
-      "excerpt": "Explains a September 2026 court order in Texas v. Kennedy that struck down HHS Section 504 community-integration rules, what still stands under the ADA and Olmstead, and how disability advocates and nonprofits are responding.",
-      "category": "Story",
-      "date": "2026-10-28",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: US disability rights policy affecting community-based services"
   }
 ]
