@@ -40,26 +40,5 @@
     },
     "keep": true,
     "reviewNote": "Maybe relevant: Campus volunteering; one project serves people with disabilities"
-  },
-  {
-    "id": "sty-20261004-afcfad5d",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689167+00:00"
-    },
-    "payload": {
-      "title": "Nonprofit transporting residents to healthcare receives pivotal partnership - The Community Paper",
-      "sourceName": "The Community Paper",
-      "sourceUrl": "https://www.yourcommunitypaper.com/articles/nonprofit-transporting-residents-to-healthcare-receives-pivotal-partnership/",
-      "excerpt": "Quest Inc., a Central Florida nonprofit serving children and adults with disabilities, has a new grant partnership with AdventHealth to expand the transportation program that takes clients to medical appointments, including upgrading its accessible vehicle fleet.",
-      "category": "Story",
-      "date": "2026-10-04",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: US disability services and accessible medical transportation"
   }
 ]
