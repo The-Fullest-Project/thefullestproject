@@ -323,5 +323,36 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Lurie Children's Hospital Lekotek Center",
+    "category": [
+      "switch-adapted",
+      "assistive-tech",
+      "recreation"
+    ],
+    "location": "Illinois",
+    "area": "Chicago",
+    "description": "Play-based family sessions and a toy lending library for children with disabilities, run by Lurie Children's Hospital. Families borrow adapted and switch-activated toys and learn ways to play together.",
+    "phone": "312-227-6398",
+    "website": "https://www.luriechildrens.org/en/patients-visitors/resources-support-services-for-families/lekotek/",
+    "address": "225 E. Chicago Ave, Chicago, IL 60611",
+    "ageRange": "",
+    "disabilityTypes": [
+      "developmental"
+    ],
+    "cost": "",
+    "tags": [
+      "toy library",
+      "therapeutic play",
+      "adapted toys"
+    ],
+    "source": "https://www.luriechildrens.org/en/patients-visitors/resources-support-services-for-families/lekotek/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-replacement-2026-12"
+    }
   }
 ]
