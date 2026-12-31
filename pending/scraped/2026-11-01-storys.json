@@ -21,27 +21,6 @@
     "reviewNote": "Maybe relevant: Stroke story may involve family caregiving; luxtimes.lu blocked and article not located (article not found; excerpt not written)"
   },
   {
-    "id": "sty-20261101-b47b20c1",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-11-01T10:51:11.287962+00:00"
-    },
-    "payload": {
-      "title": "Love fiercely, says dad of special needs daughter - Aleteia EN",
-      "sourceName": "Aleteia EN",
-      "sourceUrl": "https://aleteia.org/2026/10/26/love-fiercely-says-dad-of-special-needs-daughter/",
-      "excerpt": "Virginia attorney Andrew Bodoh discusses his book 'Love Fiercely' about raising his daughter Elizabeth, who has a rare brain disorder, including a nearly three-year effort to obtain Medicaid-funded home modifications.",
-      "category": "Story",
-      "date": "2026-10-26",
-      "addedDate": "2026-11-01"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Parent caregiver story, US; written from a Catholic faith perspective"
-  },
-  {
     "id": "sty-20261101-90d0540a",
     "type": "story",
     "status": "pending",
