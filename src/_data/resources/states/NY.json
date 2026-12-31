@@ -275,5 +275,33 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Adapted Accessibility",
+    "category": [
+      "assistive-tech"
+    ],
+    "location": "New York",
+    "area": "Rochester",
+    "description": "Adapted Accessibility makes accessibility products including impact switches that connect to toys, communication devices, and controllers via standard 3.5 mm connections to help people use compatible devices more independently.",
+    "phone": "585-756-2233",
+    "email": "adaptedaccessibility@lifetimeassistance.org",
+    "website": "https://adaptedaccessibility.com/",
+    "address": "425 Paul Rd. Rochester NY 14624",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "#AssistiveTechnology #AdaptiveTechnology #AccessibilityProducts #InclusiveTechnology",
+      "#AssistiveDevices",
+      "#AdaptiveEquipment"
+    ],
+    "source": "https://adaptedaccessibility.com/",
+    "lastScraped": "2026-11-04",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form"
+    }
   }
 ]
