@@ -21,27 +21,6 @@
     "reviewNote": "Maybe relevant: Social program for young adults with disabilities; Israel-based"
   },
   {
-    "id": "sty-20261004-0a27ed06",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689133+00:00"
-    },
-    "payload": {
-      "title": "Where Are Special Student Needs Growing? - Forbes",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/petergreene/2026/09/29/where-are-special-student-needs-growing/",
-      "excerpt": "Reviews a BlazerWorks state ranking of special education growth: students served under IDEA rose from 6.4 million to 7.5 million over a decade, with Delaware, Louisiana, Arkansas, Montana and Texas growing fastest.",
-      "category": "Education",
-      "date": "2026-09-29",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: US special education trends by state"
-  },
-  {
     "id": "sty-20261004-2ca09305",
     "type": "story",
     "status": "pending",
