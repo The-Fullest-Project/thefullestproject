@@ -120,26 +120,6 @@
     "reviewNote": "Maybe relevant: Inclusive education for learners with disabilities; Africa"
   },
   {
-    "id": "sty-20261208-301f1df8",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-12-08T05:12:30.322191+00:00"
-    },
-    "payload": {
-      "title": "From special education student to school board leader: Pat Dix shares his story - WHO13.com",
-      "sourceName": "WHO13.com",
-      "sourceUrl": "https://who13.com/news/iowa-news/from-special-education-student-to-school-board-leader-pat-dix-shares-his-story/",
-      "excerpt": "Former Des Moines news anchor Pat Dix, now on the Des Moines School Board, describes how special education support for his learning disability shaped his career, and shares advice for parents.",
-      "category": "Education",
-      "date": "2026-12-07",
-      "addedDate": "2026-12-08"
-    },
-    "reviewNote": "Relevant: Special education experience and parent advice; US"
-  },
-  {
     "id": "sty-20261208-a3f8c298",
     "type": "story",
     "status": "pending",
