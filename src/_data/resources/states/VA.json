@@ -6515,5 +6515,33 @@
       "type": "quick-submit",
       "detail": "bookmarklet"
     }
+  },
+  {
+    "name": "Bright Beats Interactive Music",
+    "category": [
+      "recreation"
+    ],
+    "location": "Virginia",
+    "area": "Northern Virginia",
+    "description": "Free interactive music sessions for children of all abilities. Inclusive music programming in Northern Virginia.",
+    "phone": "",
+    "website": "https://www.brightbeats.org/",
+    "address": "",
+    "ageRange": "Children",
+    "disabilityTypes": [],
+    "cost": "Free",
+    "tags": [
+      "music",
+      "inclusive",
+      "free",
+      "children"
+    ],
+    "source": "https://www.brightbeats.org/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]
