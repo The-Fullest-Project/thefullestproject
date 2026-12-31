@@ -21,27 +21,6 @@
     "reviewNote": "Maybe relevant: Social program for young adults with disabilities; Israel-based"
   },
   {
-    "id": "sty-20261004-2ca09305",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-04T09:33:11.689145+00:00"
-    },
-    "payload": {
-      "title": "Local non-profit uses the outdoors to give kids with disabilities unstoppable confidence - AF Citizen",
-      "sourceName": "AF Citizen",
-      "sourceUrl": "https://afcitizen.com/2026/09/27/local-non-profit-uses-the-outdoors-to-give-kids-with-disabilities-unstoppable-confidence/",
-      "excerpt": "Kids with Disabilities Adventures, a volunteer-run Utah nonprofit founded by brothers Mike and Kevin Pritchett, offers accessible fishing, hunting and guided outdoor outings for children with disabilities, including an annual fishing day at Salem Pond.",
-      "category": "Story",
-      "date": "2026-09-27",
-      "addedDate": "2026-10-04"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: US recreation program for children with disabilities"
-  },
-  {
     "id": "sty-20261004-394111ef",
     "type": "story",
     "status": "pending",
