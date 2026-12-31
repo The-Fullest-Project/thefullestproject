@@ -1586,42 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-fd2331f6",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-replacement-2026-12",
-      "submittedAt": "2026-12-28T15:35:15.814100Z"
-    },
-    "targetFile": "src/_data/resources/states/IL.json",
-    "payload": {
-      "name": "Keshet Overnight Camps",
-      "category": [
-        "camps"
-      ],
-      "location": "Illinois",
-      "area": "",
-      "description": "Overnight summer camp programs for children and young adults with disabilities, run by Keshet, a Chicago-area disability organization.",
-      "phone": "",
-      "website": "https://keshet.org/overnight/",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [
-        "developmental"
-      ],
-      "cost": "",
-      "tags": [
-        "camps",
-        "overnight camp",
-        "summer"
-      ],
-      "source": "https://keshet.org/overnight/",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: replaces the Camp Red Leaf listing, which mixed up two organizations. Keshet's overnight camp page. Check ages, camp locations and cost on the page before approving."
-  },
-  {
     "id": "sub-20261228-272adc87",
     "type": "submission",
     "status": "pending",

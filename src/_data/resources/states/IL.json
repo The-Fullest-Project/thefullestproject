@@ -354,5 +354,34 @@
       "type": "bulk-import",
       "detail": "link-check-replacement-2026-12"
     }
+  },
+  {
+    "name": "Keshet Overnight Camps",
+    "category": [
+      "camps"
+    ],
+    "location": "Illinois",
+    "area": "",
+    "description": "Overnight summer camp programs for children and young adults with disabilities, run by Keshet, a Chicago-area disability organization.",
+    "phone": "",
+    "website": "https://keshet.org/overnight/",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [
+      "developmental"
+    ],
+    "cost": "",
+    "tags": [
+      "camps",
+      "overnight camp",
+      "summer"
+    ],
+    "source": "https://keshet.org/overnight/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-replacement-2026-12"
+    }
   }
 ]
