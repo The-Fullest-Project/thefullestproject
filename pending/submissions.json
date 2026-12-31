@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-857b6178",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/IA.json",
-    "payload": {
-      "name": "Iowa Early ACCESS",
-      "category": [
-        "early-intervention"
-      ],
-      "location": "Iowa",
-      "area": "",
-      "description": "Iowa's early intervention system providing services for infants and toddlers from birth to age 3 with developmental delays.",
-      "phone": "888-425-4371",
-      "website": "https://educate.iowa.gov/pk-12/early-childhood/early-access",
-      "address": "",
-      "ageRange": "0-3",
-      "disabilityTypes": [],
-      "cost": "Free",
-      "tags": [
-        "early-intervention"
-      ],
-      "source": "https://educate.iowa.gov/pk-12/early-childhood/early-access",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Program page now on the Iowa Department of Education site. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-b51700e7",
     "type": "submission",
     "status": "pending",
