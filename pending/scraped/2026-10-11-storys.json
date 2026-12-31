@@ -82,26 +82,5 @@
     },
     "keep": true,
     "reviewNote": "Maybe relevant: School disability-awareness program; Australia"
-  },
-  {
-    "id": "sty-20261011-134e5d7b",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065488+00:00"
-    },
-    "payload": {
-      "title": "VA Awards $849K for Pennsylvania Adaptive Sports - Erie News Now",
-      "sourceName": "Erie News Now",
-      "sourceUrl": "https://www.erienewsnow.com/news/va-awards-849k-for-pennsylvania-adaptive-sports/article_c2eacc44-fef6-4d8b-88d9-2ce8c33cca9c.html",
-      "excerpt": "The VA awarded $849,309 to four Pennsylvania organizations running adaptive sports and recreation for veterans and service members, part of $16 million in grants to 91 groups nationwide.",
-      "category": "Story",
-      "date": "2026-10-07",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: US adaptive sports funding"
   }
 ]
