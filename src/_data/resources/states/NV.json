@@ -236,5 +236,30 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Nevada Early Intervention Services (NEIS)",
+    "category": [
+      "early-intervention"
+    ],
+    "location": "Nevada",
+    "area": "",
+    "description": "Provides services to children birth until age three with developmental delays or disabilities and their families. Services include developmental specialists, speech therapy, physical and occupational therapy, vision support, assistive technology, and autism screening in familiar settings across all 17 Nevada counties.",
+    "phone": "",
+    "website": "https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers",
+    "address": "",
+    "ageRange": "Birth to 3",
+    "disabilityTypes": [],
+    "cost": "Free",
+    "tags": [
+      "early-intervention"
+    ],
+    "source": "https://adsd.nv.gov/Programs/InfantsToddlers/Infants_Toddlers",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]
