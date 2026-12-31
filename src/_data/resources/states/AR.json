@@ -324,5 +324,30 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "UAMS Developmental Pediatrics",
+    "category": [
+      "medical"
+    ],
+    "location": "Arkansas",
+    "area": "Little Rock",
+    "description": "Developmental and behavioral pediatrics at the University of Arkansas for Medical Sciences, providing comprehensive evaluations and care for children with developmental concerns.",
+    "phone": "501-364-1100",
+    "website": "https://uamshealth.com/location/dennis-developmental-center/",
+    "address": "",
+    "ageRange": "0-21",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "medical"
+    ],
+    "source": "https://uamshealth.com/location/dennis-developmental-center/",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]

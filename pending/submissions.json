@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-b706cdfd",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/AR.json",
-    "payload": {
-      "name": "UAMS Developmental Pediatrics",
-      "category": [
-        "medical"
-      ],
-      "location": "Arkansas",
-      "area": "Little Rock",
-      "description": "Developmental and behavioral pediatrics at the University of Arkansas for Medical Sciences, providing comprehensive evaluations and care for children with developmental concerns.",
-      "phone": "501-364-1100",
-      "website": "https://uamshealth.com/location/dennis-developmental-center/",
-      "address": "",
-      "ageRange": "0-21",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [
-        "medical"
-      ],
-      "source": "https://uamshealth.com/location/dennis-developmental-center/",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Families are seen at the Dennis Developmental Center, Little Rock (501-364-1830). New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-a4cbb6e3",
     "type": "submission",
     "status": "pending",
