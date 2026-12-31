@@ -359,5 +359,30 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Indiana Disability Rights",
+    "category": [
+      "legal"
+    ],
+    "location": "Indiana",
+    "area": "",
+    "description": "Indiana's protection and advocacy organization providing legal services, advocacy, and information for people with disabilities.",
+    "phone": "800-622-4845",
+    "website": "https://www.in.gov/idr",
+    "address": "4701 N. Keystone Ave., Suite 222, Indianapolis, IN 46205",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "Free",
+    "tags": [
+      "legal"
+    ],
+    "source": "https://www.in.gov/idr",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]
