@@ -418,5 +418,30 @@
       "type": "curated",
       "detail": "bitty-and-beaus-locations"
     }
+  },
+  {
+    "name": "Georgia Department of Community Affairs - Accessible Housing",
+    "category": [
+      "housing"
+    ],
+    "location": "Georgia",
+    "area": "",
+    "description": "State housing agency providing resources for accessible and affordable housing for individuals with disabilities throughout Georgia.",
+    "phone": "404-679-4940",
+    "website": "https://dca.georgia.gov/affordable-housing/special-needs-housing",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "",
+    "tags": [
+      "housing"
+    ],
+    "source": "https://dca.georgia.gov/affordable-housing/special-needs-housing",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]

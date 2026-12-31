@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-b51700e7",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/GA.json",
-    "payload": {
-      "name": "Georgia Department of Community Affairs - Accessible Housing",
-      "category": [
-        "housing"
-      ],
-      "location": "Georgia",
-      "area": "",
-      "description": "State housing agency providing resources for accessible and affordable housing for individuals with disabilities throughout Georgia.",
-      "phone": "404-679-4940",
-      "website": "https://dca.georgia.gov/affordable-housing/special-needs-housing",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [
-        "housing"
-      ],
-      "source": "https://dca.georgia.gov/affordable-housing/special-needs-housing",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Same agency, now on dca.georgia.gov. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-d0cc85cc",
     "type": "submission",
     "status": "pending",
