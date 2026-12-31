@@ -812,36 +812,6 @@
     }
   },
   {
-    "id": "sub-20261231-ffc70f43",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "quick-submit",
-      "detail": "bookmarklet",
-      "submittedAt": "2026-12-31T03:59:39.910Z"
-    },
-    "targetFile": "src/_data/resources/states/KY.json",
-    "payload": {
-      "name": "The Kentucky Assistive Technology Locator",
-      "category": [
-        "assistive-tech"
-      ],
-      "location": "Kentucky",
-      "area": "",
-      "description": "Welcome to the Kentucky Assistive Technology Locator, a FREE service of the KATS Network that connects Kentuckians to the AT devices they need to live independently.\r\nYou can:\r\n\r\nBorrow devices to try\r\nFind used devices for free or low-cost\r\nSell used devices\r\nGive away devices\r\nPlace want ads for devices you need",
-      "phone": "",
-      "email": "",
-      "website": "https://katsnet.at4all.com/",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "",
-      "tags": [],
-      "source": "https://katsnet.at4all.com/",
-      "lastScraped": "2026-12-31"
-    }
-  },
-  {
     "id": "sub-20261231-0cf54229",
     "type": "submission",
     "status": "pending",
