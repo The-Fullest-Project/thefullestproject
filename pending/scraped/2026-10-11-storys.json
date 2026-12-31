@@ -84,27 +84,6 @@
     "reviewNote": "Maybe relevant: School disability-awareness program; Australia"
   },
   {
-    "id": "sty-20261011-be733478",
-    "type": "story",
-    "status": "pending",
-    "origin": {
-      "type": "scraper",
-      "detail": "positive_stories",
-      "submittedAt": "2026-10-11T08:18:11.065480+00:00"
-    },
-    "payload": {
-      "title": "How the New Sirius D&amp;D Disability Pride Dice Make Gaming Accessible for All Players - American Association of People with Disabilities (AAPD)",
-      "sourceName": "American Association of People with Disabilities (AAPD)",
-      "sourceUrl": "https://www.aapd.com/how-the-new-sirius-dd-disability-pride-dice-make-gaming-accessible-for-all-players/",
-      "excerpt": "Wizards of the Coast and Sirius Dice released a disability pride Dungeons & Dragons dice set with larger type, high-contrast colors and a dyslexia-friendly font for players with low vision, dyslexia or mobility impairments; $10 per sale goes to AAPD.",
-      "category": "Story",
-      "date": "2026-10-05",
-      "addedDate": "2026-10-11"
-    },
-    "keep": true,
-    "reviewNote": "Relevant: Accessible games product"
-  },
-  {
     "id": "sty-20261011-134e5d7b",
     "type": "story",
     "status": "pending",
