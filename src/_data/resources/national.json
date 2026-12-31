@@ -12944,5 +12944,32 @@
       "type": "submission",
       "detail": "submit-resource-form"
     }
+  },
+  {
+    "name": "Rehabmart - Switch Adapted Toys",
+    "category": [
+      "adaptive-toys",
+      "equipment"
+    ],
+    "location": "National",
+    "area": "",
+    "description": "An online retailer that sells switch-adapted toys from several makers in one place, including Enabling Devices, TFH and AbleNet.",
+    "phone": "",
+    "website": "https://rehabmart.com/category/switch_adapted.htm",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "Paid",
+    "tags": [
+      "switch-adapted",
+      "retailer"
+    ],
+    "source": "https://rehabmart.com/category/switch_adapted.htm",
+    "lastScraped": "2026-11-10",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "adaptive-toy-research-2026-11"
+    }
   }
 ]
