@@ -413,5 +413,30 @@
       "type": "scraper",
       "detail": "legacy-backfill"
     }
+  },
+  {
+    "name": "Disability Rights Louisiana",
+    "category": [
+      "legal"
+    ],
+    "location": "Louisiana",
+    "area": "",
+    "description": "Federally designated protection and advocacy organization providing legal advocacy and rights protection for Louisianans with disabilities.",
+    "phone": "800-960-7705",
+    "website": "https://www.disabilityrightsla.org",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "Free",
+    "tags": [
+      "legal"
+    ],
+    "source": "https://www.disabilityrightsla.org",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]

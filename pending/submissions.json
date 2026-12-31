@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-27818853",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/LA.json",
-    "payload": {
-      "name": "Disability Rights Louisiana",
-      "category": [
-        "legal"
-      ],
-      "location": "Louisiana",
-      "area": "",
-      "description": "Federally designated protection and advocacy organization providing legal advocacy and rights protection for Louisianans with disabilities.",
-      "phone": "800-960-7705",
-      "website": "https://www.disabilityrightsla.org",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "Free",
-      "tags": [
-        "legal"
-      ],
-      "source": "https://www.disabilityrightsla.org",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Same organization, new web address. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-d1d1dbac",
     "type": "submission",
     "status": "pending",
