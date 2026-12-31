@@ -250,5 +250,30 @@
       "type": "curated",
       "detail": "bitty-and-beaus-locations"
     }
+  },
+  {
+    "name": "South Carolina Assistive Technology Program (SCATP)",
+    "category": [
+      "assistive-tech"
+    ],
+    "location": "South Carolina",
+    "area": "",
+    "description": "South Carolina's assistive technology program providing device demonstrations, equipment loans, and AT training for individuals with disabilities.",
+    "phone": "803-935-5263",
+    "website": "https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php",
+    "address": "",
+    "ageRange": "",
+    "disabilityTypes": [],
+    "cost": "Free",
+    "tags": [
+      "assistive-tech"
+    ],
+    "source": "https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php",
+    "lastScraped": "2026-12-28",
+    "dateAdded": "2026-12-31",
+    "origin": {
+      "type": "bulk-import",
+      "detail": "link-check-restore-2026-12"
+    }
   }
 ]

@@ -1586,38 +1586,6 @@
     }
   },
   {
-    "id": "sub-20261228-d0cc85cc",
-    "type": "submission",
-    "status": "pending",
-    "origin": {
-      "type": "bulk-import",
-      "detail": "link-check-restore-2026-12",
-      "submittedAt": "2026-12-28T15:31:22.935350Z"
-    },
-    "targetFile": "src/_data/resources/states/SC.json",
-    "payload": {
-      "name": "South Carolina Assistive Technology Program (SCATP)",
-      "category": [
-        "assistive-tech"
-      ],
-      "location": "South Carolina",
-      "area": "",
-      "description": "South Carolina's assistive technology program providing device demonstrations, equipment loans, and AT training for individuals with disabilities.",
-      "phone": "803-935-5263",
-      "website": "https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php",
-      "address": "",
-      "ageRange": "",
-      "disabilityTypes": [],
-      "cost": "Free",
-      "tags": [
-        "assistive-tech"
-      ],
-      "source": "https://sc.edu/study/colleges_schools/medicine/centers_and_institutes_new/center_for_disability_resources/assistive_technology/index.php",
-      "lastScraped": "2026-12-28"
-    },
-    "reviewNote": "Relevant: removed in the link check, but still operating. Same program, now on the University of South Carolina site. New address opened and confirmed 28 Dec. Originally added 2026-03-06."
-  },
-  {
     "id": "sub-20261228-b706cdfd",
     "type": "submission",
     "status": "pending",
