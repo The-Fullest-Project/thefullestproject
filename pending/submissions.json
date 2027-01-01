@@ -810,5 +810,35 @@
       "source": "https://rumzeno.com/blog/bathroom-vanity-seated-station/",
       "lastScraped": "2026-12-30"
     }
+  },
+  {
+    "id": "sub-20270101-363ecd92",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2027-01-01T22:47:20.123Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Open Sports Calendar",
+      "category": [
+        "sports"
+      ],
+      "location": "National",
+      "area": "",
+      "description": "Open Sports Calendar is a free website and app for finding local drop-in sports. Listings include wheelchair basketball in Portland, Oregon, and wheelchair lacrosse in San Diego, California. Availability, registration and fees vary by facility.",
+      "phone": "",
+      "email": "",
+      "website": "https://opensportscalendar.com/",
+      "address": "",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [],
+      "source": "https://opensportscalendar.com/",
+      "lastScraped": "2027-01-01"
+    }
   }
 ]
