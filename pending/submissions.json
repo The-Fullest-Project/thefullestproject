@@ -840,5 +840,42 @@
       "source": "https://opensportscalendar.com/",
       "lastScraped": "2027-01-01"
     }
+  },
+  {
+    "id": "sub-20270102-7c3a5a4e",
+    "type": "submission",
+    "status": "pending",
+    "origin": {
+      "type": "submission",
+      "detail": "submit-resource-form",
+      "submittedAt": "2027-01-02T01:12:39.687Z"
+    },
+    "targetFile": "src/_data/resources/national.json",
+    "payload": {
+      "name": "Auvie Inc",
+      "category": [
+        "apps"
+      ],
+      "location": "National",
+      "area": "Online across the US and Canada",
+      "description": "AUVIE is a life skills app for neurodivergent families. Its free web tools include a picture checklist for daily routines, a family budget planner and a communication board that reads messages aloud. In the full app, caregivers can add photos to routines and children can practice asking for a break through stories and games. The app launches April 1, 2027, on the web, iOS and Android, starting at US$54.99 a month for one child and one adult.",
+      "phone": "3024120944",
+      "email": "hello@auvie.app",
+      "website": "https://www.auvie.app/free-resources",
+      "address": "16192 Coastal Highway (mailing address only)",
+      "ageRange": "",
+      "disabilityTypes": [],
+      "cost": "",
+      "tags": [
+        "caregiver-app",
+        "apps-routines-schedules",
+        "apps-communication",
+        "neurodivergent",
+        "autism",
+        "adhd"
+      ],
+      "source": "https://www.auvie.app/free-resources",
+      "lastScraped": "2027-01-02"
+    }
   }
 ]
